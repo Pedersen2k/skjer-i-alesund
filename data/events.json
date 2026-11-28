@@ -246,7 +246,7 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-11-28T19:17:21Z",
+  "updatedAt": "2026-11-28T21:17:23Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -310,7 +310,10 @@
    "price": "350 kr",
    "priceMin": 350,
    "soldOut": false,
-   "note": "Også kl. 16:00. Flere forestillinger: 29. nov, 3. des, 4. des, 5. des, 6. des.",
+   "soldShows": [
+    "2026-11-29T13:00"
+   ],
+   "note": "Også kl. 16:00. Utsolgt: 29. nov. Flere forestillinger: 29. nov, 3. des, 4. des, 5. des, 6. des.",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/49740-putti-plutti-pott/",
    "moreShows": [
