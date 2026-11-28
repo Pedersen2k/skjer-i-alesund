@@ -246,7 +246,7 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-11-28T13:17:19Z",
+  "updatedAt": "2026-11-28T15:17:28Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -3141,6 +3141,25 @@
    "addedAt": "2026-11-12T18:00:17Z"
   },
   {
+   "id": "kurs-i-napolitansk-pizza-m-passende-viner-vino-bar",
+   "date": "2027-02-12",
+   "time": "17:00",
+   "title": "Kurs i napolitansk pizza m/passende viner",
+   "venue": "Vino Bar",
+   "address": "Apotekergata 10, 6004 Ålesund",
+   "cat": "happening",
+   "price": "895 kr",
+   "priceMin": 895,
+   "soldOut": false,
+   "note": "Flere forestillinger: 13. feb.",
+   "uncertain": false,
+   "url": "https://vinobar.no/product/kurs-i-napolitansk-pizza-m-passende-viner-12-02-2027-kl-1700/",
+   "moreShows": [
+    "2027-02-13T14:00"
+   ],
+   "addedAt": "2026-11-26T00:59:49Z"
+  },
+  {
    "id": "bbb-biff-bearnaise-bordeaux-vino-bar",
    "date": "2027-02-12",
    "time": "18:00",
@@ -3205,22 +3224,6 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/66757-janove-terminalen",
    "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "kurs-i-napolitansk-pizza-m-passende-viner-vino-bar",
-   "date": "2027-02-13",
-   "time": "14:00",
-   "title": "Kurs i napolitansk pizza m/passende viner",
-   "venue": "Vino Bar",
-   "address": "Apotekergata 10, 6004 Ålesund",
-   "cat": "happening",
-   "price": "895 kr",
-   "priceMin": 895,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://vinobar.no/product/kurs-i-napolitansk-pizza-m-passende-viner-13-02-2027-kl-1400/",
-   "addedAt": "2026-11-26T00:59:49Z"
   },
   {
    "id": "parken-49672-parken-kulturhus",
