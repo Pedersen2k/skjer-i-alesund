@@ -184,7 +184,7 @@ def pris(con, shows, out):
         d.rounded_rectangle((PAD, yy, W - PAD, yy + 118), 30, fill="#2a1450", outline="#6b4c9a", width=2)
         d.text((PAD + 36, yy + 59), lab, font=B(48), fill=CREAM, anchor="lm")
         d.text((W - PAD - 36, yy + 59), f"{c} stk", font=M(38), fill=GOLD, anchor="rm")
-    d.text((PAD, 1150), f"{len(con)} julekonserter denne uka, sortert etter pris →", font=F(38, 600), fill=SOFT, anchor="ls")
+    d.text((PAD, 1150), f"{len(con)} julekonserter, sortert etter pris →", font=F(38, 600), fill=SOFT, anchor="ls")
     foot(img, d, 1, total); img.save(out / "pris-1.png", optimize=True)
     for k, (_, lab, evs) in enumerate(tiers, 2):
         img, d = base(seed=30 + k)
