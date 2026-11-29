@@ -107,3 +107,17 @@ Samme mp4 som Instagram. Legg lenken `https://kaskjerda.no/` først i beskrivels
 - «Zimmermann – julekonsert» (29. nov.) og Ålesund symfoniorkester er utsolgt og derfor ikke med.
 - Musikkquiz på Liv & Røre 3. des. er `uncertain` (kl. 18/19) og ikke med.
 - «Juleinspirert tapasbuffét» (Hotel 1904) er usikker; julebord er uansett holdt utenfor postene.
+
+## Flimmer-reel 6. desember (`flimmer-reel-6-des.mp4`)
+17 s, 1080 × 1920, uten lyd (velg lyd i Instagram). Lages av `docs/advent-forslag/reel2.py`. Poster søndag 6. des. på formiddagen (konserten er kl. 18).
+Innhold (alt fra `events.json`): lys nummer to tennes, Adventskonsert med AaUM kl. 18 (gratis, Ålesund kirke), Førjulssøndag på Sunnmøre museum kl. 12, Marie Løvås Duo kl. 18 på Løvenvold, Jul i nytt lys kl. 18:30 i Langevåg kyrkje, og «Neste lys 13. desember».
+
+Instagram og Facebook (samme tekst, lenke først på Facebook):
+```text
+Lys nummer to! 🕯️🕯️ Flimmer tenner det andre lyset i adventskransen.
+I dag: Adventskonsert med AaUM i Ålesund kirke kl. 18 (gratis), Førjulssøndag på Sunnmøre museum kl. 12, Marie Løvås Duo på Løvenvold kl. 18 og Jul i nytt lys i Langevåg kyrkje kl. 18:30.
+Alt med priser: kaskjerda.no (lenke i bio)
+Neste lys tennes 13. desember. Følg oss! 💾
+
+#ålesund #alesund #advent #andreadvent #jul #førjul #kaskjerda #hvaskjeriålesund
+```
