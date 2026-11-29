@@ -248,13 +248,17 @@
    "pepperkakeverksted-med-racoon-sunnmorsposten": [
     "2026-11-19T14:26:48Z",
     "2026-11-29T15:17:23Z"
+   ],
+   "viti-foredrag-spor-etter-dei-foerste-sunnmoeringane-sunnmore": [
+    "2026-11-10T14:26:19Z",
+    "2026-11-29T17:17:22Z"
    ]
   },
   "tikkioChecked": [
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-11-29T15:17:23Z",
+  "updatedAt": "2026-11-29T17:17:22Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -331,22 +335,6 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/43180-alesund-symfoniorkester/",
    "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "viti-foredrag-spor-etter-dei-foerste-sunnmoeringane-sunnmore",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "title": "Foredrag: Spor etter dei første Sunnmøringane",
-   "venue": "Sunnmøre museum",
-   "address": "Museumsvegen 12, 6015 Ålesund",
-   "cat": "happening",
-   "price": "",
-   "priceMin": null,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.vitimusea.no/arrangement/foredrag-spor-etter-dei-foerste-sunnmoeringane",
-   "addedAt": "2026-11-10T14:26:19Z"
   },
   {
    "id": "zimmermann-julekonsert-lovenvold-theater",
@@ -3196,6 +3184,8 @@
    "price": "261–320 kr",
    "priceMin": 261,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/47488-kakejazz/",
@@ -3266,6 +3256,8 @@
    "price": "470 kr",
    "priceMin": 470,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51479-dyrene-i-hakkebakkeskogen/",
@@ -3510,6 +3502,8 @@
    "price": "260–485 kr",
    "priceMin": 260,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51565-vekslepenger/",
@@ -3704,6 +3698,8 @@
    "price": "200–325 kr",
    "priceMin": 200,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51478-hamlet/",
@@ -3769,7 +3765,7 @@
    "cat": "konsert",
    "price": "150–390 kr",
    "priceMin": 150,
-   "soldOut": true,
+   "soldOut": false,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/48673-chopin-klaverets-poet/",
@@ -3967,6 +3963,8 @@
    "price": "195–505 kr",
    "priceMin": 195,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51912-prima-facie/",

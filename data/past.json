@@ -2257,6 +2257,23 @@
    "url": "https://tikkio.com/events/67697-pepperkakeverksted-med-racoon",
    "addedAt": "2026-11-19T14:26:48Z",
    "last": "2026-11-29"
+  },
+  {
+   "id": "viti-foredrag-spor-etter-dei-foerste-sunnmoeringane-sunnmore",
+   "date": "2026-11-29",
+   "time": "17:00",
+   "title": "Foredrag: Spor etter dei første Sunnmøringane",
+   "venue": "Sunnmøre museum",
+   "address": "Museumsvegen 12, 6015 Ålesund",
+   "cat": "happening",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.vitimusea.no/arrangement/foredrag-spor-etter-dei-foerste-sunnmoeringane",
+   "addedAt": "2026-11-10T14:26:19Z",
+   "last": "2026-11-29"
   }
  ]
 }
