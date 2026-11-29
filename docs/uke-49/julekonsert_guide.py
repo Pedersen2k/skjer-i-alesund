@@ -178,13 +178,13 @@ def pris(con, shows, out):
     total = 2 + len(tiers)
     img, d = base(seed=21)
     d.text((PAD, 150), "UKE 49 · JULEKONSERTER", font=M(34), fill=GOLD)
-    y = title(d, "Billigste først", 205, (150, 138, 126), 2)
+    y = title(d, "Hva koster julekonserten?", 205, (136, 124, 112, 100), 2)
     for i, ((_, lab, evs), c) in enumerate(zip(tiers, cnt)):
         yy = 640 + i * 150
         d.rounded_rectangle((PAD, yy, W - PAD, yy + 118), 30, fill="#2a1450", outline="#6b4c9a", width=2)
         d.text((PAD + 36, yy + 59), lab, font=B(48), fill=CREAM, anchor="lm")
         d.text((W - PAD - 36, yy + 59), f"{c} stk", font=M(38), fill=GOLD, anchor="rm")
-    d.text((PAD, 1150), f"{len(con)} julekonserter, sortert etter pris →", font=F(38, 600), fill=SOFT, anchor="ls")
+    d.text((PAD, 1150), f"{len(con)} julekonserter denne uka, sortert etter pris →", font=F(38, 600), fill=SOFT, anchor="ls")
     foot(img, d, 1, total); img.save(out / "pris-1.png", optimize=True)
     for k, (_, lab, evs) in enumerate(tiers, 2):
         img, d = base(seed=30 + k)

@@ -11,9 +11,9 @@ Julekonsert-kalenderen 🎄 Én luke per dag, 1.–6. desember.
 Alle med pris og billettlenke: kaskjerda.no (lenke i bio)
 💾 Lagre og send til den du vil ta med
 ```
-## 2. Billigste først (`pris-1…5.png`)
+## 2. Hva koster julekonserten? (`pris-1…5.png`)
 ```text
-Julekonsertene denne uka, billigste først 🎟️
+Hva koster julekonserten i Ålesund denne uka? 🎟️
 Gratis: Julekonsert med allsang (ons) og Adventskonsert med AaUM (søn). Ellers fra 175 kr.
 Alle med pris og billettlenke: kaskjerda.no (lenke i bio)
 💾 Lagre, så har du oversikten
