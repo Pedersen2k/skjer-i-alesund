@@ -244,13 +244,17 @@
    "jul-pa-garden-med-nissebesok-sondag-29-11-26-borgund-dyreklu": [
     "2026-11-01T08:08:26Z",
     "2026-11-29T13:17:21Z"
+   ],
+   "pepperkakeverksted-med-racoon-sunnmorsposten": [
+    "2026-11-19T14:26:48Z",
+    "2026-11-29T15:17:23Z"
    ]
   },
   "tikkioChecked": [
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-11-29T13:17:21Z",
+  "updatedAt": "2026-11-29T15:17:23Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -283,23 +287,6 @@
    "uncertain": false,
    "url": "https://devoldfabrikken.no/hva-skjer/designernes-julemarked/",
    "addedAt": "2026-11-10T08:20:11Z"
-  },
-  {
-   "id": "pepperkakeverksted-med-racoon-sunnmorsposten",
-   "date": "2026-11-29",
-   "time": "13:00",
-   "title": "Pepperkakeverksted med Racoon",
-   "venue": "Sunnmørsposten",
-   "address": "Keiser Wilhelms g. 22, 6003 Ålesund",
-   "cat": "happening",
-   "price": "Gratis",
-   "priceMin": 0,
-   "soldOut": false,
-   "few": true,
-   "note": "Dørene åpner 12.30.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/67697-pepperkakeverksted-med-racoon",
-   "addedAt": "2026-11-19T14:26:48Z"
   },
   {
    "id": "parken-49740-parken-kulturhus",

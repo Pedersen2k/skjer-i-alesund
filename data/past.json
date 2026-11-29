@@ -2239,6 +2239,24 @@
    "url": "https://tikkio.com/events/67286-jul-pa-garden-med-nissebesok-sondag-291126",
    "addedAt": "2026-11-01T08:08:26Z",
    "last": "2026-11-29"
+  },
+  {
+   "id": "pepperkakeverksted-med-racoon-sunnmorsposten",
+   "date": "2026-11-29",
+   "time": "13:00",
+   "title": "Pepperkakeverksted med Racoon",
+   "venue": "Sunnmørsposten",
+   "address": "Keiser Wilhelms g. 22, 6003 Ålesund",
+   "cat": "happening",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "few": true,
+   "note": "Dørene åpner 12.30.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67697-pepperkakeverksted-med-racoon",
+   "addedAt": "2026-11-19T14:26:48Z",
+   "last": "2026-11-29"
   }
  ]
 }
