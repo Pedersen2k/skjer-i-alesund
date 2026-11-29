@@ -2222,6 +2222,23 @@
    "url": "https://tikkio.com/events/63692-the-good-the-bad-and-the-zugly-terminalen",
    "addedAt": "2026-10-19T12:59:56Z",
    "last": "2026-11-28"
+  },
+  {
+   "id": "jul-pa-garden-med-nissebesok-sondag-29-11-26-borgund-dyreklu",
+   "date": "2026-11-29",
+   "time": "12:00",
+   "title": "Jul på gården med nissebesøk",
+   "venue": "Borgund Dyreklubb",
+   "address": "",
+   "cat": "barn",
+   "price": "270 kr",
+   "priceMin": 270,
+   "soldOut": false,
+   "note": "Rabatt: Årskort Enkeltbillett / Årskort må vises ved inngangen 39 kr, Enkeltbillett (barn/voksen) 91 kr.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67286-jul-pa-garden-med-nissebesok-sondag-291126",
+   "addedAt": "2026-11-01T08:08:26Z",
+   "last": "2026-11-29"
   }
  ]
 }
