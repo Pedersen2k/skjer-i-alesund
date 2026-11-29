@@ -460,6 +460,27 @@ def ikveld_page(events, today):
 WEB3FORMS_KEY = "4fdbd7cb-a640-4982-a1f4-6fefbf772424"  # offentlig nøkkel: kan bare brukes til å sende til eieren
 
 
+FORM_JS = r"""
+    const norm = s => { s = s.trim(); return !s || /^[a-z][a-z0-9+.-]*:\/\//i.test(s) ? s : "https://" + s.replace(/^\/+/, ""); };
+    const okUrl = s => /^https?:\/\/[^\s\/?#]+\.[^\s\/?#]{2,}/i.test(s);
+    const fixLink = el => el.setCustomValidity(!el.value.trim() || okUrl(norm(el.value)) ? "" : "Skriv en nettadresse, for eksempel vinobar.no");
+    const body = f => {
+      const d = new FormData(f), l = norm(d.get("Lenke") || "");
+      if (l) d.set("Lenke", l);
+      const dato = d.get("Dato");
+      if (dato) d.set("Dato", new Date(dato + "T12:00").toLocaleDateString("nb-NO", { weekday: "long", day: "numeric", month: "long", year: "numeric" }));
+      return d;
+    };
+    const prep = f => {
+      const lk = f.elements["Lenke"], dt = f.elements["Dato"];
+      if (lk) lk.oninput = () => fixLink(lk);
+      if (dt) dt.min = new Date().toLocaleDateString("sv-SE");
+    };
+"""
+
+LINK_ATTRS = 'type="text" inputmode="url" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="url"'
+
+
 def kontakt_page():
     return f"""  <header class="top">
     <h1>Kontakt og om siden</h1>
@@ -480,9 +501,12 @@ def kontakt_page():
       </select></label>
     <div id="kevent">
       <label>Tittel på arrangementet <input name="Arrangement" maxlength="150"></label>
-      <label>Dato og klokkeslett <input name="Dato" maxlength="100"></label>
+      <div class="arr-two">
+        <label>Dato <input name="Dato" type="date"></label>
+        <label>Klokkeslett <input name="Klokkeslett" type="time"></label>
+      </div>
       <label>Sted <input name="Sted" maxlength="100"></label>
-      <label>Lenke til billetter eller mer info <input name="Lenke" type="url" placeholder="https://" maxlength="300"></label>
+      <label>Lenke til billetter eller mer info <input name="Lenke" {LINK_ATTRS} placeholder="F.eks. vinobar.no/kurs" maxlength="300"></label>
     </div>
     <label>Melding <textarea name="Melding" rows="5" maxlength="3000" required></textarea></label>
     <label>Navn (valgfritt) <input name="name" maxlength="100"></label>
@@ -493,12 +517,13 @@ def kontakt_page():
   <script>
   (function () {{
     const f = document.getElementById("kform"), st = document.getElementById("kstatus"), t = document.getElementById("ktype"), ev = document.getElementById("kevent");
-    const sync = () => {{ ev.hidden = t.value !== "Foreslå et arrangement"; }};
-    t.onchange = sync; sync();
+    {FORM_JS}
+    const sync = () => {{ ev.hidden = t.value !== "Foreslå et arrangement"; ev.querySelectorAll("input").forEach(i => i.disabled = ev.hidden); }};
+    prep(f); t.onchange = sync; sync();
     f.onsubmit = async e => {{
       e.preventDefault(); st.textContent = "Sender …";
       try {{
-        const r = await fetch(f.action, {{ method: "POST", headers: {{ Accept: "application/json" }}, body: new FormData(f) }});
+        const r = await fetch(f.action, {{ method: "POST", headers: {{ Accept: "application/json" }}, body: body(f) }});
         const j = await r.json();
         if (!j.success) throw 0;
         f.reset(); sync(); st.textContent = "Takk! Meldingen er sendt.";
@@ -547,7 +572,7 @@ def arrangor_page(all_events):
   </section>
   <section id="send">
     <h2>Send inn et arrangement</h2>
-    <p class="arr-need">Vi trenger tittel, dato og klokkeslett, sted, vanlig billettpris og en lenke til billettsiden. Har det flere datoer, skriv alle.</p>
+    <p class="arr-need">Vi trenger tittel, dato og klokkeslett, sted, vanlig billettpris og en lenke til billettsiden. Har det flere datoer, fyll inn den første og skriv de andre under «Flere datoer».</p>
     <form id="aform" class="kform" action="https://api.web3forms.com/submit" method="post">
       <input type="hidden" name="access_key" value="{WEB3FORMS_KEY}">
       <input type="hidden" name="subject" value="Arrangør: nytt arrangement fra kaskjerda.no">
@@ -556,14 +581,16 @@ def arrangor_page(all_events):
       <label>Arrangør <input name="Arrangør" maxlength="150" required autocomplete="organization"></label>
       <label>Tittel på arrangementet <input name="Arrangement" maxlength="150" required></label>
       <div class="arr-two">
-        <label>Dato(er) og klokkeslett <input name="Dato" maxlength="200" required placeholder="F.eks. fre 4. des kl. 20:00"></label>
-        <label>Sted <input name="Sted" maxlength="150" required></label>
+        <label>Dato <input name="Dato" type="date" required></label>
+        <label>Klokkeslett <input name="Klokkeslett" type="time" required></label>
       </div>
+      <label>Flere datoer? (valgfritt) <input name="Flere datoer" maxlength="300" placeholder="F.eks. også lør 5. des kl. 20:00"></label>
+      <label>Sted <input name="Sted" maxlength="150" required></label>
       <div class="arr-two">
         <label>Vanlig billettpris <input name="Pris" maxlength="100" placeholder="F.eks. 350 kr, eller gratis"></label>
         <label>Kategori <select name="Kategori">{cat_opts}</select></label>
       </div>
-      <label>Lenke til billetter eller arrangementet <input name="Lenke" type="url" placeholder="https://" maxlength="300" required></label>
+      <label>Lenke til billetter eller arrangementet <input name="Lenke" {LINK_ATTRS} placeholder="F.eks. billetto.no/e/ditt-arrangement" maxlength="300" required></label>
       <label>Noe mer vi bør vite? (valgfritt) <textarea name="Melding" rows="4" maxlength="3000"></textarea></label>
       <label>E-posten din, så vi kan svare <input name="email" type="email" maxlength="150" required autocomplete="email"></label>
       <label class="arr-check"><input type="checkbox" name="Bilde og tekst" value="Ja, dere kan bruke bilde og tekst fra billettsiden"> Dere kan gjerne bruke bildet og beskrivelsen fra billettsiden vår</label>
@@ -590,10 +617,12 @@ def arrangor_page(all_events):
   <script>
   (function () {{
     const f = document.getElementById("aform"), st = document.getElementById("astatus");
+    {FORM_JS}
+    prep(f);
     f.onsubmit = async e => {{
       e.preventDefault(); st.textContent = "Sender …";
       try {{
-        const r = await fetch(f.action, {{ method: "POST", headers: {{ Accept: "application/json" }}, body: new FormData(f) }});
+        const r = await fetch(f.action, {{ method: "POST", headers: {{ Accept: "application/json" }}, body: body(f) }});
         const j = await r.json();
         if (!j.success) throw 0;
         f.reset(); st.textContent = "Takk! Vi sjekker arrangementet og legger det inn.";
