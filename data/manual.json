@@ -1074,5 +1074,20 @@
     "moreShows": [
       "2026-12-06T12:00"
     ]
+  },
+  {
+    "id": "art-open-alesund-2026",
+    "date": "2026-12-13",
+    "time": "12:00",
+    "title": "Art Open Ålesund",
+    "venue": "Ålesund sentrum",
+    "address": "",
+    "cat": "happening",
+    "price": "Gratis",
+    "priceMin": 0,
+    "soldOut": false,
+    "uncertain": false,
+    "note": "Åpne atelierer og gallerier i sentrum kl. 12–16 (Studio Ragnhild Søvik åpner kl. 13), 19 kunstnere og gallerier, blant andre Aggregat, Brunholmen Kunstgalleri, Galleri Artifex, KHÅK Kunsthall og Kreativklynge. Digitalt kunstkart på Google Maps hos arrangøren. Første gang, samtidig som julemarkedet i Korsatunnelen.",
+    "url": "https://bypatrioten.com/event/art-open-alesund-2026/"
   }
 ]
