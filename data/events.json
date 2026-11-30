@@ -266,9 +266,9 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-11-30T09:17:24Z",
+  "updatedAt": "2026-11-30T09:25:44Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -1541,6 +1541,22 @@
    "note": "Månedens klassiker er En julefortelling av Charles Dickens, tilpasset barn. Kilde: Bypatrioten.",
    "url": "https://alesundsbiblioteka.no/biblioteka/moa/",
    "addedAt": "2026-11-21T12:03:51Z"
+  },
+  {
+   "id": "barnas-byvandring-2026",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "title": "Barnas Byvandring",
+   "venue": "Skansekaia",
+   "address": "",
+   "cat": "barn",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Årets siste byvandring for hele familien, kl. 12–13 fra ytterst på Skansekaia, med en overraskelse i enden. Gratis, men ta ut billett på Tikkio så arrangøren kan forberede seg. Pris: Bypatrioten.",
+   "url": "https://tikkio.com/events/67776",
+   "addedAt": "2026-11-30T09:25:44Z"
   },
   {
    "id": "viti-familiedag-jul-i-apotekergaarden-jugendstilsenteret-og-",
