@@ -258,9 +258,9 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-11-30T16:56:31Z",
+  "updatedAt": "2026-11-30T19:17:26Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -318,8 +318,7 @@
    "cat": "show",
    "price": "299 kr",
    "priceMin": 299,
-   "soldOut": false,
-   "few": true,
+   "soldOut": true,
    "shows": [
     [
      "2026-12-01T18:00",
@@ -331,7 +330,7 @@
     ],
     [
      "2026-12-03T18:00",
-     "few"
+     "sold"
     ],
     [
      "2026-12-04T18:00",
@@ -2234,6 +2233,22 @@
    "uncertain": false,
    "url": "https://vinobar.no/product/gin-smaking-grova-29-12-2026-kl-16-00/",
    "addedAt": "2026-11-22T13:22:14Z"
+  },
+  {
+   "id": "julejazz-26-fabrikken-kulturscene",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "title": "Julejazz 26",
+   "venue": "Fabrikken kulturscene",
+   "address": "Molovegen 22, 6004 Ålesund",
+   "cat": "konsert",
+   "price": "650 kr",
+   "priceMin": 650,
+   "soldOut": false,
+   "note": "Dørene åpner 18.30. Rabatt: Student 350 kr, Medlem 550 kr.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67806-julejazz-26",
+   "addedAt": "2026-11-30T19:17:26Z"
   },
   {
    "id": "singeltreff-alesund-romjulsfest-30-45-ar-thon-hotel-alesund",
