@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-11-30T09:29:49Z",
+  "updatedAt": "2026-11-30T11:22:32Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -15,7 +15,7 @@
     "Eventyr",
     "Superheltfilm"
    ],
-   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/f58adb08dfef8ec012865e3c1b39d61c5c45f4b7-1440x2057.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/4a46c55c2b4c495333d79dea37b359541536dd53-1440x2057.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-16",
    "shows": [
     {
@@ -690,7 +690,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/1c4a4ece-e170-4e1e-b7a9-51714251062e",
+     "url": "",
      "club": false
     },
     {
@@ -857,7 +857,7 @@
    "age": null,
    "minutes": null,
    "genres": [],
-   "poster": "",
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/c9b368aea40622c6e1aa06dc391e2466a037b80a-1500x2250.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2025-12-21",
    "shows": [
     {
@@ -888,7 +888,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/38127ee1-9a3b-4972-8605-4be232944ac6",
+     "url": "",
      "club": true
     },
     {
