@@ -1056,5 +1056,23 @@
     "uncertain": false,
     "note": "Årets siste byvandring for hele familien, kl. 12–13 fra ytterst på Skansekaia, med en overraskelse i enden. Gratis, men ta ut billett på Tikkio så arrangøren kan forberede seg. Pris: Bypatrioten.",
     "url": "https://tikkio.com/events/67776"
+  },
+  {
+    "id": "familieverksted-mottaket-juleornamenter-2026",
+    "date": "2026-12-05",
+    "time": "12:00",
+    "title": "Gratis familieverksted på Mottaket: lag juleornamenter",
+    "venue": "Mottaket Kunstscene",
+    "address": "Nedre Strandgate 9, 6004 Ålesund",
+    "cat": "barn",
+    "price": "Gratis",
+    "priceMin": 0,
+    "soldOut": false,
+    "uncertain": false,
+    "note": "Lag din egen julepynt med kunstner Hilde Rosenberg Bamarni: bretting, tegning og trykk. Lørdag og søndag kl. 12–16, åpent for alle, bare å stikke innom. Sammen med Møre og Romsdal Kunstsenter. Kilde: Bypatrioten.",
+    "url": "https://www.facebook.com/mrkunstsenter",
+    "moreShows": [
+      "2026-12-06T12:00"
+    ]
   }
 ]
