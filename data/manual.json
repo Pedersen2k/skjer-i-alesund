@@ -932,6 +932,21 @@
     "url": "https://tikkio.com/events/67733-slaget-om-sunnmores-beste-juleol"
   },
   {
+    "id": "robert-post-kaab-2026",
+    "date": "2026-12-11",
+    "time": "20:00",
+    "title": "Robert Post",
+    "venue": "KaaB Bryggeri",
+    "address": "Geilneset 16, 6030 Langevåg",
+    "cat": "konsert",
+    "price": "270 kr",
+    "priceMin": 270,
+    "soldOut": false,
+    "uncertain": false,
+    "note": "Dørene åpner kl. 20:00. Langevåg ligger på Sula. Pris: oppgitt av eieren.",
+    "url": "https://tikkio.com/events/67560-robert-post"
+  },
+  {
     "id": "o-helga-natt-nerskoyloa-skodje-2026",
     "date": "2026-12-19",
     "time": "18:00",
