@@ -2224,6 +2224,23 @@
    "last": "2026-11-28"
   },
   {
+   "id": "designernes-julemarked-devoldfabrikken",
+   "date": "2026-11-29",
+   "time": "10:00",
+   "title": "Designernes julemarked",
+   "venue": "Devoldfabrikken",
+   "address": "Geilneset 16, 6030 Langevåg",
+   "cat": "happening",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "Julegaver og håndverk fra lokale designere. Lørdag 10–18, søndag 12–17. I Langevåg (Sula).",
+   "uncertain": false,
+   "url": "https://devoldfabrikken.no/hva-skjer/designernes-julemarked/",
+   "addedAt": "2026-11-10T08:20:11Z",
+   "last": "2026-11-29"
+  },
+  {
    "id": "jul-pa-garden-med-nissebesok-sondag-29-11-26-borgund-dyreklu",
    "date": "2026-11-29",
    "time": "12:00",
@@ -2307,6 +2324,23 @@
    "uncertain": false,
    "url": "https://www.vitimusea.no/arrangement/foredrag-spor-etter-dei-foerste-sunnmoeringane",
    "addedAt": "2026-11-10T14:26:19Z",
+   "last": "2026-11-29"
+  },
+  {
+   "id": "zimmermann-julekonsert-lovenvold-theater",
+   "date": "2026-11-29",
+   "time": "20:30",
+   "title": "Zimmermann – julekonsert",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata, Storgata 11, 6002 Ålesund",
+   "cat": "konsert",
+   "price": "449 kr",
+   "priceMin": 449,
+   "soldOut": true,
+   "note": "Dørene åpner 19.30.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/66082-zimmermann-juleturne",
+   "addedAt": "2026-10-19T12:59:56Z",
    "last": "2026-11-29"
   }
  ]

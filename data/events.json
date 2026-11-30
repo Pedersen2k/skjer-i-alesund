@@ -266,9 +266,9 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-11-29T21:17:26Z",
+  "updatedAt": "2026-11-30T05:17:23Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -284,66 +284,6 @@
   ]
  },
  "events": [
-  {
-   "id": "designernes-julemarked-devoldfabrikken",
-   "date": "2026-11-29",
-   "time": "10:00",
-   "title": "Designernes julemarked",
-   "venue": "Devoldfabrikken",
-   "address": "Geilneset 16, 6030 Langevåg",
-   "cat": "happening",
-   "price": "",
-   "priceMin": null,
-   "soldOut": false,
-   "note": "Julegaver og håndverk fra lokale designere. Lørdag 10–18, søndag 12–17. I Langevåg (Sula).",
-   "uncertain": false,
-   "url": "https://devoldfabrikken.no/hva-skjer/designernes-julemarked/",
-   "addedAt": "2026-11-10T08:20:11Z"
-  },
-  {
-   "id": "parken-49740-parken-kulturhus",
-   "date": "2026-11-29",
-   "time": "13:00",
-   "title": "Putti Plutti Pott",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "barn",
-   "price": "350 kr",
-   "priceMin": 350,
-   "soldOut": false,
-   "soldShows": [
-    "2026-11-29T13:00"
-   ],
-   "note": "Også kl. 16:00. Utsolgt: 13:00. Flere forestillinger: 3. des, 4. des, 5. des, 6. des.",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/49740-putti-plutti-pott/",
-   "moreShows": [
-    "2026-11-29T16:00",
-    "2026-12-03T18:00",
-    "2026-12-04T18:00",
-    "2026-12-05T13:00",
-    "2026-12-05T16:00",
-    "2026-12-06T13:00",
-    "2026-12-06T16:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "zimmermann-julekonsert-lovenvold-theater",
-   "date": "2026-11-29",
-   "time": "20:30",
-   "title": "Zimmermann – julekonsert",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata, Storgata 11, 6002 Ålesund",
-   "cat": "konsert",
-   "price": "449 kr",
-   "priceMin": 449,
-   "soldOut": true,
-   "note": "Dørene åpner 19.30.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/66082-zimmermann-juleturne",
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
   {
    "id": "alesund-filmklubb-north-by-northwest-2026",
    "date": "2026-11-30",
@@ -532,6 +472,56 @@
    "uncertain": false,
    "url": "https://billetto.no/e/kransekurs-og-forjulskos-fabrikken-24-november-billetter-2096649",
    "addedAt": "2026-11-26T00:59:49Z"
+  },
+  {
+   "id": "parken-49740-parken-kulturhus",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "title": "Putti Plutti Pott",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "barn",
+   "price": "350 kr",
+   "priceMin": 350,
+   "soldOut": false,
+   "shows": [
+    [
+     "2026-12-03T18:00",
+     ""
+    ],
+    [
+     "2026-12-04T18:00",
+     "few"
+    ],
+    [
+     "2026-12-05T13:00",
+     "few"
+    ],
+    [
+     "2026-12-05T16:00",
+     "few"
+    ],
+    [
+     "2026-12-06T13:00",
+     "few"
+    ],
+    [
+     "2026-12-06T16:00",
+     "sold"
+    ]
+   ],
+   "statusSrc": "parken",
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/49740-putti-plutti-pott/",
+   "moreShows": [
+    "2026-12-04T18:00",
+    "2026-12-05T13:00",
+    "2026-12-05T16:00",
+    "2026-12-06T13:00",
+    "2026-12-06T16:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "viti-lansering-aarbok-for-sunnmoere-2026-102-aargang-sunnmor",
@@ -3021,6 +3011,22 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/49633-hvis-gud-vil/",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "the-nightsthifts-fabrikken-kulturscene",
+   "date": "2027-02-12",
+   "time": "20:30",
+   "title": "The Nightsthifts",
+   "venue": "Fabrikken Kulturscene",
+   "address": "",
+   "cat": "konsert",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "Dørene åpner 19.00.",
+   "uncertain": false,
+   "url": "https://billetto.no/e/the-nightshift-fabrikken-fredag-12-februar-billetter-2101998",
+   "addedAt": "2026-11-30T05:17:23Z"
   },
   {
    "id": "janove-terminalen-byscene",
