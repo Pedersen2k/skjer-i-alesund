@@ -88,7 +88,7 @@
     "price": "600 kr",
     "priceMin": 600,
     "soldOut": false,
-    "note": "Stor julebuffet og live underholdning på Alnes fyr (Godøya, Giske). Fire fredager i november og desember; bedrifter, lag, foreninger og private grupper er velkomne. Prisen er per person. Facebook-arrangementet til Alnes fyr viser fredag 13. november, Bypatrioten 20. november kl. 19:00; de andre fredagene står ikke noe sted ennå. Bestill hos Alnes fyr (post@alnesfyr.no, tlf. 908 54 449). Kilde: Bypatrioten.",
+    "note": "Stor julebuffet og live underholdning på Alnes fyr (Godøya, Giske). Fire fredager i november og desember; bedrifter, lag, foreninger og private grupper er velkomne. Prisen er per person. Facebook-arrangementet til Alnes fyr viser fredag 13. november, 20. november kl. 19:00; de andre fredagene står ikke noe sted ennå. Bestill hos Alnes fyr (post@alnesfyr.no, tlf. 908 54 449).",
     "uncertain": true,
     "url": "https://www.facebook.com/events/2059622078252059/",
     "moreShows": [
@@ -534,7 +534,7 @@
     "priceMin": 300,
     "soldOut": false,
     "uncertain": false,
-    "note": "Voxing og Aalesund Gospelkor arrangerer konsert sammen for første gang, med band. Dørene åpner 17:30. Billetter kjøpes i døra med Vipps. Kilde: Bypatrioten.",
+    "note": "Voxing og Aalesund Gospelkor arrangerer konsert sammen for første gang, med band. Dørene åpner 17:30. Billetter kjøpes i døra med Vipps.",
     "url": "https://www.voxing.no/"
   },
   {
@@ -549,7 +549,7 @@
     "priceMin": 200,
     "soldOut": false,
     "uncertain": false,
-    "note": "Orgelkonsert med verk av Buxtehude, Bach og Sverre Eftestøl. Student/barn gratis. Dørene åpner 18:30. Kilde: Bypatrioten.",
+    "note": "Orgelkonsert med verk av Buxtehude, Bach og Sverre Eftestøl. Student/barn gratis. Dørene åpner 18:30.",
     "url": "https://kyrkja.alesund.no/"
   },
   {
@@ -578,7 +578,7 @@
     "priceMin": 100,
     "soldOut": false,
     "uncertain": false,
-    "note": "Alfred Hitchcock (1959), 2 t 16 min, 12 år, engelsk tale med norsk tekst. Filmklubben krever medlemskap (filmklubbmedlem.no). Pris, dørtid og medlemspris (100 kr, student/under 18 år 50 kr, dørene åpner 18:30, medlemskap 150 kr med første film, sesongkort 400 kr): Bypatrioten.",
+    "note": "Alfred Hitchcock (1959), 2 t 16 min, 12 år, engelsk tale med norsk tekst. Filmklubben krever medlemskap (filmklubbmedlem.no). Pris, dørtid og medlemspris (100 kr, student/under 18 år 50 kr, dørene åpner 18:30, medlemskap 150 kr med første film, sesongkort 400 kr).",
     "url": "https://www.alesundfilmklubb.com/program/"
   },
   {
@@ -592,7 +592,7 @@
     "price": "Pris hos arrangør",
     "soldOut": false,
     "uncertain": false,
-    "note": "Gjallarhorn Brass med Sunnmøre Senior Storband og Nørvøy Ungdomskorps som gjester. Billetter selges i døra, pris står ikke oppgitt. Kilde: Bypatrioten.",
+    "note": "Gjallarhorn Brass med Sunnmøre Senior Storband og Nørvøy Ungdomskorps som gjester. Billetter selges i døra, pris står ikke oppgitt.",
     "url": "https://www.spjelkavik.kyrkjelyd.no/"
   },
   {
@@ -607,7 +607,7 @@
     "priceMin": 100,
     "soldOut": false,
     "uncertain": false,
-    "note": "Wim Wenders (2023), 2 t 4 min, tillatt for alle, japansk tale med norsk tekst. Filmklubben krever medlemskap (filmklubbmedlem.no). Pris, dørtid og medlemspris (100 kr, student/under 18 år 50 kr, dørene åpner 18:30, medlemskap 150 kr med første film, sesongkort 400 kr): Bypatrioten.",
+    "note": "Wim Wenders (2023), 2 t 4 min, tillatt for alle, japansk tale med norsk tekst. Filmklubben krever medlemskap (filmklubbmedlem.no). Pris, dørtid og medlemspris (100 kr, student/under 18 år 50 kr, dørene åpner 18:30, medlemskap 150 kr med første film, sesongkort 400 kr).",
     "url": "https://www.alesundfilmklubb.com/program/"
   },
   {
@@ -621,7 +621,7 @@
     "price": "Pris hos arrangør",
     "soldOut": false,
     "uncertain": false,
-    "note": "14. utgave av kortfilmfestivalen, 4.–7. mars, med FilmLab, masterclass, bransjetreff, filmquiz og festivalfest. Klokkeslett og priser står ikke på Bypatriotens side. Kilde: Bypatrioten.",
+    "note": "14. utgave av kortfilmfestivalen, 4.–7. mars, med FilmLab, masterclass, bransjetreff, filmquiz og festivalfest. Klokkeslett og priser er ikke oppgitt.",
     "url": "https://weniff.com/",
     "moreShows": [
       "2027-03-05",
@@ -689,7 +689,7 @@
     "priceMin": 795,
     "soldOut": false,
     "uncertain": false,
-    "note": "Ribbe, pinnekjøtt, medisterkaker og julepølser, kalde retter og desserter, fra kl. 20. Barn 6–12 år 350 kr, under 6 år gratis. Bordbestilling: alesund@thon.no. Kilde: Bypatrioten.",
+    "note": "Ribbe, pinnekjøtt, medisterkaker og julepølser, kalde retter og desserter, fra kl. 20. Barn 6–12 år 350 kr, under 6 år gratis. Bordbestilling: alesund@thon.no.",
     "url": "https://www.thonhotels.no/hoteller/norge/alesund/thon-hotel-alesund/",
     "moreShows": [
       "2026-11-27T20:00",
@@ -710,7 +710,7 @@
     "priceMin": null,
     "soldOut": false,
     "uncertain": false,
-    "note": "Adventsbuffet i førjulstiden, kl. 13–16. Pris er ikke oppgitt. Bordbestilling: alesund@thon.no eller 70 10 20 82. Kilde: Bypatrioten.",
+    "note": "Adventsbuffet i førjulstiden, kl. 13–16. Pris er ikke oppgitt. Bordbestilling: alesund@thon.no eller 70 10 20 82.",
     "url": "https://www.thonhotels.no/hoteller/norge/alesund/thon-hotel-alesund/"
   },
   {
@@ -725,7 +725,7 @@
     "priceMin": null,
     "soldOut": false,
     "uncertain": false,
-    "note": "Nasjonalforeningen, Hessa Helselag, holder sin årlige adventsbasar. Kilde: Bypatrioten.",
+    "note": "Nasjonalforeningen, Hessa Helselag, holder sin årlige adventsbasar.",
     "url": "https://www.facebook.com/Hessahelselag"
   },
   {
@@ -740,7 +740,7 @@
     "priceMin": null,
     "soldOut": false,
     "uncertain": false,
-    "note": "Sy julepynt av restestoff og gamle juleduker, kl. 11–14. Kilde: Bypatrioten.",
+    "note": "Sy julepynt av restestoff og gamle juleduker, kl. 11–14.",
     "url": "https://alesundsbiblioteka.no/biblioteka/alesund/"
   },
   {
@@ -755,7 +755,7 @@
     "priceMin": 0,
     "soldOut": false,
     "uncertain": false,
-    "note": "Elever fra kulturskolen med sang, klaver, blås, stryk, gitar og perkusjon, solo og i samspill, kl. 18:30–20. Gratis inngang. Kilde: Bypatrioten.",
+    "note": "Elever fra kulturskolen med sang, klaver, blås, stryk, gitar og perkusjon, solo og i samspill, kl. 18:30–20. Gratis inngang.",
     "url": "https://www.spjelkavik.kyrkjelyd.no/"
   },
   {
@@ -770,7 +770,7 @@
     "priceMin": 300,
     "soldOut": false,
     "uncertain": false,
-    "note": "Dans til Mona Jill Trio kl. 20–23:30, med spekemat. Swing, tango, svensk bugg eller linedance. Bindende påmelding på SMS (se arrangøren). Kilde: Bypatrioten.",
+    "note": "Dans til Mona Jill Trio kl. 20–23:30, med spekemat. Swing, tango, svensk bugg eller linedance. Bindende påmelding på SMS (se arrangøren).",
     "url": "https://www.vardehuset.no/"
   },
   {
@@ -853,7 +853,7 @@
     "priceMin": 250,
     "soldOut": false,
     "uncertain": false,
-    "note": "Førjulstoner med Sangkoret Cantábile, cellist Kristian F. Sylthe og pianist Asgeir Hoffart, Mannskoret Dovre og blandakoret Von Dess. Dørene åpner 18:30. Kilde: Bypatrioten.",
+    "note": "Førjulstoner med Sangkoret Cantábile, cellist Kristian F. Sylthe og pianist Asgeir Hoffart, Mannskoret Dovre og blandakoret Von Dess. Dørene åpner 18:30.",
     "url": "https://www.spjelkavik.kyrkjelyd.no/"
   },
   {
@@ -868,7 +868,7 @@
     "priceMin": 0,
     "soldOut": false,
     "uncertain": false,
-    "note": "Månedens klassiker er En julefortelling av Charles Dickens, tilpasset barn. Kilde: Bypatrioten.",
+    "note": "Månedens klassiker er En julefortelling av Charles Dickens, tilpasset barn.",
     "url": "https://alesundsbiblioteka.no/biblioteka/moa/"
   },
   {
@@ -1036,7 +1036,7 @@
     "priceMin": null,
     "soldOut": false,
     "uncertain": false,
-    "note": "Åpne atelierer kl. 12–16 begge dager: malerier, tegninger og kunsthåndverk til salgs. Tollbugata 6, 4. etasje. Kilde: Bypatrioten.",
+    "note": "Åpne atelierer kl. 12–16 begge dager: malerier, tegninger og kunsthåndverk til salgs. Tollbugata 6, 4. etasje.",
     "url": "https://www.kreativklynge.com/",
     "moreShows": [
       "2026-12-06T12:00"
@@ -1054,7 +1054,7 @@
     "priceMin": 0,
     "soldOut": false,
     "uncertain": false,
-    "note": "Årets siste byvandring for hele familien, kl. 12–13 fra ytterst på Skansekaia, med en overraskelse i enden. Gratis, men ta ut billett på Tikkio så arrangøren kan forberede seg. Pris: Bypatrioten.",
+    "note": "Årets siste byvandring for hele familien, kl. 12–13 fra ytterst på Skansekaia, med en overraskelse i enden. Gratis, men ta ut billett på Tikkio så arrangøren kan forberede seg.",
     "url": "https://tikkio.com/events/67776"
   },
   {
@@ -1069,7 +1069,7 @@
     "priceMin": 0,
     "soldOut": false,
     "uncertain": false,
-    "note": "Lag din egen julepynt med kunstner Hilde Rosenberg Bamarni: bretting, tegning og trykk. Lørdag og søndag kl. 12–16, åpent for alle, bare å stikke innom. Sammen med Møre og Romsdal Kunstsenter. Kilde: Bypatrioten.",
+    "note": "Lag din egen julepynt med kunstner Hilde Rosenberg Bamarni: bretting, tegning og trykk. Lørdag og søndag kl. 12–16, åpent for alle, bare å stikke innom. Sammen med Møre og Romsdal Kunstsenter.",
     "url": "https://www.facebook.com/mrkunstsenter",
     "moreShows": [
       "2026-12-06T12:00"
@@ -1102,7 +1102,7 @@
     "priceMin": 0,
     "soldOut": false,
     "uncertain": false,
-    "note": "Juleaktivitet for hele familien kl. 14–17: innendørs minigolf mellom bokhyllene, i samarbeid med Skattkammeret Ålesund. Premier og julestemning. Gratis og åpent for alle. Kilde: Bypatrioten.",
+    "note": "Juleaktivitet for hele familien kl. 14–17: innendørs minigolf mellom bokhyllene, i samarbeid med Skattkammeret Ålesund. Premier og julestemning. Gratis og åpent for alle.",
     "url": "https://alesundsbiblioteka.no/"
   }
 ]

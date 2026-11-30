@@ -10,7 +10,7 @@ Kort oversikt. All detaljert historikk (beslutninger, forslag som ikke ble valgt
 - 17 Nov: «I kveld»-historie hver morgen (`ikveld.yml`, `scripts/ikveld.py`, variant G «Hemmelig liste» med farge etter ukedag; forslag i `docs/ikveld-historie/`). Erstatter dagsbildene i «Uka i Ålesund». Lenke `kaskjerda.no/i-dag/?ref=ig-story`: sjekk «ig-story» i GoatCounter om 2–3 uker (30 dager før start: ig ~15, Facebook ~6, Google ~500 besøk).
 - 24 Nov: `get()` i `sync.py` prøver én gang til (5 s) ved tidsavbrudd/brudd/5xx før varsel. `oppdater.yml` kjører ikke på push som bare endrer `docs/` eller `.md`, og planlagte kjøringer hopper over når en oppdatering startet den siste timen (jobben `sjekk`). Engangsrettelsen (`addedat.json`) er fjernet.
 - Alle forsøk fra 1. nov (I kveld-linja, stjerne S4, overgang O3, tom liste T7) er permanente.
-- 17 Nov: Bypatrioten krediteres bare for opplysninger som ikke står hos arrangøren (se CLAUDE.md). Jazzsirkelen og AaUM har mistet kreditten; Ålesund Filmklubb har bare pris/dørtid/medlemspris igjen fra Bypatrioten.
+- 30 Nov: Bypatrioten nevnes ikke lenger i notater (eierens ønske); alle «Kilde: Bypatrioten» er fjernet fra manual.json, julebord.json og overrides.json (se CLAUDE.md).
 
 ## Filer
 | Fil | Hva |
