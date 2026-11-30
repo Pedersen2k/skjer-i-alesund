@@ -1041,5 +1041,20 @@
     "moreShows": [
       "2026-12-06T12:00"
     ]
+  },
+  {
+    "id": "barnas-byvandring-2026",
+    "date": "2026-12-12",
+    "time": "12:00",
+    "title": "Barnas Byvandring",
+    "venue": "Skansekaia",
+    "address": "",
+    "cat": "barn",
+    "price": "Gratis",
+    "priceMin": 0,
+    "soldOut": false,
+    "uncertain": false,
+    "note": "Årets siste byvandring for hele familien, kl. 12–13 fra ytterst på Skansekaia, med en overraskelse i enden. Gratis, men ta ut billett på Tikkio så arrangøren kan forberede seg. Pris: Bypatrioten.",
+    "url": "https://tikkio.com/events/67776"
   }
 ]
