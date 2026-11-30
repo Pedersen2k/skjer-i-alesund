@@ -1089,5 +1089,20 @@
     "uncertain": false,
     "note": "Åpne atelierer og gallerier i sentrum kl. 12–16 (Studio Ragnhild Søvik åpner kl. 13), 19 kunstnere og gallerier, blant andre Aggregat, Brunholmen Kunstgalleri, Galleri Artifex, KHÅK Kunsthall og Kreativklynge. Digitalt kunstkart på Google Maps hos arrangøren. Første gang, samtidig som julemarkedet i Korsatunnelen.",
     "url": "https://bypatrioten.com/event/art-open-alesund-2026/"
+  },
+  {
+    "id": "minigolf-i-biblioteket-2026",
+    "date": "2026-12-21",
+    "time": "14:00",
+    "title": "Minigolf i biblioteket",
+    "venue": "Ålesund bibliotek",
+    "address": "Keiser Wilhelms gate 16, 6003 Ålesund",
+    "cat": "barn",
+    "price": "Gratis",
+    "priceMin": 0,
+    "soldOut": false,
+    "uncertain": false,
+    "note": "Juleaktivitet for hele familien kl. 14–17: innendørs minigolf mellom bokhyllene, i samarbeid med Skattkammeret Ålesund. Premier og julestemning. Gratis og åpent for alle. Kilde: Bypatrioten.",
+    "url": "https://alesundsbiblioteka.no/"
   }
 ]
