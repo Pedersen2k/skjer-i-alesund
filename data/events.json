@@ -193,10 +193,6 @@
     "2026-10-19T12:59:56Z",
     "2026-11-22T19:19:50Z"
    ],
-   "sparkling-afternoon-vino-bar": [
-    "2026-10-19T12:59:56Z",
-    "2026-11-23T09:30:49Z"
-   ],
    "vinkurs-engelske-bobler-vino-bar": [
     "2026-10-19T12:59:56Z",
     "2026-11-23T09:30:49Z"
@@ -250,7 +246,7 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-01T09:17:28Z",
+  "updatedAt": "2026-12-01T11:17:31Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 1,
   "sources": [
@@ -1023,12 +1019,11 @@
    "price": "",
    "priceMin": null,
    "soldOut": false,
-   "note": "Flere forestillinger: 12. des, 19. des.",
+   "note": "Flere forestillinger: 12. des.",
    "uncertain": false,
    "url": "https://www.dampsentralen.no/kalender/ja685kh779w6cww-5f5sk-ebkfh-bhmy7-bp7tw",
    "moreShows": [
-    "2026-12-12T23:00",
-    "2026-12-19T23:00"
+    "2026-12-12T23:00"
    ],
    "addedAt": "2026-10-19T12:59:56Z"
   },
@@ -2035,6 +2030,22 @@
    "addedAt": "2026-11-23T15:59:12Z"
   },
   {
+   "id": "klubb-damp-back-in-town-dampsentralen",
+   "date": "2026-12-19",
+   "time": "23:00",
+   "title": "KLUBB DAMP - BACK IN TOWN",
+   "venue": "Dampsentralen",
+   "address": "",
+   "cat": "klubb",
+   "price": "150 kr",
+   "priceMin": 150,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67780",
+   "addedAt": "2026-12-01T11:17:31Z"
+  },
+  {
    "id": "parken-46386-parken-kulturhus",
    "date": "2026-12-20",
    "time": "18:00",
@@ -2192,6 +2203,22 @@
    "note": "Dørene åpner 20.00. Rabatt: DNB-kunde 499 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/65476-vassendgutane-terminalen-byscene",
+   "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "sparkling-afternoon-vino-bar",
+   "date": "2026-12-28",
+   "time": "18:00",
+   "title": "Sparkling Afternoon",
+   "venue": "Vino Bar",
+   "address": "Apotekergata 10, 6004 Ålesund",
+   "cat": "happening",
+   "price": "995 kr",
+   "priceMin": 995,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://vinobar.no/product/sparkling-afternoon-28-12-2026-kl-1800/",
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
