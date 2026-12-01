@@ -246,7 +246,7 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-01T11:17:31Z",
+  "updatedAt": "2026-12-01T13:17:28Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 1,
   "sources": [
@@ -462,7 +462,7 @@
     ],
     [
      "2026-12-05T16:00",
-     "few"
+     "sold"
     ],
     [
      "2026-12-06T13:00",
@@ -1405,6 +1405,22 @@
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
+   "id": "juleshow-2026-julens-klassikere-spjelkavik-arena",
+   "date": "2026-12-11",
+   "time": "17:00",
+   "title": "Juleshow 2026 - Julens Klassikere",
+   "venue": "Spjelkavik Arena",
+   "address": "Vasstrandvegen 78, 6011 Ålesund",
+   "cat": "konsert",
+   "price": "175 kr",
+   "priceMin": 175,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67900-juleshow-2026-julens-klassikere",
+   "addedAt": "2026-12-01T13:17:28Z"
+  },
+  {
    "id": "den-store-julekonserten-kulturskolen",
    "date": "2026-12-11",
    "time": "18:30",
@@ -2312,6 +2328,8 @@
    "price": "445–545 kr",
    "priceMin": 445,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/45587-john-hammersmark/",
@@ -2511,7 +2529,7 @@
    "cat": "happening",
    "price": "795 kr",
    "priceMin": 795,
-   "soldOut": false,
+   "soldOut": true,
    "note": "",
    "uncertain": false,
    "url": "https://vinobar.no/product/vinkurs-med-tema-nizza-docg-22-01-2027-kl-1800/",
@@ -3810,6 +3828,8 @@
    "price": "499 kr",
    "priceMin": 499,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/50848-ufo-klarlig/",
@@ -3860,6 +3880,8 @@
    "price": "480–530 kr",
    "priceMin": 480,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51385-erika-fatland/",
