@@ -250,9 +250,9 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-01T07:17:26Z",
+  "updatedAt": "2026-12-01T09:17:28Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -919,10 +919,11 @@
    "venue": "Dampsentralen",
    "address": "",
    "cat": "julebord",
-   "price": "",
-   "priceMin": null,
+   "price": "999 kr",
+   "priceMin": 999,
    "soldOut": false,
-   "note": "Julebord: kjøp bord hos Dampsentralen.",
+   "few": true,
+   "note": "Julebord: kjøp bord hos Dampsentralen. Rabatt: Christmas Club // Cowork 599 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/66419",
    "addedAt": "2026-10-19T12:59:56Z"
@@ -1877,8 +1878,8 @@
    "venue": "Dampsentralen",
    "address": "",
    "cat": "quiz",
-   "price": "",
-   "priceMin": null,
+   "price": "400 kr",
+   "priceMin": 400,
    "soldOut": false,
    "note": "",
    "uncertain": false,
@@ -2467,9 +2468,10 @@
    "price": "423 kr",
    "priceMin": 423,
    "soldOut": false,
+   "few": true,
    "note": "Ølsmaking og historiefortelling i brygghuset til KaaB Bryggeri på Devoldfabrikken, kl. 19:00–23:00 (smakingen tar ca. 2 timer, ankomst 19:00–19:15). Billetter på Tikkio, begrenset antall. I Langevåg (Sula). 18 år.",
    "uncertain": false,
-   "url": "https://devoldfabrikken.no/hva-skjer/olsmaking-og-historiefortelling-pa-kaab-bryggeri-2/",
+   "url": "https://tikkio.com/events/67280-olsmaking-pa-kaab",
    "addedAt": "2026-11-10T16:13:41Z"
   },
   {
@@ -3803,6 +3805,22 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51230-bjarte-hjelmeland/",
    "addedAt": "2026-10-30T10:02:13Z"
+  },
+  {
+   "id": "bjella-pa-solotur-2027-lovenvold-theater",
+   "date": "2027-04-30",
+   "time": "20:00",
+   "title": "Bjella på solotur 2027",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata, Storgata 11, 6002 Ålesund",
+   "cat": "konsert",
+   "price": "450 kr",
+   "priceMin": 450,
+   "soldOut": false,
+   "note": "Dørene åpner 19.00.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67815-bjella-pa-solotur-2027",
+   "addedAt": "2026-12-01T09:17:28Z"
   },
   {
    "id": "parken-51385-parken-kulturhus",

@@ -1,10 +1,74 @@
 {
  "meta": {
-  "updatedAt": "2026-12-01T07:22:35Z",
+  "updatedAt": "2026-12-01T09:24:58Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
  "films": [
+  {
+   "id": "EDI20260849",
+   "title": "Asterix: Kongeriket Nubia",
+   "age": 0,
+   "minutes": 86,
+   "genres": [
+    "Animasjon",
+    "Familiefilm"
+   ],
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/5e68bea3e1d9339d61dfffdff0641b39800174d3-1240x1754.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "premiere": "2026-12-04",
+   "shows": [
+    {
+     "start": "2026-12-05T10:45:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale",
+      "Utekstet"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/7fb21dd7-fead-425d-8316-833d3e456699",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T15:00:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale",
+      "Utekstet"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/51e4fd56-4ebd-4a8e-be23-6c9cf8ee76cb",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T11:00:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale",
+      "Utekstet"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/6ce9031c-a13f-43c1-a4c0-1c300432a8bb",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T13:15:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale",
+      "Utekstet"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/1fc28bd9-e4f5-4f22-aa89-723b6142ee0c",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T15:30:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale",
+      "Utekstet"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/203401a3-8350-41b0-b83f-7cb9e3384ee8",
+     "club": false
+    }
+   ]
+  },
   {
    "id": "BVI20200545",
    "title": "Avengers: Doomsday",
@@ -454,6 +518,87 @@
      ],
      "url": "https://www.odeonkino.no/booking/kjop/c4953438-79ec-4935-b0bf-ce037e66407a",
      "club": false
+    },
+    {
+     "start": "2026-12-04T12:30:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/4113fb37-257c-4593-9587-e53fb90be51e",
+     "club": false
+    },
+    {
+     "start": "2026-12-04T20:50:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/69570259-723b-4813-96de-17fcdabb87a8",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T20:00:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/dd34247c-0a95-47ab-9011-18857b6c963f",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T21:00:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/a67a6119-14aa-4daa-b090-d06c5847e0a3",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T13:45:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/d7db6469-d8d8-4430-b091-d0f1530bc57f",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T20:30:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/129630e7-105f-4550-8ac5-3f6c71936100",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T13:45:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/e5bad35f-d9a5-441b-9e05-baeeda9fbfe8",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T20:30:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/df362b5c-b04c-4200-a46e-d50f739c3700",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T13:45:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/046c93b9-09b6-4643-a92c-74c36d8a80f0",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T20:45:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/444bf3e4-bc8d-40ee-8cf8-821787de3b69",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T21:30:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/c255f23b-c50f-4c64-98b9-f2add44588cc",
+     "club": false
     }
    ]
   },
@@ -566,6 +711,92 @@
      ],
      "url": "https://www.odeonkino.no/booking/kjop/a39a4a62-094e-4084-808c-0e477fe80c94",
      "club": false
+    },
+    {
+     "start": "2026-12-04T12:15:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/88ee6c50-a629-40c5-a1ad-b1f92d335df2",
+     "club": false
+    },
+    {
+     "start": "2026-12-04T20:30:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/01a23421-ef2d-4045-b7b5-cee0e043a552",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T18:45:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/67c2018a-800e-48c4-b8b7-cc439cd0b7e8",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T18:30:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/b23e83c1-8e31-481f-9f29-f6e218edaa3f",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T12:30:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/8b0339a4-9d0f-42c4-87a2-d0f8d2ea9692",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T17:45:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/b9d6adc2-9217-44fa-be96-309641a83334",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T17:45:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/7bb84dcd-3c6a-4c6e-bc59-8ac7c14621f6",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T17:45:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/a4ac0a6b-c902-420b-b4e2-665287eef93a",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T12:00:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/35058632-237b-4b24-a5f2-c198ba285bde",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T17:45:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/37bfb3d0-6835-42a2-95f7-6f809f9e6d1d",
+     "club": false
     }
    ]
   },
@@ -636,6 +867,153 @@
       "Norsk tale"
      ],
      "url": "https://www.odeonkino.no/booking/kjop/3ac73cc8-58ea-486c-b6f7-77be9bcfcd3f",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T11:15:00",
+     "screen": "Sal 2",
+     "tags": [
+      "Norsk tale",
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/2acf8853-ba90-4329-89e4-ed0554d09ab0",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T13:50:00",
+     "screen": "Sal 2",
+     "tags": [
+      "Norsk tale",
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/03849807-2690-4385-8a33-64ebcd2a6364",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T11:15:00",
+     "screen": "Sal 5",
+     "tags": [
+      "Norsk tale",
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/c5d99470-4b09-4f7b-955c-e71aa2862cac",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T12:45:00",
+     "screen": "Sal 2",
+     "tags": [
+      "Norsk tale",
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/4aef114d-4c1c-445a-a738-317901da4130",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T15:15:00",
+     "screen": "Sal 2",
+     "tags": [
+      "Norsk tale",
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/873ca2d1-facc-46f0-8295-b89799bbc3e2",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T16:30:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/62404ea9-2680-47bd-967c-80637bc4ba3d",
+     "club": false
+    }
+   ]
+  },
+  {
+   "id": "SEM20240208",
+   "title": "Jul med Astrid Lindgren",
+   "age": 0,
+   "minutes": 52,
+   "genres": [
+    "Animasjon",
+    "Barnefilm"
+   ],
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/3c0a30103482e6e732ebcab32ff5bdcbd07a3cdd-1240x1754.png?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "premiere": "2024-11-01",
+   "shows": [
+    {
+     "start": "2026-12-05T10:30:00",
+     "screen": "Sal 6",
+     "tags": [
+      "Norsk tale",
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/ebfa2a0e-aa19-4e29-b200-54f4106750ef",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T10:30:00",
+     "screen": "Sal 6",
+     "tags": [
+      "Norsk tale",
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/f7d23b23-b8cd-4a5f-911e-db2ea21c4dd1",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T12:10:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/2e8504dd-01d0-4f68-9d60-440fd564ee3e",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T16:30:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/d417d4a6-f8fb-491f-97e2-b872eaaecbb4",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T12:10:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/26862d3e-4430-4293-b2ae-c877741e176a",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T16:30:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/10c366a6-e807-4a97-aeb2-ccfb2d44fcd2",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T12:10:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/c87b7483-11ff-43fd-8b2b-91536e9fe166",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T16:30:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/1fe5acab-2bd3-417e-b9f2-d961524a5052",
      "club": false
     }
    ]
@@ -727,6 +1105,168 @@
      "club": false
     },
     {
+     "start": "2026-12-04T13:00:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/f69ebfe5-1bb6-4b89-8706-b4f9b1b26dfb",
+     "club": false
+    },
+    {
+     "start": "2026-12-04T15:00:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/d7676e87-3d6a-4bc8-b984-d97de67fbf99",
+     "club": false
+    },
+    {
+     "start": "2026-12-04T17:00:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/1b395e73-a8ca-40f4-9c57-1fdcc0cbc7e4",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T10:30:00",
+     "screen": "1 isense",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/1085ec00-1dbc-48b6-93a0-0e2dc505bec1",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T13:45:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/a43a1b4a-d75c-4e50-a371-c477ef5420cc",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T15:30:00",
+     "screen": "1 isense",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/2afbe82c-8926-435c-bd75-ee9af94380d8",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T17:15:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/b350c1c1-88f8-4087-b53c-a01dedc14181",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T11:30:00",
+     "screen": "1 isense",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/97dcaed4-4760-4d65-8f03-257d941b1e2a",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T13:30:00",
+     "screen": "1 isense",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/0d910dab-b84c-4b52-8441-99ec2fb5d2cf",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T17:45:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/c6eea07d-71ac-4549-82c8-07b60193705a",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T15:15:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/bbbeffe5-18f1-49fc-bf47-1fb8942f92e0",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T17:15:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/76112eb2-1838-46f0-b85a-a35ca2ae02b5",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T14:30:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/71593d0f-b1b7-4afa-ab8f-50c0be48d3ec",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T17:15:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/1686e7f5-71cf-459a-86d8-e8fad1331856",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T15:15:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/d502f11b-9fc1-4d06-a6c6-73476a91713e",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T17:15:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/f740927e-7bb0-4a29-b016-563f3c4af9d1",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T15:30:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/7609b2d3-b7d9-40f4-9562-01d3f51e85b5",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T17:30:00",
+     "screen": "3",
+     "tags": [
+      "Norsk tale"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/bdebf94e-d5ba-4d75-9472-bb3e08701487",
+     "club": false
+    },
+    {
      "start": "2026-12-19T11:00:00",
      "screen": "4",
      "tags": [
@@ -789,6 +1329,94 @@
       "LUXE"
      ],
      "url": "https://www.odeonkino.no/booking/kjop/8648ab3d-c874-4f47-a4bd-50261ea6860f",
+     "club": false
+    }
+   ]
+  },
+  {
+   "id": "WAB20240223",
+   "title": "Katten med hatten",
+   "age": 6,
+   "minutes": 107,
+   "genres": [
+    "Animasjon",
+    "Barnefilm",
+    "Familiefilm",
+    "Komedie"
+   ],
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/051358c6db07b7d5eb86cc8bc9374ff3715237ec-1500x2223.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "premiere": "2026-12-04",
+   "shows": [
+    {
+     "start": "2026-12-05T11:15:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale",
+      "Utekstet"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/6ba076d8-c295-4186-ad7a-2a4433a59ade",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T13:45:00",
+     "screen": "Sal 5",
+     "tags": [
+      "Norsk tale",
+      "Utekstet",
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/9708fe56-c9f2-4802-9a34-2efd900bfde5",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T15:45:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale",
+      "Utekstet"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/93a9cf01-39e1-407f-b8c9-469dee812845",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T10:45:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale",
+      "Utekstet"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/a699c954-9904-4bfb-b221-e0645e69003b",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T13:15:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale",
+      "Utekstet"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/ab56baa9-f529-4e42-9b7a-e8d9d7eeb8f3",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T13:45:00",
+     "screen": "Sal 5",
+     "tags": [
+      "Norsk tale",
+      "Utekstet",
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/710da651-fd24-4ce3-a399-949a89bc5c59",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T15:45:00",
+     "screen": "4",
+     "tags": [
+      "Norsk tale",
+      "Utekstet"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/6b959b63-b324-4fbc-9d08-53f64f9be732",
      "club": false
     }
    ]
@@ -857,6 +1485,76 @@
      ],
      "url": "https://www.odeonkino.no/booking/kjop/8089c124-78a4-468e-b442-b58cd3c8f2ec",
      "club": true
+    },
+    {
+     "start": "2026-12-04T14:30:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/f9aa8b21-5489-4976-8018-a9a93e44d348",
+     "club": true
+    },
+    {
+     "start": "2026-12-07T13:15:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/6a69bb09-3d8a-42b6-86ae-d34d5fa3b7be",
+     "club": true
+    },
+    {
+     "start": "2026-12-07T19:30:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/fbeafd58-3312-4400-976b-a43dde601d7c",
+     "club": true
+    },
+    {
+     "start": "2026-12-08T13:00:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/748349eb-6b1f-4b7f-ab73-9afbe35e921e",
+     "club": true
+    },
+    {
+     "start": "2026-12-08T19:30:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/35fadeec-3699-4918-9153-a9609ee1650a",
+     "club": true
+    },
+    {
+     "start": "2026-12-09T14:30:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/feab63ec-7c1d-405a-99eb-09e0f2898a18",
+     "club": true
+    },
+    {
+     "start": "2026-12-10T12:00:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/5e788342-5981-48ca-87b1-3d537f5b7941",
+     "club": true
+    },
+    {
+     "start": "2026-12-10T14:30:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/d068a161-0444-4b35-ba1c-4cc0d5a62a27",
+     "club": true
     }
    ]
   },
@@ -904,6 +1602,85 @@
      "screen": "4",
      "tags": [],
      "url": "https://www.odeonkino.no/booking/kjop/d277fb67-bc74-426d-9045-3588e5a0be6e",
+     "club": false
+    },
+    {
+     "start": "2026-12-04T12:00:00",
+     "screen": "1 isense",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/94de57a2-6446-44ab-a09a-4f1485cccf68",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T11:30:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/699a9750-1eb8-4a74-9a18-893ecb9b6ee5",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T16:15:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/bb9430d8-4b38-4af9-8d30-196133ce84a9",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T10:30:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/59ec6859-8cff-4ec4-a4f3-7f4f2b8973e6",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T16:15:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/285df6c8-ee8c-4861-8fc4-56d5b7dfa127",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T12:00:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/a96b8de3-ac4d-4d56-8309-882c972d91a7",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T12:00:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/af22c5a9-0561-4ff0-b303-302f97d309cd",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T12:00:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/81df64a8-f9c9-4adf-bf7b-37faef6e9409",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T15:30:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/317c59cc-1894-4ab1-a0be-f01f18551f9d",
      "club": false
     }
    ]
@@ -1085,6 +1862,110 @@
      ],
      "url": "https://www.odeonkino.no/booking/kjop/36c840c7-fd7c-4e44-80d6-7075c793d46b",
      "club": false
+    },
+    {
+     "start": "2026-12-04T15:10:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/89e33816-963d-4607-aad2-9079f271a17b",
+     "club": false
+    },
+    {
+     "start": "2026-12-04T17:15:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/8ea1fecf-9c1a-44db-a3d0-384acde1ccde",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T14:15:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/9251ac5f-b6d1-4bb0-98d0-929c434609fc",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T15:30:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/1493944c-a9da-44e8-ad76-3aa1e88265ae",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T18:15:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/e768a47b-b72a-4c79-a3a0-c0e80b267a18",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T15:30:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/b660b4bf-bbd9-4d74-8296-af5e3ba2a51f",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T18:15:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/d106eef0-734f-49a1-a309-0889eac57ac4",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T12:00:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/5415c2f0-f220-4134-9d8d-2978bc845908",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T12:30:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/64c3cd82-ec34-4f06-9728-409af9a1a073",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T15:00:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/0ff1c2fd-6460-4829-aaa6-68647f9e63e4",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T12:00:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/34548783-9aa4-4f44-bf6d-988680c13419",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T15:00:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/6812d68b-52df-4d19-85f2-a700f7b43a4b",
+     "club": false
     }
    ]
   },
@@ -1139,6 +2020,63 @@
       "LUXE"
      ],
      "url": "https://www.odeonkino.no/booking/kjop/3d2c4775-c62c-4a3a-b80c-a773f630efd7",
+     "club": false
+    }
+   ]
+  },
+  {
+   "id": "EDI20260563",
+   "title": "Sangen fra skogene",
+   "age": 0,
+   "minutes": 93,
+   "genres": [
+    "Dokumentar"
+   ],
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/299654017bf4eea9a09d6f2c85a1f5139b0f90c7-1440x2057.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "premiere": "2026-10-23",
+   "shows": [
+    {
+     "start": "2026-12-08T12:00:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/f6d75af7-2e66-4901-9736-1656973679c9",
+     "club": false
+    }
+   ]
+  },
+  {
+   "id": "EDI20250794",
+   "title": "Sauen Shaun - Gårdens fårbannelse",
+   "age": 0,
+   "minutes": 81,
+   "genres": [
+    "Animasjon",
+    "Barnefilm",
+    "Familiefilm"
+   ],
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/0690cc492885fe739c3d101a3af245ffa6db81a9-1500x2143.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "premiere": "2026-10-02",
+   "shows": [
+    {
+     "start": "2026-12-05T12:10:00",
+     "screen": "Sal 6",
+     "tags": [
+      "Norsk tale",
+      "Utekstet",
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/24856b09-9ca6-4d8c-b93a-28961f793e68",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T12:10:00",
+     "screen": "Sal 6",
+     "tags": [
+      "Norsk tale",
+      "Utekstet",
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/a3bb8034-8745-4eb7-a6b3-c9d95ad2b497",
      "club": false
     }
    ]
@@ -1255,6 +2193,177 @@
      ],
      "url": "https://www.odeonkino.no/booking/kjop/141d943f-08fb-4961-a576-583a0f771c17",
      "club": false
+    },
+    {
+     "start": "2026-12-04T14:30:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/a295b41c-7141-4417-9f60-960bf85ed067",
+     "club": false
+    },
+    {
+     "start": "2026-12-04T17:30:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/4c97421f-62b0-4c7c-b108-dcde78cfae53",
+     "club": false
+    },
+    {
+     "start": "2026-12-04T21:00:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/e53be3e3-ef27-4dbc-8997-ee4459db382a",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T17:30:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/e13ddbf5-5322-474b-9358-99e9642e9d57",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T20:50:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/40a678ff-afa4-4952-9183-559da704af3d",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T18:15:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/edc1f9a5-9ae0-4db9-a346-f595299fa6ad",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T20:20:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/dc34317d-a3fc-4779-9fea-88c0c8ac447c",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T14:15:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/5ba9a0db-2d43-4b8c-8f39-73c7bfbc741c",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T17:45:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/c69b101d-347a-4230-b827-5da3ac32d46a",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T20:15:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/273a6dd4-8ca3-44b8-b2f9-a2660ecfeeb2",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T14:15:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/b8b3f903-d2b9-4519-b869-ba125316bd2a",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T17:45:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/2c1ce635-eb5a-4e1f-8d80-220a38b15362",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T20:15:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/df0ea496-9244-4411-b525-1e6a8e4bd7c8",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T14:15:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/c34966ac-4bbc-4aa2-9575-4d0379b1b111",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T17:45:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/9f2d592a-8cce-4c11-9487-d64c475725ac",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T20:15:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/3aaf4fa2-e2a6-482b-ad6d-a8140f533932",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T14:15:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/e70f2790-2317-4c7b-b813-132a1195f5e9",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T17:45:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/aaa6129b-eda9-4a6f-a17f-cb26fee69c34",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T20:20:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/1c3d8f82-9e1b-4611-99b0-60fb561742d1",
+     "club": false
     }
    ]
   },
@@ -1294,6 +2403,115 @@
      "tags": [],
      "url": "https://www.odeonkino.no/booking/kjop/a1b6adc8-08cf-4208-aa42-df38aeb72d09",
      "club": false
+    },
+    {
+     "start": "2026-12-04T12:00:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/14f1c959-2deb-4b29-a65e-a9e13b59e20c",
+     "club": false
+    },
+    {
+     "start": "2026-12-04T18:00:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/038ba5a1-1635-4d2b-926a-5d91d223ce3a",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T20:40:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/5749cdbe-df30-440f-9f8d-0dd4d78e294a",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T12:00:00",
+     "screen": "1 isense",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/d22b7a66-a463-49f3-8ef7-1077a579b391",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T17:00:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/7cf78ce3-78a1-4b3b-92ea-95702c1aba5d",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T12:00:00",
+     "screen": "1 isense",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/1c04fb5a-0b0e-4f3a-9893-486dc9f10347",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T17:00:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/dfc420c2-3687-44b2-9708-ae2e04d6647f",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T12:00:00",
+     "screen": "1 isense",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/dfda3836-a7b3-425b-936d-070b0fbf75e0",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T18:00:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/08ea6cf9-dcff-4ed3-a039-d8bb8e6fed46",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T21:15:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/efd49e1f-1911-4301-99a7-196c99316fda",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T12:00:00",
+     "screen": "1 isense",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/4d48f86b-c757-4f52-8a72-6f815385b05d",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T18:00:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/6537f923-e531-416f-9310-019f4a1ca0d4",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T20:10:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/0b82fdd7-ea8e-4999-ae30-30352e7f7b40",
+     "club": false
     }
    ]
   },
@@ -1314,6 +2532,111 @@
      "screen": "3",
      "tags": [],
      "url": "https://www.odeonkino.no/booking/kjop/b87a1b0e-acba-48bd-ada8-7b78c5ce1deb",
+     "club": false
+    },
+    {
+     "start": "2026-12-04T21:35:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/3a2fca41-22ef-4254-9362-53df595ee7de",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T18:00:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/58a1cfef-cff6-4ee6-87b9-160896bcebf5",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T21:15:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/71b3e31d-07de-4325-8f12-d4aa5b54f50e",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T17:45:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/63d583a2-83b4-4c85-8e66-6cd539329c63",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T21:35:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/d06fc9b9-323f-448f-af0a-b17a4230fcaa",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T18:00:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/678a4ce1-0796-43d9-a561-814881041b49",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T21:10:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/ee214bf8-2091-4937-b385-519ccfdb49f4",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T18:00:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/a4c1b859-7415-4ccc-b1b3-a57ac7c07209",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T21:10:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/e0ce9fc2-c024-4b57-a225-da02b47e3795",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T18:15:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/a7481ccd-cd19-4ca3-807e-13390f9d8278",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T21:10:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/c4c491c0-f0b3-4bc1-aa0b-ca49ecc51323",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T19:00:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/8f73e037-d1c2-442a-8374-ba9ff47ed9c8",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T21:15:00",
+     "screen": "1 isense",
+     "tags": [
+      "Dolby Atmos"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/c15ae53b-840a-4f7f-928e-c720f79954c0",
      "club": false
     }
    ]
@@ -1382,6 +2705,129 @@
    ]
   },
   {
+   "id": "EDI20260369",
+   "title": "Wild Horse Nine",
+   "age": 15,
+   "minutes": 116,
+   "genres": [
+    "Drama",
+    "Sort komedie"
+   ],
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/8a91c477621741a420bc5b7e29666ad3f7d40d4f-1440x2057.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "premiere": "2026-12-04",
+   "shows": [
+    {
+     "start": "2026-12-04T14:45:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/c2cff99c-c385-411b-9c87-6108467aa6ae",
+     "club": true
+    },
+    {
+     "start": "2026-12-04T19:00:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/7e051daf-0e3c-470a-aec2-4e1b614fe582",
+     "club": true
+    },
+    {
+     "start": "2026-12-05T18:15:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/927de107-d50f-4c13-8182-7f4ad322843f",
+     "club": true
+    },
+    {
+     "start": "2026-12-05T21:15:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/f13e2435-f8c4-4824-a3db-16444d820201",
+     "club": true
+    },
+    {
+     "start": "2026-12-06T18:15:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/0d792c36-213e-4fd5-881d-9aac2456b859",
+     "club": true
+    },
+    {
+     "start": "2026-12-06T21:00:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/5fe44446-34a9-4018-a163-ccba831e5078",
+     "club": true
+    },
+    {
+     "start": "2026-12-07T12:45:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/25869123-af07-40a6-9dee-cd818fa91139",
+     "club": true
+    },
+    {
+     "start": "2026-12-07T20:45:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/9eaafe24-9488-439e-ba13-bd0b1cea6b73",
+     "club": true
+    },
+    {
+     "start": "2026-12-08T12:00:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/38bd63cf-052d-4bd3-8f01-17df68f0ee58",
+     "club": true
+    },
+    {
+     "start": "2026-12-08T20:45:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/64cf0c80-b9da-470a-93c4-7502a551ba56",
+     "club": true
+    },
+    {
+     "start": "2026-12-09T20:30:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/9943399a-2c1b-4c12-88c6-754a33f8fd1e",
+     "club": true
+    },
+    {
+     "start": "2026-12-10T12:00:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/5c015a81-51b6-400f-b748-ba9a365cc547",
+     "club": true
+    },
+    {
+     "start": "2026-12-10T20:30:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/68e9018e-7f43-4b7c-82e6-77d751a0373d",
+     "club": true
+    }
+   ]
+  },
+  {
    "id": "EDI20260846",
    "title": "Wildwood",
    "age": 12,
@@ -1441,6 +2887,120 @@
      "screen": "4",
      "tags": [],
      "url": "https://www.odeonkino.no/booking/kjop/63bf445a-8803-4074-8607-734c80b29ff1",
+     "club": false
+    },
+    {
+     "start": "2026-12-04T13:00:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/6eecd618-a198-4e31-b131-90cc38ff29b4",
+     "club": false
+    },
+    {
+     "start": "2026-12-04T20:00:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/e46694a9-18db-4f6f-98f1-f4262d88ffdd",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T14:15:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/48b24d11-495d-4a70-9ded-5bb3382ed2af",
+     "club": false
+    },
+    {
+     "start": "2026-12-05T19:15:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/bc0640cf-24d6-4056-8872-3648b9f423a0",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T17:00:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/025263ba-5537-4c3c-b455-6f5a68228027",
+     "club": false
+    },
+    {
+     "start": "2026-12-06T19:45:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/d05bf905-097c-4cc4-a0ce-13ed11492869",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T14:10:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/83af203e-5354-45fe-837b-5046a0640c05",
+     "club": false
+    },
+    {
+     "start": "2026-12-07T19:15:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/28339780-62c6-4132-af23-195017cb3c56",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T14:10:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/7fa45b60-0619-4527-97cc-8bdf7594582c",
+     "club": false
+    },
+    {
+     "start": "2026-12-08T19:15:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/c233a37c-0762-4cd8-9c79-b74d7ba0e2aa",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T14:10:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/ebb20eed-18af-401f-b2dd-626bf8f84388",
+     "club": false
+    },
+    {
+     "start": "2026-12-09T19:15:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/6b925fcd-8ed5-4380-9c9e-b3832174e278",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T12:00:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/0c57b9b5-49a5-4020-83cf-f4576115a035",
+     "club": false
+    },
+    {
+     "start": "2026-12-10T19:30:00",
+     "screen": "3",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/f1b9a7c1-97d1-4aa7-9875-339d7b5ad729",
      "club": false
     }
    ]
