@@ -2342,6 +2342,23 @@
    "url": "https://tikkio.com/events/66082-zimmermann-juleturne",
    "addedAt": "2026-10-19T12:59:56Z",
    "last": "2026-11-29"
+  },
+  {
+   "id": "alesund-filmklubb-north-by-northwest-2026",
+   "date": "2026-11-30",
+   "time": "19:15",
+   "title": "Ålesund Filmklubb: North by Northwest",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata 11, 6002 Ålesund",
+   "cat": "show",
+   "price": "100 kr",
+   "priceMin": 100,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Alfred Hitchcock (1959), 2 t 16 min, 12 år, engelsk tale med norsk tekst. Filmklubben krever medlemskap (filmklubbmedlem.no). Pris, dørtid og medlemspris (100 kr, student/under 18 år 50 kr, dørene åpner 18:30, medlemskap 150 kr med første film, sesongkort 400 kr).",
+   "url": "https://www.alesundfilmklubb.com/program/",
+   "addedAt": "2026-11-01T21:47:04Z",
+   "last": "2026-11-30"
   }
  ]
 }
