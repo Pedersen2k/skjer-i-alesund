@@ -2,7 +2,7 @@
 
 Kort oversikt. All detaljert historikk (beslutninger, forslag som ikke ble valgt, testnotater per dato) ligger i `docs/HANDOFF-arkiv.md`: søk der (`grep`) ved behov, ikke les hele filen.
 
-## State as of 17 Nov 2026 (kveld)
+## State as of 2 Dec 2026 (morgen)
 - Live på https://kaskjerda.no/ (repo: Pedersen2k/skjer-i-alesund). Ca. 150 kommende arrangementer.
 - Sync hver andre time 06–22 (`oppdater.yml`, også på push til main). Varsler kommer som GitHub-issues til eieren.
 - 24 Nov: GitHubs cron leverte bare ca. 2 av 18 kjøringer om dagen (ofte timer for sent). Nå starter `klokke.yml` oppdateringen hver andre time (06:17–22:17 norsk tid): den sover til neste tidspunkt og starter seg selv på nytt med `workflow_dispatch` (offentlig repo, gratis minutter); cron hver 3. time starter klokka igjen hvis kjeden ryker. Publiseringen (`deploy-pages`) prøver nå tre ganger med ventetid, fordi GitHub to ganger på rad ikke fant opplastingen («No artifacts named github-pages»). Vakt-oppgaven (`trig_01LynTH5ThdCUziUnoPQrC4j`) er slått av av serveren (krevde brukskreditt) og ser bare etter `schedule`-kjøringer: må skrives om før den slås på igjen.
@@ -11,6 +11,7 @@ Kort oversikt. All detaljert historikk (beslutninger, forslag som ikke ble valgt
 - 24 Nov: `get()` i `sync.py` prøver én gang til (5 s) ved tidsavbrudd/brudd/5xx før varsel. `oppdater.yml` kjører ikke på push som bare endrer `docs/` eller `.md`, og planlagte kjøringer hopper over når en oppdatering startet den siste timen (jobben `sjekk`). Engangsrettelsen (`addedat.json`) er fjernet.
 - Alle forsøk fra 1. nov (I kveld-linja, stjerne S4, overgang O3, tom liste T7) er permanente.
 - 30 Nov: Bypatrioten nevnes ikke lenger i notater (eierens ønske); alle «Kilde: Bypatrioten» er fjernet fra manual.json, julebord.json og overrides.json (se CLAUDE.md).
+- 2 Dec: Tikkio-listen inneholder også Langevåg/Eidsnes-arrangementer, men `sync.py` tar dem ikke med selv («0 nye»): de må legges i `manual.json` med Tikkio-lenke (pris og klokkeslett står på Tikkio-siden). En agent meldte 7 arrangementer som lagt inn uten at de var pushet; de ble lagt inn og publisert av Claude via PR #341: Langåpent i Apotekergata (3. des), Taretausenes julekonsert, Hver gang vi møtes, Musikk under julestjernen, Juletapas på Rorbua, Heim til jul, Romjulsballuba. Sjekk alltid at `manual.json` på `main` faktisk har det en agent sier. Kirkekalenderen (`kyrkja.alesund.no`) og arrangørsider laster innhold med JavaScript, og Facebook blokkerer roboter: be eieren lime inn tekst eller bruk Bypatrioten som idekilde med arrangørens egen lenke. En full `sync.py` lokalt tok ca. 10 min.
 
 ## Filer
 | Fil | Hva |
