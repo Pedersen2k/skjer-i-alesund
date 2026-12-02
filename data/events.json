@@ -1,10 +1,6 @@
 {
  "meta": {
   "gone": {
-   "kristiansen-spjelkavik-kyrkje": [
-    "2026-10-19T12:59:56Z",
-    "2026-11-02T18:40:18Z"
-   ],
    "parken-50918-parken-kulturhus": [
     "2026-10-19T12:59:56Z",
     "2026-11-02T21:38:18Z"
@@ -234,9 +230,9 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-02T17:17:24Z",
+  "updatedAt": "2026-12-02T19:17:37Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 1,
+  "lastAdded": 0,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -252,40 +248,6 @@
   ]
  },
  "events": [
-  {
-   "id": "notteknekkeren-arbeideren-kulturhus",
-   "date": "2026-12-02",
-   "time": "18:00",
-   "title": "Nøtteknekkeren",
-   "venue": "Arbeideren kulturhus",
-   "address": "Lorkenesgata 2, 6002 Ålesund",
-   "cat": "show",
-   "price": "299 kr",
-   "priceMin": 299,
-   "soldOut": true,
-   "shows": [
-    [
-     "2026-12-02T18:00",
-     "sold"
-    ],
-    [
-     "2026-12-03T18:00",
-     "sold"
-    ],
-    [
-     "2026-12-04T18:00",
-     "sold"
-    ]
-   ],
-   "note": "Premiere 1. desember. Dørene åpner 17.30.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/66794-notteknekkeren",
-   "moreShows": [
-    "2026-12-03T18:00",
-    "2026-12-04T18:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
   {
    "id": "smaking-icon-hadeland-vinglass-for-ulike-druer-vino-bar",
    "date": "2026-12-02",
@@ -386,6 +348,35 @@
    "note": "Langåpent til kl. 18: Jugendstilsenteret og KUBE, Sverre Eidsvik Skipshandel, Butikken på hjørnet og Galleri Artifex. Gratis å gå i den julepyntede gata; i museet er det 2 for 1 på inngangsbilletter, og alle som kjøper billett er med i trekningen av et Viti-årskort. 25 % rabatt i delishopen hos Butikken på hjørnet.",
    "url": "https://www.vitimusea.no/musea/jugendstilsenteret-kube",
    "addedAt": "2026-12-02T07:14:55Z"
+  },
+  {
+   "id": "notteknekkeren-arbeideren-kulturhus",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "title": "Nøtteknekkeren",
+   "venue": "Arbeideren kulturhus",
+   "address": "Lorkenesgata 2, 6002 Ålesund",
+   "cat": "show",
+   "price": "299 kr",
+   "priceMin": 299,
+   "soldOut": true,
+   "shows": [
+    [
+     "2026-12-03T18:00",
+     "sold"
+    ],
+    [
+     "2026-12-04T18:00",
+     "sold"
+    ]
+   ],
+   "note": "Premiere 1. desember. Dørene åpner 17.30.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/66799-notteknekkeren-gr-1",
+   "moreShows": [
+    "2026-12-04T18:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "parken-49740-parken-kulturhus",
