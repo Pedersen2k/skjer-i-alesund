@@ -1,10 +1,6 @@
 {
  "meta": {
   "gone": {
-   "til-deg-som-venter-venterommet-terminalen": [
-    "2026-10-30T11:54:01Z",
-    "2026-11-02T10:18:54Z"
-   ],
    "kristiansen-spjelkavik-kyrkje": [
     "2026-10-19T12:59:56Z",
     "2026-11-02T18:40:18Z"
@@ -238,9 +234,9 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-02T09:17:24Z",
+  "updatedAt": "2026-12-02T11:17:23Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -1341,6 +1337,22 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/67698-juleverksted-med-sunnmorsposten",
    "addedAt": "2026-11-27T10:32:50Z"
+  },
+  {
+   "id": "ingen-fasit-en-kveld-for-ungdom-i-idretten-dampsentralen",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "title": "INGEN FASIT - en kveld for ungdom i idretten",
+   "venue": "Dampsentralen",
+   "address": "",
+   "cat": "konsert",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.dampsentralen.no/kalender/8939xp3xcj6h96l-k89kn-2mahn-gclw3",
+   "addedAt": "2026-12-02T11:17:23Z"
   },
   {
    "id": "parken-44479-parken-kulturhus",
