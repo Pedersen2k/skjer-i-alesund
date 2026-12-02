@@ -234,9 +234,9 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-02T15:17:29Z",
+  "updatedAt": "2026-12-02T17:17:24Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -719,6 +719,25 @@
    "note": "Julekonsert. Rabatt: Student 250 kr. Barn under 12 år gratis.",
    "url": "https://ebillett.no/skruk",
    "addedAt": "2026-10-27T07:56:21Z"
+  },
+  {
+   "id": "ranglefredag-dampsentralen",
+   "date": "2026-12-04",
+   "time": "23:00",
+   "title": "RANGLEFREDAG",
+   "venue": "Dampsentralen",
+   "address": "",
+   "cat": "konsert",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "Flere forestillinger: 11. des.",
+   "uncertain": false,
+   "url": "https://www.dampsentralen.no/kalender/8939xp3xcj6h96l-k89kn-tp8km-fnfgz",
+   "moreShows": [
+    "2026-12-11T23:00"
+   ],
+   "addedAt": "2026-12-02T17:17:24Z"
   },
   {
    "id": "livrore-dj-liv-rore-moa",
