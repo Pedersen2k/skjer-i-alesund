@@ -334,10 +334,10 @@
     "cat": "julebord",
     "price": "",
     "priceMin": null,
-    "soldOut": false,
+    "soldOut": true,
     "uncertain": false,
     "url": "https://www.parkenhotel.no/post/julen-p%C3%A5-parken-2026",
-    "note": "Beatles-tributeband i Bankettsalen. Prisen inkluderer underholdning, stor varm julematbuffet, kaldtbord med blant annet spekemat og sjømat, kake- og dessertbord og kaffe. Pris og klokkeslett står ikke på hotellets side; bestilling på e-post til Scandic Parken."
+    "note": "Beatles-tributeband i Bankettsalen. Prisen inkluderer underholdning, stor varm julematbuffet, kaldtbord med blant annet spekemat og sjømat, kake- og dessertbord og kaffe. Pris og klokkeslett står ikke på hotellets side. Hotellet melder at kvelden er fullt booket."
   },
   {
     "id": "lysparken-spjelkavika-2026",
@@ -1254,5 +1254,20 @@
     "uncertain": false,
     "note": "Toner og tanker i galleriet: samtale med Joakim Magnus om det største mysteriet, og folketoner og julesalmer med Ragnhild og Jan Huse. Dørene åpner 19.00. Billett i døra.",
     "url": "https://linktr.ee/forumaalesund"
+  },
+  {
+    "id": "julebord-pa-ms-bruvik-12-des-2026",
+    "date": "2026-12-12",
+    "time": "19:30",
+    "title": "Julebord på MS Bruvik",
+    "venue": "MS Bruvik",
+    "address": "",
+    "cat": "julebord",
+    "price": "",
+    "priceMin": null,
+    "soldOut": false,
+    "uncertain": false,
+    "note": "Helaftens julebord på fjorden: tradisjonell julemat, dessert og kaffe. Fra Ålesund kl. 19:30, tilbake 23:30 (fra Langevåg kl. 19:00, tilbake 00:00). Pris står ikke på arrangørens side; bestilling og spørsmål til booking@cruise-service.no.",
+    "url": "https://www.cruise-service.no/en/event-details-1/julebord-pa-ms-bruvik-6"
   }
 ]
