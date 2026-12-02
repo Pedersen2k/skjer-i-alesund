@@ -238,9 +238,9 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-02T07:14:55Z",
+  "updatedAt": "2026-12-02T07:36:11Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 7,
+  "lastAdded": 3,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -474,6 +474,22 @@
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
+   "id": "hap-i-ei-gryte-julekonsert-alesund-kirke-2026",
+   "date": "2026-12-03",
+   "time": "18:00",
+   "title": "Håp i ei gryte – julekonsert",
+   "venue": "Ålesund kirke",
+   "address": "Kirkegata 2, 6004 Ålesund",
+   "cat": "konsert",
+   "price": "105 kr",
+   "priceMin": 105,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Julekonsert til inntekt for Frelsesarméens varmestue i Ålesund, med konferansier Yvonne Haagensen, Green Machine-bandet og flere musikere. Dørene åpner 17.00. Billett på forhånd anbefales; Vipps eller kontant i døra.",
+   "url": "https://frelsesarmeensrusomsorgaalesund.hoopla.no/event/385229809",
+   "addedAt": "2026-12-02T07:36:11Z"
+  },
+  {
    "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
    "date": "2026-12-03",
    "time": "18:30",
@@ -511,6 +527,22 @@
     "2026-12-18T21:00"
    ],
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "moljegapet-blandakor-julekonsert-skarbovik-kirke-2026",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "title": "Moljegapet blandakor i julestemning",
+   "venue": "Skarbøvik kirke",
+   "address": "Ole Thoresens gate 19, 6006 Ålesund",
+   "cat": "konsert",
+   "price": "200 kr",
+   "priceMin": 200,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Førjulskonsert med Moljegapet blandakor (dirigent Fred Røyseth), gjestesolist Einar Heen og pianist Eli-Marita Håker Holm. Barn under 12 år gratis. Vipps eller kontant ved inngangen.",
+   "url": "https://www.volsdalen.menighet.no/Aktiviteter/Artikler/Vis/ArticleId/77/Skarbovik-kirke",
+   "addedAt": "2026-12-02T07:36:11Z"
   },
   {
    "id": "juleinspirert-tapasbuffet-hotel-1904",
@@ -570,6 +602,22 @@
     "2026-12-11T18:30"
    ],
    "addedAt": "2026-11-10T08:20:11Z"
+  },
+  {
+   "id": "mens-vi-venter-forum-alesund-2026",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "title": "Mens vi venter",
+   "venue": "Forum Ålesund",
+   "address": "Kongens gate 24, 6002 Ålesund",
+   "cat": "konsert",
+   "price": "150 kr",
+   "priceMin": 150,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Toner og tanker i galleriet: samtale med Joakim Magnus om det største mysteriet, og folketoner og julesalmer med Ragnhild og Jan Huse. Dørene åpner 19.00. Billett i døra.",
+   "url": "https://linktr.ee/forumaalesund",
+   "addedAt": "2026-12-02T07:36:11Z"
   },
   {
    "id": "sip-and-decorate-racoon-coffee",
