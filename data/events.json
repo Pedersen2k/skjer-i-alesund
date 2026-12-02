@@ -238,9 +238,9 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-02T07:46:57Z",
+  "updatedAt": "2026-12-02T09:17:24Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 1,
+  "lastAdded": 0,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -501,6 +501,7 @@
    "priceMin": 699,
    "soldOut": false,
    "soldShows": [
+    "2026-12-03T18:30",
     "2026-12-04T18:30",
     "2026-12-04T21:00",
     "2026-12-05T18:30",
@@ -509,7 +510,7 @@
     "2026-12-12T18:30",
     "2026-12-18T18:30"
    ],
-   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 17.30. Utsolgt: 4. des, 5. des, 11. des, 12. des, 18. des. Flere forestillinger: 4. des, 5. des, 10. des, 11. des, 12. des m.fl.",
+   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 17.30. Utsolgt: 18:30, 4. des, 5. des, 11. des, 12. des, 18. des. Flere forestillinger: 4. des, 5. des, 10. des, 11. des, 12. des m.fl.",
    "uncertain": false,
    "url": "https://tikkio.com/events/62687-juleshow-pa-lovenvold-vol-4-0312",
    "moreShows": [
@@ -1927,6 +1928,7 @@
    "price": "520 kr",
    "priceMin": 520,
    "soldOut": false,
+   "few": true,
    "note": "Rabatt: Kulturtilbud 364 kr, DNB-kunde 416 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/64530-bigbang-terminalen-byscene",
@@ -3636,6 +3638,7 @@
    "price": "699 kr",
    "priceMin": 699,
    "soldOut": false,
+   "few": true,
    "note": "Dørene åpner 20.00. Rabatt: DBN-kunde 559 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/66142-synne-vo-her-vil-e-vaer-norgesturne-terminalen-byscene",
