@@ -238,9 +238,9 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-02T06:56:27Z",
+  "updatedAt": "2026-12-02T07:14:55Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 7,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -374,6 +374,22 @@
    "uncertain": false,
    "url": "https://billetto.no/e/kransekurs-og-forjulskos-fabrikken-24-november-billetter-2096649",
    "addedAt": "2026-11-26T00:59:49Z"
+  },
+  {
+   "id": "jul-i-sentrum-langapent-i-apotekergata-2026",
+   "date": "2026-12-03",
+   "time": "11:00",
+   "title": "Jul i sentrum – Langåpent i Apotekergata",
+   "venue": "Jugendstilsenteret og KUBE",
+   "address": "Apotekergata 16, 6004 Ålesund",
+   "cat": "happening",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Langåpent til kl. 18: Jugendstilsenteret og KUBE, Sverre Eidsvik Skipshandel, Butikken på hjørnet og Galleri Artifex. Gratis å gå i den julepyntede gata; i museet er det 2 for 1 på inngangsbilletter, og alle som kjøper billett er med i trekningen av et Viti-årskort. 25 % rabatt i delishopen hos Butikken på hjørnet.",
+   "url": "https://www.vitimusea.no/musea/jugendstilsenteret-kube",
+   "addedAt": "2026-12-02T07:14:55Z"
   },
   {
    "id": "parken-49740-parken-kulturhus",
@@ -1312,6 +1328,22 @@
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
+   "id": "taretausenes-julekonsert-borgund-kirke-2026",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "title": "Taretausenes julekonsert",
+   "venue": "Borgund kirke",
+   "address": "Borgundgavlen 30, 6015 Ålesund",
+   "cat": "konsert",
+   "price": "250 kr",
+   "priceMin": 250,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Stemningsfull og tradisjonsrik julekonsert med Taretausene, solistinnslag av egne korister, dirigent Turid Skjelten, pianist Johan Sewerin og saksofonist Håkon Hagen Knudsen. Barn under 12 år gratis. Forhåndssalg på Vipps til 127152 (merk «julekonsert Borgund») eller hos korist; billetter selges også i døra.",
+   "url": "https://www.borgund.menighet.no/",
+   "addedAt": "2026-12-02T07:14:55Z"
+  },
+  {
    "id": "atte-dager-pa-oya-scandic-hotel-amfi-inngang-pa-hjornet-over",
    "date": "2026-12-10",
    "time": "19:30",
@@ -1390,6 +1422,22 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/49005-gjermund-larsen-trio/",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "hver-gang-vi-motes-i-jula-sunde-fjord-hotel-2026",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "title": "Hver gang vi møtes – i jula",
+   "venue": "Sunde Fjord Hotel",
+   "address": "Sundevegen 164, 6037 Eidsnes",
+   "cat": "konsert",
+   "price": "270 kr",
+   "priceMin": 270,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Lokal førjulskonsert med solister, kor, allsang og husband. På Sula.",
+   "url": "https://tikkio.com/events/67699-hver-gang-vi-motes-i-jula",
+   "addedAt": "2026-12-02T07:14:55Z"
   },
   {
    "id": "robert-post-kaab-2026",
@@ -1659,6 +1707,22 @@
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
+   "id": "musikk-under-julestjernen-spjelkavik-kirke-2026",
+   "date": "2026-12-15",
+   "time": "18:30",
+   "title": "Musikk under julestjernen – en julefortelling",
+   "venue": "Spjelkavik kirke",
+   "address": "Vestmoa 20, 6018 Ålesund",
+   "cat": "konsert",
+   "price": "200 kr",
+   "priceMin": 100,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Julekonsert med Musikklaget Brage (dirigent Nick Ost) og Spjelkavik skolekorps som gjester. Julefavoritter, Broadway- og Frozen-musikk, og en julefortelling som leses underveis. Voksne 200 kr, barn 100 kr, barn og ungdom i korpsgenser 50 kr. Dørene åpner 18.10.",
+   "url": "https://musikklagetbrage.no/",
+   "addedAt": "2026-12-02T07:14:55Z"
+  },
+  {
    "id": "viti-babyomvisning-i-jugendstilsenteret-jugendstilsenteret-o",
    "date": "2026-12-16",
    "time": "12:00",
@@ -1771,6 +1835,22 @@
    "uncertain": true,
    "url": "https://livrore.no/event/musikkquiz-med-oystein-pa-liv-rore-pm20s7yfwv/",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "juletapas-pa-rorbua-2026",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "title": "Juletapas på Rorbua",
+   "venue": "Rorbua under Vegsundbroa",
+   "address": "Kongshaugstranda 9, 6037 Eidsnes",
+   "cat": "happening",
+   "price": "499 kr",
+   "priceMin": 499,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Rorbua åpner for en koselig førjulskveld kl. 18–23, med juletapastallerken for de som ønsker det. Aldersgrense 18 år. På Sula.",
+   "url": "https://tikkio.com/events/67923-juletapas-pa-rorbua",
+   "addedAt": "2026-12-02T07:14:55Z"
   },
   {
    "id": "bigbang-terminalen-byscene",
@@ -2066,6 +2146,22 @@
    "addedAt": "2026-11-30T12:01:14Z"
   },
   {
+   "id": "heim-til-jul-kaab-2026",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "title": "Heim til jul",
+   "venue": "KaaB Bryggeri",
+   "address": "Geilneset 16, 6030 Langevåg",
+   "cat": "happening",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Kveld på KaaB Bryggeri i Langevåg (Sula), kl. 19–01. Aldersgrense 20 år.",
+   "url": "https://tikkio.com/events/67749-heim-til-jul",
+   "addedAt": "2026-12-02T07:14:55Z"
+  },
+  {
    "id": "flyt-bar-romjulsfest-alesund-ms-bruvik",
    "date": "2026-12-26",
    "time": "20:00",
@@ -2208,6 +2304,22 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/67806-julejazz-26",
    "addedAt": "2026-11-30T19:17:26Z"
+  },
+  {
+   "id": "romjulsballuba-kaab-2026",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "title": "Romjulsballuba",
+   "venue": "KaaB Bryggeri",
+   "address": "Geilneset 16, 6030 Langevåg",
+   "cat": "happening",
+   "price": "1499 kr",
+   "priceMin": 1499,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Gastronomisk romjulsutskeiing med Nesjemat og KaaB Bryggeri: ni kreative smårettar og fem håndverksøl tilpasset maten, alkoholfritt alternativ. Dørene åpner 18.00. Aldersgrense 20 år. Prisen er per person. På Sula.",
+   "url": "https://tikkio.com/events/67743-romjulsbaluba",
+   "addedAt": "2026-12-02T07:14:55Z"
   },
   {
    "id": "singeltreff-alesund-romjulsfest-30-45-ar-thon-hotel-alesund",
