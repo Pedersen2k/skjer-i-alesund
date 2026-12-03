@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-03T15:22:09Z",
+  "updatedAt": "2026-12-03T17:22:18Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -660,7 +660,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/9d304663-4dbc-4b16-9c72-97b1b433a6d5",
+     "url": "",
      "club": false
     },
     {
@@ -792,7 +792,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/3ac73cc8-58ea-486c-b6f7-77be9bcfcd3f",
+     "url": "",
      "club": false
     },
     {
@@ -1360,7 +1360,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/8089c124-78a4-468e-b442-b58cd3c8f2ec",
+     "url": "",
      "club": true
     },
     {
@@ -1441,6 +1441,7 @@
    "age": 0,
    "minutes": 86,
    "genres": [
+    "Dokumentar",
     "Familiefilm"
    ],
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/e796551111af9fba503fffcbd45d77f4a13d0521-1080x1527.png?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
@@ -1599,7 +1600,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/36c840c7-fd7c-4e44-80d6-7075c793d46b",
+     "url": "",
      "club": false
     },
     {
@@ -1860,7 +1861,7 @@
      "tags": [
       "Dolby Atmos"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/bb78dfba-16bb-4f68-91ca-d2a5b87af2b4",
+     "url": "",
      "club": false
     },
     {
