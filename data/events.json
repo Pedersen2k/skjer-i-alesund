@@ -224,13 +224,21 @@
    "vinkurs-med-tema-nizza-docg-vino-bar": [
     "2026-10-19T12:59:56Z",
     "2026-12-03T09:03:18Z"
+   ],
+   "viti-lansering-aarbok-for-sunnmoere-2026-102-aargang-sunnmor": [
+    "2026-11-10T08:20:11Z",
+    "2026-12-03T19:17:22Z"
+   ],
+   "livrore-2026-12-03-musikkquiz-med-oystein-liv-rore-moa": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-03T19:17:22Z"
    ]
   },
   "tikkioChecked": [
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-03T17:17:26Z",
+  "updatedAt": "2026-12-03T19:17:22Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -263,35 +271,6 @@
    "note": "Langåpent til kl. 18: Jugendstilsenteret og KUBE, Sverre Eidsvik Skipshandel, Butikken på hjørnet og Galleri Artifex. Gratis å gå i den julepyntede gata; i museet er det 2 for 1 på inngangsbilletter, og alle som kjøper billett er med i trekningen av et Viti-årskort. 25 % rabatt i delishopen hos Butikken på hjørnet.",
    "url": "https://www.vitimusea.no/musea/jugendstilsenteret-kube",
    "addedAt": "2026-12-02T07:14:55Z"
-  },
-  {
-   "id": "notteknekkeren-arbeideren-kulturhus",
-   "date": "2026-12-03",
-   "time": "18:00",
-   "title": "Nøtteknekkeren",
-   "venue": "Arbeideren kulturhus",
-   "address": "Lorkenesgata 2, 6002 Ålesund",
-   "cat": "show",
-   "price": "299 kr",
-   "priceMin": 299,
-   "soldOut": true,
-   "shows": [
-    [
-     "2026-12-03T18:00",
-     "sold"
-    ],
-    [
-     "2026-12-04T18:00",
-     "sold"
-    ]
-   ],
-   "note": "Premiere 1. desember. Dørene åpner 17.30.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/66799-notteknekkeren-gr-1",
-   "moreShows": [
-    "2026-12-04T18:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "parken-49740-parken-kulturhus",
@@ -344,38 +323,6 @@
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
-   "id": "viti-lansering-aarbok-for-sunnmoere-2026-102-aargang-sunnmor",
-   "date": "2026-12-03",
-   "time": "18:00",
-   "title": "Lansering: Årbok for Sunnmøre 2026, 102. årgang",
-   "venue": "Sunnmøre museum",
-   "address": "Museumsvegen 12, 6015 Ålesund",
-   "cat": "happening",
-   "price": "Gratis",
-   "priceMin": 0,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.vitimusea.no/arrangement/lansering-aarbok-for-sunnmoere-2026-102-aargang",
-   "addedAt": "2026-11-10T08:20:11Z"
-  },
-  {
-   "id": "livrore-2026-12-03-musikkquiz-med-oystein-liv-rore-moa",
-   "date": "2026-12-03",
-   "time": "18:00",
-   "title": "Musikkquiz med Øystein",
-   "venue": "Liv & Røre Moa",
-   "address": "Langelandsvegen 35, 6010 Ålesund",
-   "cat": "quiz",
-   "price": "75 kr",
-   "priceMin": 75,
-   "soldOut": false,
-   "note": "Aldersgrense 20 år. Arrangementssiden sier kl. 18:00, men teksten under sier kl. 19:00. Sjekk hos Liv & Røre.",
-   "uncertain": true,
-   "url": "https://livrore.no/event/musikkquiz-med-oystein-pa-liv-rore-xtcn6lg85c/",
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
    "id": "hap-i-ei-gryte-julekonsert-alesund-kirke-2026",
    "date": "2026-12-03",
    "time": "18:00",
@@ -392,46 +339,6 @@
    "addedAt": "2026-12-02T07:36:11Z"
   },
   {
-   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
-   "date": "2026-12-03",
-   "time": "18:30",
-   "title": "Juleshow på Løvenvold Vol. 4",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata 11, 6002 Ålesund",
-   "cat": "standup",
-   "price": "699 kr",
-   "priceMin": 699,
-   "soldOut": false,
-   "soldShows": [
-    "2026-12-03T18:30",
-    "2026-12-04T18:30",
-    "2026-12-04T21:00",
-    "2026-12-05T18:30",
-    "2026-12-05T21:00",
-    "2026-12-11T18:30",
-    "2026-12-12T18:30",
-    "2026-12-18T18:30"
-   ],
-   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 17.30. Utsolgt: 18:30, 4. des, 5. des, 11. des, 12. des, 18. des. Flere forestillinger: 4. des, 5. des, 10. des, 11. des, 12. des m.fl.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/62687-juleshow-pa-lovenvold-vol-4-0312",
-   "moreShows": [
-    "2026-12-04T18:30",
-    "2026-12-04T21:00",
-    "2026-12-05T18:30",
-    "2026-12-05T21:00",
-    "2026-12-10T18:30",
-    "2026-12-11T18:30",
-    "2026-12-11T21:00",
-    "2026-12-12T18:30",
-    "2026-12-12T21:00",
-    "2026-12-17T18:30",
-    "2026-12-18T18:30",
-    "2026-12-18T21:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
    "id": "moljegapet-blandakor-julekonsert-skarbovik-kirke-2026",
    "date": "2026-12-03",
    "time": "18:30",
@@ -446,6 +353,36 @@
    "note": "Førjulskonsert med Moljegapet blandakor (dirigent Fred Røyseth), gjestesolist Einar Heen og pianist Eli-Marita Håker Holm. Barn under 12 år gratis. Vipps eller kontant ved inngangen.",
    "url": "https://www.volsdalen.menighet.no/Aktiviteter/Artikler/Vis/ArticleId/77/Skarbovik-kirke",
    "addedAt": "2026-12-02T07:36:11Z"
+  },
+  {
+   "id": "notteknekkeren-arbeideren-kulturhus",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "title": "Nøtteknekkeren",
+   "venue": "Arbeideren kulturhus",
+   "address": "Lorkenesgata 2, 6002 Ålesund",
+   "cat": "show",
+   "price": "299 kr",
+   "priceMin": 299,
+   "soldOut": false,
+   "few": true,
+   "shows": [
+    [
+     "2026-12-04T18:00",
+     "sold"
+    ],
+    [
+     "2026-12-05T13:00",
+     "few"
+    ]
+   ],
+   "note": "Premiere 1. desember. Dørene åpner 17.30.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/66800-notteknekkeren-gr-2",
+   "moreShows": [
+    "2026-12-05T13:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "juleinspirert-tapasbuffet-hotel-1904",
@@ -469,6 +406,44 @@
     "2026-12-19T18:00"
    ],
    "addedAt": "2026-10-26T20:53:51Z"
+  },
+  {
+   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "title": "Juleshow på Løvenvold Vol. 4",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata 11, 6002 Ålesund",
+   "cat": "standup",
+   "price": "699 kr",
+   "priceMin": 699,
+   "soldOut": false,
+   "soldShows": [
+    "2026-12-04T18:30",
+    "2026-12-04T21:00",
+    "2026-12-05T18:30",
+    "2026-12-05T21:00",
+    "2026-12-11T18:30",
+    "2026-12-12T18:30",
+    "2026-12-18T18:30"
+   ],
+   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 17.30. Også kl. 21:00. Utsolgt: 18:30, 21:00, 5. des, 11. des, 12. des, 18. des. Flere forestillinger: 5. des, 10. des, 11. des, 12. des, 17. des m.fl.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/62688-juleshow-pa-lovenvold-vol-4-0412",
+   "moreShows": [
+    "2026-12-04T21:00",
+    "2026-12-05T18:30",
+    "2026-12-05T21:00",
+    "2026-12-10T18:30",
+    "2026-12-11T18:30",
+    "2026-12-11T21:00",
+    "2026-12-12T18:30",
+    "2026-12-12T21:00",
+    "2026-12-17T18:30",
+    "2026-12-18T18:30",
+    "2026-12-18T21:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "julekonsert-spjelkavik-kyrkje-spjelkavik-kyrkje",
@@ -3404,8 +3379,6 @@
    "price": "261–320 kr",
    "priceMin": 261,
    "soldOut": false,
-   "few": true,
-   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/47488-kakejazz/",
@@ -3476,6 +3449,8 @@
    "price": "470 kr",
    "priceMin": 470,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51479-dyrene-i-hakkebakkeskogen/",
@@ -3721,6 +3696,8 @@
    "price": "260–485 kr",
    "priceMin": 260,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51565-vekslepenger/",
@@ -3917,6 +3894,8 @@
    "price": "200–325 kr",
    "priceMin": 200,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51478-hamlet/",
@@ -4206,6 +4185,8 @@
    "price": "195–505 kr",
    "priceMin": 195,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51912-prima-facie/",
