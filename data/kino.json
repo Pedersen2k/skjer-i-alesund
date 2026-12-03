@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-03T05:21:47Z",
+  "updatedAt": "2026-12-03T07:22:07Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -842,6 +842,29 @@
      ],
      "url": "https://www.odeonkino.no/booking/kjop/62404ea9-2680-47bd-967c-80637bc4ba3d",
      "club": false
+    }
+   ]
+  },
+  {
+   "id": "EDI20261256",
+   "title": "I Play Rocky",
+   "age": 9,
+   "minutes": 128,
+   "genres": [
+    "Drama",
+    "Komedie"
+   ],
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/f869e2eea56dd0e9842f75047aa53db4473eed45-1080x1543.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "premiere": "2026-12-25",
+   "shows": [
+    {
+     "start": "2026-12-12T17:45:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/8fd5109e-e1da-4eee-87b1-beeef53ee208",
+     "club": true
     }
    ]
   },
