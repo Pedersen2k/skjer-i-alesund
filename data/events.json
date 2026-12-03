@@ -230,7 +230,7 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-03T09:03:18Z",
+  "updatedAt": "2026-12-03T11:17:27Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -4145,6 +4145,8 @@
    "price": "185 kr",
    "priceMin": 185,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51632-unge-solister/",
@@ -4179,6 +4181,8 @@
    "price": "135–435 kr",
    "priceMin": 135,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51633-bettan-med-symfonisk-tonefolge/",
