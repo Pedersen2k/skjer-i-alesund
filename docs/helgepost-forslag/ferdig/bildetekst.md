@@ -11,14 +11,15 @@ Hva skjer i Ålesund denne helgen? 🌊 Her er HELE helga, 4.–6. desember: 41 
 🎄 FREDAG
 • Juleshow på Løvenvold Vol. 4 (18:30 og 21:00)
 • SKRUK – Medan vi ventar i Ålesund kirke (21:00)
-• Mens vi venter på Forum (19:30, 150 kr)
+• «Mens vi venter» på Forum Ålesund (19:30, 150 kr)
 • Putti Plutti Pott, Nøtteknekkeren, julekonserter og DJ til langt på natt
 
 🎁 LØRDAG
 • Aalesund – Bodø/Glimt på Color Line Stadion (16:00)
 • Kamelen på Terminalen Byscene (21:00)
 • Slaget om Sunnmøres beste juleøl hos KaaB Bryggeri (18:00)
-• Julenissen på Devoldfabrikken, julemarked og barneridning (gratis)
+• Julenissen kommer til Devoldfabrikken (12:00)
+• Gratis: julemarked på Hatlane skole og julehester på Borgund Dyreklubb
 
 🕯️ SØNDAG
 • Adventskonsert med AaUM i Ålesund kirke (18:00, gratis)
