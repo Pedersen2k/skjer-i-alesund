@@ -160,3 +160,20 @@ def fit_font(dr, text, name, width, start=700, step=6):
     while s > 20 and dr.textlength(text, font=F(name, s)) > width:
         s -= step
     return F(name, s), s
+
+
+# Sone per sted (grov, til tegnet kart og gruppering). Ukjent plassering = «Andre steder».
+ZONE = {
+    "Parken kulturhus": "Sentrum", "Arbeideren kulturhus": "Sentrum", "Thon Hotel Ålesund": "Sentrum", "Løvenvold Theater": "Sentrum",
+    "Forum Ålesund": "Sentrum", "Racoon Coffee": "Sentrum", "Venterommet, Terminalen": "Sentrum", "Terminalen Byscene": "Sentrum",
+    "Ålesund kirke": "Sentrum", "Dampsentralen": "Sentrum", "Ålesund bibliotek": "Sentrum", "Kreativklynge": "Sentrum",
+    "Mottaket Kunstscene": "Sentrum", "Bryt Tapas": "Sentrum", "Sobra Scene": "Sentrum",
+    "Liv & Røre Moa": "Moa og Spjelkavik", "Spjelkavik kirke": "Moa og Spjelkavik", "Spjelkavikhallen": "Moa og Spjelkavik",
+    "Devoldfabrikken": "Langevåg", "KaaB Bryggeri": "Langevåg", "Langevåg kyrkje": "Langevåg",
+    "Kulturhuset Varde": "Borgund", "Sunnmøre museum": "Borgund", "Borgund Dyreklubb": "Borgund",
+    "Color Line Stadion": "Stadion",
+}
+
+
+def zone(e):
+    return ZONE.get(e["venue"], "Andre steder")
