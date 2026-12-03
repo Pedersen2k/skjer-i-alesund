@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-03T19:21:46Z",
+  "updatedAt": "2026-12-03T21:22:39Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -135,6 +135,15 @@
      "club": false
     },
     {
+     "start": "2026-12-16T16:15:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/518a6910-04d2-4469-b79b-248bc57b02f0",
+     "club": false
+    },
+    {
      "start": "2026-12-16T16:45:00",
      "screen": "4",
      "tags": [],
@@ -197,6 +206,15 @@
      "club": false
     },
     {
+     "start": "2026-12-17T15:15:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/8cc36030-0476-4dac-ac77-2434e81a1cf9",
+     "club": false
+    },
+    {
      "start": "2026-12-17T17:45:00",
      "screen": "1 isense",
      "tags": [],
@@ -210,6 +228,15 @@
       "LUXE"
      ],
      "url": "https://www.odeonkino.no/booking/kjop/b8678626-d047-427c-b4b0-c2cf2ad8ceb5",
+     "club": false
+    },
+    {
+     "start": "2026-12-17T19:30:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/5b582012-6519-4098-8c98-0c21a10e710a",
      "club": false
     },
     {
@@ -243,6 +270,15 @@
      "club": false
     },
     {
+     "start": "2026-12-18T15:15:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/e72683e2-754b-42f0-b805-4cfb298abcda",
+     "club": false
+    },
+    {
      "start": "2026-12-18T17:45:00",
      "screen": "1 isense",
      "tags": [],
@@ -256,6 +292,15 @@
       "LUXE"
      ],
      "url": "https://www.odeonkino.no/booking/kjop/8aea6b34-01aa-4ed9-8187-44a569e1fe0a",
+     "club": false
+    },
+    {
+     "start": "2026-12-18T19:30:00",
+     "screen": "Sal 5",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/96942eb2-6d1d-4400-b9bb-dd579b1061fb",
      "club": false
     },
     {
@@ -279,6 +324,15 @@
      "screen": "1 isense",
      "tags": [],
      "url": "https://www.odeonkino.no/booking/kjop/169ee446-70a5-4a33-a613-9ee89770cd87",
+     "club": false
+    },
+    {
+     "start": "2026-12-19T15:15:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/53741dd4-6d90-4867-aa13-996802116588",
      "club": false
     },
     {
@@ -512,6 +566,15 @@
      "club": false
     },
     {
+     "start": "2026-12-19T21:45:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/bc75729e-fa45-4dc5-84d8-a1c103ef6b2d",
+     "club": false
+    },
+    {
      "start": "2026-12-20T17:30:00",
      "screen": "3",
      "tags": [],
@@ -539,7 +602,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/c4953438-79ec-4935-b0bf-ce037e66407a",
+     "url": "",
      "club": false
     },
     {
@@ -1561,7 +1624,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/c93350f6-3ca4-4ca7-af86-0b9c9cf1029f",
+     "url": "",
      "club": false
     }
    ]
@@ -1870,7 +1933,7 @@
      "tags": [
       "Dolby Atmos"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/141d943f-08fb-4961-a576-583a0f771c17",
+     "url": "",
      "club": false
     },
     {
