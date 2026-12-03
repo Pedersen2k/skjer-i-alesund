@@ -95,7 +95,12 @@ def day_slide(d, items, part, parts):
                 dr.text(((pb[0] + pb[2]) / 2, mid + 1), pr, font=pf, fill=CREAM, anchor="mm")
         room = W - M - tx - pw - 18
         ft, fv = F(BRI, int(38 * k)), F(INS, int(26 * k))
-        dr.text((tx, mid - 6 * k), fit(dr, no_emoji(e["title"]), ft, room), font=ft, fill=CREAM, anchor="ls")
+        title = no_emoji(e["title"])
+        for sh in (38, 35, 32, 30):  # krymp skriften litt før tittelen kortes ned
+            ft = F(BRI, int(sh * k))
+            if tw(dr, title, ft) <= room:
+                break
+        dr.text((tx, mid - 6 * k), fit(dr, title, ft, room), font=ft, fill=CREAM, anchor="ls")
         dr.text((tx, mid + 8 * k), fit(dr, e["venue"], fv, room), font=fv, fill=SAGE, anchor="lt")
         y += rh
     dr.text((M, H - 60), "alle priser og billetter: kaskjerda.no", font=F(INS, 28), fill=CREAM, anchor="lm")
