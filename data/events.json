@@ -220,13 +220,17 @@
    "mannskoret-varde-julekonsert-borgund-kirke": [
     "2026-10-28T14:09:45Z",
     "2026-11-29T19:17:24Z"
+   ],
+   "vinkurs-med-tema-nizza-docg-vino-bar": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-03T09:03:18Z"
    ]
   },
   "tikkioChecked": [
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-03T07:17:25Z",
+  "updatedAt": "2026-12-03T09:03:18Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -2623,22 +2627,6 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/67280-olsmaking-pa-kaab",
    "addedAt": "2026-11-10T16:13:41Z"
-  },
-  {
-   "id": "vinkurs-med-tema-nizza-docg-vino-bar",
-   "date": "2027-01-22",
-   "time": "18:00",
-   "title": "Vinkurs med Tema NIZZA DOCG",
-   "venue": "Vino Bar",
-   "address": "Apotekergata 10, 6004 Ålesund",
-   "cat": "happening",
-   "price": "795 kr",
-   "priceMin": 795,
-   "soldOut": true,
-   "note": "",
-   "uncertain": false,
-   "url": "https://vinobar.no/product/vinkurs-med-tema-nizza-docg-22-01-2027-kl-1800/",
-   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "slomosa-terminalen-byscene",
