@@ -48,7 +48,7 @@ def record(img, c, r, lcolor, text=""):
 
 def cover(evs, s, e):
     img = paper()
-    sunburst(img, (W / 2, 720), "#e8c88a", 24, 120)
+    sunburst(img, (W / 2, 800), "#e8c88a", 24, 120)
     dr = ImageDraw.Draw(img)
     dr.rectangle((30, 30, W - 30, H - 30), outline=INK, width=6)
     dr.text((W / 2, 92), "SKJER I ÅLESUND PRESENTERER", font=F(INS, 30), fill=INK, anchor="mm")
@@ -56,10 +56,10 @@ def cover(evs, s, e):
     for off, col in ((8, INK), (0, ORG)):
         dr.text((W / 2 + off, 130 + off), "HELGA", font=f, fill=col, anchor="ma")
     dr.text((W / 2, 130 + int(sz * 1.3) + 14), f"LIVE  {s.day}.–{e.day}. DESEMBER", font=F(BIG, 84), fill=INK, anchor="ma")
-    record(img, (W / 2, 880), 330, TEAL)
+    record(img, (W / 2, 960), 300, TEAL)
     dr = ImageDraw.Draw(img)
-    dr.text((W / 2, 842), "41 SPOR", font=F(BIG, 82), fill=PAPER, anchor="mm") if len(evs) == 41 else dr.text((W / 2, 842), f"{len(evs)} SPOR", font=F(BIG, 82), fill=PAPER, anchor="mm")
-    dr.text((W / 2, 922), "SIDE A · B · C", font=F(INS, 28), fill=PAPER, anchor="mm")
+    dr.text((W / 2, 925), "41 SPOR", font=F(BIG, 82), fill=PAPER, anchor="mm") if len(evs) == 41 else dr.text((W / 2, 925), f"{len(evs)} SPOR", font=F(BIG, 82), fill=PAPER, anchor="mm")
+    dr.text((W / 2, 1005), "SIDE A · B · C", font=F(INS, 28), fill=PAPER, anchor="mm")
     dr.text((W / 2, H - 78), "STEREO  ·  PLAY LOUD  ·  SVEIP FOR SPORLISTA", font=F(INS, 24), fill=INK, anchor="mm")
     return img
 
