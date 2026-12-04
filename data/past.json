@@ -2532,6 +2532,23 @@
    "last": "2026-12-03"
   },
   {
+   "id": "julefest-for-danseglade-varde",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "title": "Julefest for danseglade",
+   "venue": "Kulturhuset Varde",
+   "address": "Borgundvegen 393, 6015 Ålesund",
+   "cat": "happening",
+   "price": "300 kr",
+   "priceMin": 300,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Dans til Mona Jill Trio kl. 20–23:30, med spekemat. Swing, tango, svensk bugg eller linedance. Bindende påmelding på SMS (se arrangøren).",
+   "url": "https://www.vardehuset.no/",
+   "addedAt": "2026-11-10T08:20:11Z",
+   "last": "2026-12-04"
+  },
+  {
    "id": "julekonsert-spjelkavik-kyrkje-spjelkavik-kyrkje",
    "date": "2026-12-04",
    "time": "18:30",
@@ -2549,6 +2566,40 @@
    "last": "2026-12-04"
   },
   {
+   "id": "karaoke-pa-venterommet-venterommet-terminalen",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "title": "Karaoke på Venterommet",
+   "venue": "Venterommet, Terminalen",
+   "address": "Keiser Wilhelms g. 6, 6003 Ålesund",
+   "cat": "happening",
+   "price": "100 kr",
+   "priceMin": 100,
+   "soldOut": false,
+   "note": "Rabatt: Studentbillett 50 kr.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67609-karaoke-pa-venterommet-eventuell-x-terminalen",
+   "addedAt": "2026-11-16T14:38:13Z",
+   "last": "2026-12-04"
+  },
+  {
+   "id": "mens-vi-venter-forum-alesund-2026",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "title": "Mens vi venter",
+   "venue": "Forum Ålesund",
+   "address": "Kongens gate 24, 6002 Ålesund",
+   "cat": "konsert",
+   "price": "150 kr",
+   "priceMin": 150,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Toner og tanker i galleriet: samtale med Joakim Magnus om det største mysteriet, og folketoner og julesalmer med Ragnhild og Jan Huse. Dørene åpner 19.00. Billett i døra.",
+   "url": "https://linktr.ee/forumaalesund",
+   "addedAt": "2026-12-02T07:36:11Z",
+   "last": "2026-12-04"
+  },
+  {
    "id": "sip-and-decorate-racoon-coffee",
    "date": "2026-12-04",
    "time": "20:00",
@@ -2563,6 +2614,23 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/67740-sip-and-decorate",
    "addedAt": "2026-11-21T20:54:37Z",
+   "last": "2026-12-04"
+  },
+  {
+   "id": "skruk-medan-vi-ventar-alesund-kirke-2026",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "title": "SKRUK – Medan vi ventar",
+   "price": "490 kr",
+   "priceMin": 490,
+   "venue": "Ålesund kirke",
+   "address": "Kirkegata 2, 6004 Ålesund",
+   "cat": "konsert",
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Julekonsert. Rabatt: Student 250 kr. Barn under 12 år gratis.",
+   "url": "https://ebillett.no/skruk",
+   "addedAt": "2026-10-27T07:56:21Z",
    "last": "2026-12-04"
   }
  ]

@@ -1,10 +1,6 @@
 {
  "meta": {
   "gone": {
-   "parken-50888-parken-kulturhus": [
-    "2026-10-19T12:59:56Z",
-    "2026-11-04T21:58:19Z"
-   ],
    "livrore-2026-11-05-musikkquiz-med-oystein-liv-rore-moa": [
     "2026-10-19T12:59:56Z",
     "2026-11-05T20:03:59Z"
@@ -247,7 +243,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-04T21:17:22Z",
+  "updatedAt": "2026-12-04T23:55:54Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -265,335 +261,6 @@
   ]
  },
  "events": [
-  {
-   "id": "parken-49740-parken-kulturhus",
-   "date": "2026-12-04",
-   "time": "18:00",
-   "title": "Putti Plutti Pott",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "barn",
-   "price": "350 kr",
-   "priceMin": 350,
-   "soldOut": true,
-   "shows": [
-    [
-     "2026-12-04T18:00",
-     "sold"
-    ],
-    [
-     "2026-12-05T13:00",
-     "sold"
-    ],
-    [
-     "2026-12-05T16:00",
-     "sold"
-    ],
-    [
-     "2026-12-06T13:00",
-     "sold"
-    ],
-    [
-     "2026-12-06T16:00",
-     "sold"
-    ]
-   ],
-   "statusSrc": "parken",
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/49740-putti-plutti-pott/",
-   "moreShows": [
-    "2026-12-05T13:00",
-    "2026-12-05T16:00",
-    "2026-12-06T13:00",
-    "2026-12-06T16:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "juleinspirert-tapasbuffet-hotel-1904",
-   "date": "2026-12-04",
-   "time": "18:00",
-   "title": "Juleinspirert tapasbuffét",
-   "venue": "Hotel 1904",
-   "address": "Løvenvoldgata 8, 6002 Ålesund",
-   "cat": "julebord",
-   "price": "995 kr",
-   "priceMin": 995,
-   "soldOut": false,
-   "note": "Hver fredag og lørdag i november og desember, kl. 18–22. Prisen er per person; endelig meny kommer. Bestill bord på nett hos hotellet. Siste dato står ikke på siden, vi viser til og med 19. desember.",
-   "uncertain": true,
-   "url": "https://1904.no/kalender/juleinspirert-tapas-buff%C3%A9t",
-   "moreShows": [
-    "2026-12-05T18:00",
-    "2026-12-11T18:00",
-    "2026-12-12T18:00",
-    "2026-12-18T18:00",
-    "2026-12-19T18:00"
-   ],
-   "addedAt": "2026-10-26T20:53:51Z"
-  },
-  {
-   "id": "jul-pa-molja-thon-hotel-alesund",
-   "date": "2026-12-04",
-   "time": "18:30",
-   "title": "Jul på Molja",
-   "venue": "Thon Hotel Ålesund",
-   "address": "Molovegen 6, 6004 Ålesund",
-   "cat": "show",
-   "price": "fra 550 kr",
-   "priceMin": 550,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Juleshow med Fredrik Steen og Jorunn Torsheim: parodier, standup og musikk. Peter Demirov (tangenter) og Lars Øverås (bass). Dørene åpner 18:00, 15 år. Billetter fra 550 kr på Billetto.",
-   "url": "https://billetto.no/e/jul-pa-molja-fredrik-steen-jorunn-torsheim-billetter-1901018",
-   "moreShows": [
-    "2026-12-05T18:30",
-    "2026-12-11T18:30"
-   ],
-   "addedAt": "2026-11-10T08:20:11Z"
-  },
-  {
-   "id": "mens-vi-venter-forum-alesund-2026",
-   "date": "2026-12-04",
-   "time": "19:30",
-   "title": "Mens vi venter",
-   "venue": "Forum Ålesund",
-   "address": "Kongens gate 24, 6002 Ålesund",
-   "cat": "konsert",
-   "price": "150 kr",
-   "priceMin": 150,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Toner og tanker i galleriet: samtale med Joakim Magnus om det største mysteriet, og folketoner og julesalmer med Ragnhild og Jan Huse. Dørene åpner 19.00. Billett i døra.",
-   "url": "https://linktr.ee/forumaalesund",
-   "addedAt": "2026-12-02T07:36:11Z"
-  },
-  {
-   "id": "julebord-pa-fabrikken-fabrikken-kulturscene",
-   "date": "2026-12-04",
-   "time": "20:00",
-   "title": "Julebord på Fabrikken",
-   "venue": "Fabrikken Kulturscene",
-   "address": "",
-   "cat": "julebord",
-   "price": "1350 kr",
-   "priceMin": 1350,
-   "soldOut": false,
-   "note": "Julemat, dinnershow og fest. Prisen er per person. Dørene åpner 19.00. Flere forestillinger: 5. des, 11. des, 12. des.",
-   "uncertain": false,
-   "url": "https://billetto.no/e/julebord-pa-fabrikken-billetter-1994054",
-   "moreShows": [
-    "2026-12-05T20:00",
-    "2026-12-11T20:00",
-    "2026-12-12T20:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "julebuffet-thon-hotel-alesund",
-   "date": "2026-12-04",
-   "time": "20:00",
-   "title": "Julebuffet på Thon Hotel Ålesund",
-   "venue": "Thon Hotel Ålesund",
-   "address": "Molovegen 6, 6004 Ålesund",
-   "cat": "julebord",
-   "price": "795 kr",
-   "priceMin": 795,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Ribbe, pinnekjøtt, medisterkaker og julepølser, kalde retter og desserter, fra kl. 20. Barn 6–12 år 350 kr, under 6 år gratis. Bordbestilling: alesund@thon.no.",
-   "url": "https://www.thonhotels.no/hoteller/norge/alesund/thon-hotel-alesund/",
-   "moreShows": [
-    "2026-12-05T20:00"
-   ],
-   "addedAt": "2026-11-10T08:20:11Z"
-  },
-  {
-   "id": "julefest-for-danseglade-varde",
-   "date": "2026-12-04",
-   "time": "20:00",
-   "title": "Julefest for danseglade",
-   "venue": "Kulturhuset Varde",
-   "address": "Borgundvegen 393, 6015 Ålesund",
-   "cat": "happening",
-   "price": "300 kr",
-   "priceMin": 300,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Dans til Mona Jill Trio kl. 20–23:30, med spekemat. Swing, tango, svensk bugg eller linedance. Bindende påmelding på SMS (se arrangøren).",
-   "url": "https://www.vardehuset.no/",
-   "addedAt": "2026-11-10T08:20:11Z"
-  },
-  {
-   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
-   "date": "2026-12-04",
-   "time": "21:00",
-   "title": "Juleshow på Løvenvold Vol. 4",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata 11, 6002 Ålesund",
-   "cat": "standup",
-   "price": "699 kr",
-   "priceMin": 699,
-   "soldOut": false,
-   "soldShows": [
-    "2026-12-04T21:00",
-    "2026-12-05T18:30",
-    "2026-12-05T21:00",
-    "2026-12-11T18:30",
-    "2026-12-12T18:30",
-    "2026-12-18T18:30"
-   ],
-   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 20.00. Utsolgt: 21:00, 5. des, 11. des, 12. des, 18. des. Flere forestillinger: 5. des, 10. des, 11. des, 12. des, 17. des m.fl.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/62702-ekstrashow-juleshow-pa-lovenvold-vol-4-0412",
-   "moreShows": [
-    "2026-12-05T18:30",
-    "2026-12-05T21:00",
-    "2026-12-10T18:30",
-    "2026-12-11T18:30",
-    "2026-12-11T21:00",
-    "2026-12-12T18:30",
-    "2026-12-12T21:00",
-    "2026-12-17T18:30",
-    "2026-12-18T18:30",
-    "2026-12-18T21:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "karaoke-pa-venterommet-venterommet-terminalen",
-   "date": "2026-12-04",
-   "time": "21:00",
-   "title": "Karaoke på Venterommet",
-   "venue": "Venterommet, Terminalen",
-   "address": "Keiser Wilhelms g. 6, 6003 Ålesund",
-   "cat": "happening",
-   "price": "100 kr",
-   "priceMin": 100,
-   "soldOut": false,
-   "note": "Rabatt: Studentbillett 50 kr.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/67609-karaoke-pa-venterommet-eventuell-x-terminalen",
-   "addedAt": "2026-11-16T14:38:13Z"
-  },
-  {
-   "id": "skruk-medan-vi-ventar-alesund-kirke-2026",
-   "date": "2026-12-04",
-   "time": "21:00",
-   "title": "SKRUK – Medan vi ventar",
-   "price": "490 kr",
-   "priceMin": 490,
-   "venue": "Ålesund kirke",
-   "address": "Kirkegata 2, 6004 Ålesund",
-   "cat": "konsert",
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Julekonsert. Rabatt: Student 250 kr. Barn under 12 år gratis.",
-   "url": "https://ebillett.no/skruk",
-   "addedAt": "2026-10-27T07:56:21Z"
-  },
-  {
-   "id": "ranglefredag-dampsentralen",
-   "date": "2026-12-04",
-   "time": "23:00",
-   "title": "RANGLEFREDAG",
-   "venue": "Dampsentralen",
-   "address": "",
-   "cat": "konsert",
-   "price": "",
-   "priceMin": null,
-   "soldOut": false,
-   "note": "Flere forestillinger: 11. des.",
-   "uncertain": false,
-   "url": "https://www.dampsentralen.no/kalender/8939xp3xcj6h96l-k89kn-tp8km-fnfgz",
-   "moreShows": [
-    "2026-12-11T23:00"
-   ],
-   "addedAt": "2026-12-02T17:17:24Z"
-  },
-  {
-   "id": "livrore-dj-liv-rore-moa",
-   "date": "2026-12-04",
-   "time": "23:00",
-   "title": "DJ hver helg",
-   "venue": "Liv & Røre Moa",
-   "address": "Langelandsvegen 35, 6010 Ålesund",
-   "cat": "klubb",
-   "price": "",
-   "priceMin": null,
-   "soldOut": false,
-   "note": "Nattklubb fredag og lørdag kl. 23–03, hver helg til 19. des. DJ-er: Sierra, Nic og Hamy.",
-   "uncertain": false,
-   "url": "https://livrore.no/dj-hver-helg-pa-liv-rore/",
-   "moreShows": [
-    "2026-12-05T23:00",
-    "2026-12-11T23:00",
-    "2026-12-12T23:00",
-    "2026-12-18T23:00",
-    "2026-12-19T23:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "julebuffet-brasserie-normandie-scandic-parken",
-   "date": "2026-12-04",
-   "time": "",
-   "title": "Julebuffet i Brasserie Normandie",
-   "venue": "Scandic Parken",
-   "address": "Storgata 16, 6002 Ålesund",
-   "cat": "julebord",
-   "price": "",
-   "priceMin": null,
-   "soldOut": false,
-   "uncertain": false,
-   "url": "https://www.parkenhotel.no/post/julen-p%C3%A5-parken-2026",
-   "note": "Stor varm julebuffet, dessertbuffet og kaffe, og trubadur i lobbybaren om kvelden. Også 20., 21. og 27. nov og 4. og 11. des. Pris og klokkeslett står ikke på hotellets side; bestilling på e-post til Scandic Parken.",
-   "moreShows": [
-    "2026-12-11"
-   ],
-   "addedAt": "2026-10-26T20:53:51Z"
-  },
-  {
-   "id": "afterwork-christmas-edition-quality-hotel-waterfront",
-   "date": "2026-12-04",
-   "time": "",
-   "title": "Afterwork – Christmas Edition",
-   "venue": "Quality Hotel Waterfront",
-   "address": "",
-   "cat": "julebord",
-   "price": "795 kr",
-   "priceMin": 795,
-   "soldOut": false,
-   "uncertain": false,
-   "url": "https://www.strawberry.no/hotell/norge/alesund/quality-hotel-waterfront-alesund/pakketilbud/julebord/",
-   "note": "Juletapasbuffet med ribbe, pinnekjøtt, julepølser og kålrabistappe, pluss asiatisk ribbe, julesild, bolinhos med pinnekjøtt og mer, og dessertbuffet med sjokoladefontene. Fredager og lørdager til 12. des. Prisen er per person. Klokkeslett står ikke på siden; bestill hos hotellet.",
-   "moreShows": [
-    "2026-12-05",
-    "2026-12-11",
-    "2026-12-12"
-   ],
-   "addedAt": "2026-10-26T21:12:29Z"
-  },
-  {
-   "id": "julegilde-quality-hotel-alesund",
-   "date": "2026-12-04",
-   "time": "",
-   "title": "Julegilde på Skansekaia",
-   "venue": "Quality Hotel Ålesund",
-   "address": "Sorenskriver Bulls gate 7, 6002 Ålesund",
-   "cat": "julebord",
-   "soldOut": false,
-   "uncertain": false,
-   "url": "https://www.strawberry.no/hotell/norge/alesund/quality-hotel-alesund/tilbud/promo/NO151-julebord/",
-   "price": "745 kr",
-   "priceMin": 745,
-   "note": "Buffet med varme, tradisjonelle retter og dessert, deretter DJ og dans. Fredager: også 27. nov, 4. og 11. des. Prisen er per person. Klokkeslett står ikke på siden; bestill hos hotellet.",
-   "moreShows": [
-    "2026-12-11"
-   ],
-   "addedAt": "2026-10-26T21:12:29Z"
-  },
   {
    "id": "kids-gingerbread-decorating-blend-by-racoon",
    "date": "2026-12-05",
@@ -743,6 +410,46 @@
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
+   "id": "parken-49740-parken-kulturhus",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "title": "Putti Plutti Pott",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "barn",
+   "price": "350 kr",
+   "priceMin": 350,
+   "soldOut": true,
+   "shows": [
+    [
+     "2026-12-05T13:00",
+     "sold"
+    ],
+    [
+     "2026-12-05T16:00",
+     "sold"
+    ],
+    [
+     "2026-12-06T13:00",
+     "sold"
+    ],
+    [
+     "2026-12-06T16:00",
+     "sold"
+    ]
+   ],
+   "statusSrc": "parken",
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/49740-putti-plutti-pott/",
+   "moreShows": [
+    "2026-12-05T16:00",
+    "2026-12-06T13:00",
+    "2026-12-06T16:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
    "id": "aafk-2026-12-05-aalesund-bodo-glimt",
    "date": "2026-12-05",
    "time": "16:00",
@@ -795,6 +502,28 @@
    "addedAt": "2026-11-24T17:17:24Z"
   },
   {
+   "id": "juleinspirert-tapasbuffet-hotel-1904",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "title": "Juleinspirert tapasbuffét",
+   "venue": "Hotel 1904",
+   "address": "Løvenvoldgata 8, 6002 Ålesund",
+   "cat": "julebord",
+   "price": "995 kr",
+   "priceMin": 995,
+   "soldOut": false,
+   "note": "Hver fredag og lørdag i november og desember, kl. 18–22. Prisen er per person; endelig meny kommer. Bestill bord på nett hos hotellet. Siste dato står ikke på siden, vi viser til og med 19. desember.",
+   "uncertain": true,
+   "url": "https://1904.no/kalender/juleinspirert-tapas-buff%C3%A9t",
+   "moreShows": [
+    "2026-12-11T18:00",
+    "2026-12-12T18:00",
+    "2026-12-18T18:00",
+    "2026-12-19T18:00"
+   ],
+   "addedAt": "2026-10-26T20:53:51Z"
+  },
+  {
    "id": "himmelske-juletoner-langevag-kyrkje-2026",
    "date": "2026-12-05",
    "time": "18:00",
@@ -825,6 +554,95 @@
    "note": "Trollbryggeriet, Molo, KaaB og Geiranger Bryggeri: smak åtte juleøl og finn din favoritt. Langevåg ligger på Sula.",
    "url": "https://tikkio.com/events/67733-slaget-om-sunnmores-beste-juleol",
    "addedAt": "2026-11-21T12:03:51Z"
+  },
+  {
+   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "title": "Juleshow på Løvenvold Vol. 4",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata 11, 6002 Ålesund",
+   "cat": "standup",
+   "price": "699 kr",
+   "priceMin": 699,
+   "soldOut": false,
+   "soldShows": [
+    "2026-12-05T18:30",
+    "2026-12-05T21:00",
+    "2026-12-11T18:30",
+    "2026-12-12T18:30",
+    "2026-12-18T18:30"
+   ],
+   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 17.30. Også kl. 21:00. Utsolgt: 18:30, 21:00, 11. des, 12. des, 18. des. Flere forestillinger: 10. des, 11. des, 12. des, 17. des, 18. des.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/62689-juleshow-pa-lovenvold-vol-4-0512",
+   "moreShows": [
+    "2026-12-05T21:00",
+    "2026-12-10T18:30",
+    "2026-12-11T18:30",
+    "2026-12-11T21:00",
+    "2026-12-12T18:30",
+    "2026-12-12T21:00",
+    "2026-12-17T18:30",
+    "2026-12-18T18:30",
+    "2026-12-18T21:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "jul-pa-molja-thon-hotel-alesund",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "title": "Jul på Molja",
+   "venue": "Thon Hotel Ålesund",
+   "address": "Molovegen 6, 6004 Ålesund",
+   "cat": "show",
+   "price": "fra 550 kr",
+   "priceMin": 550,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Juleshow med Fredrik Steen og Jorunn Torsheim: parodier, standup og musikk. Peter Demirov (tangenter) og Lars Øverås (bass). Dørene åpner 18:00, 15 år. Billetter fra 550 kr på Billetto.",
+   "url": "https://billetto.no/e/jul-pa-molja-fredrik-steen-jorunn-torsheim-billetter-1901018",
+   "moreShows": [
+    "2026-12-11T18:30"
+   ],
+   "addedAt": "2026-11-10T08:20:11Z"
+  },
+  {
+   "id": "julebord-pa-fabrikken-fabrikken-kulturscene",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "title": "Julebord på Fabrikken",
+   "venue": "Fabrikken Kulturscene",
+   "address": "",
+   "cat": "julebord",
+   "price": "1350 kr",
+   "priceMin": 1350,
+   "soldOut": false,
+   "note": "Julemat, dinnershow og fest. Prisen er per person. Dørene åpner 19.00. Flere forestillinger: 11. des, 12. des.",
+   "uncertain": false,
+   "url": "https://billetto.no/e/julebord-pa-fabrikken-billetter-1994054",
+   "moreShows": [
+    "2026-12-11T20:00",
+    "2026-12-12T20:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "julebuffet-thon-hotel-alesund",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "title": "Julebuffet på Thon Hotel Ålesund",
+   "venue": "Thon Hotel Ålesund",
+   "address": "Molovegen 6, 6004 Ålesund",
+   "cat": "julebord",
+   "price": "795 kr",
+   "priceMin": 795,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Ribbe, pinnekjøtt, medisterkaker og julepølser, kalde retter og desserter, fra kl. 20. Barn 6–12 år 350 kr, under 6 år gratis. Bordbestilling: alesund@thon.no.",
+   "url": "https://www.thonhotels.no/hoteller/norge/alesund/thon-hotel-alesund/",
+   "addedAt": "2026-11-10T08:20:11Z"
   },
   {
    "id": "kamelen-terminalen-byscene",
@@ -896,6 +714,48 @@
     "2026-12-12T23:00"
    ],
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "livrore-dj-liv-rore-moa",
+   "date": "2026-12-05",
+   "time": "23:00",
+   "title": "DJ hver helg",
+   "venue": "Liv & Røre Moa",
+   "address": "Langelandsvegen 35, 6010 Ålesund",
+   "cat": "klubb",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "Nattklubb fredag og lørdag kl. 23–03, hver helg til 19. des. DJ-er: Sierra, Nic og Hamy.",
+   "uncertain": false,
+   "url": "https://livrore.no/dj-hver-helg-pa-liv-rore/",
+   "moreShows": [
+    "2026-12-11T23:00",
+    "2026-12-12T23:00",
+    "2026-12-18T23:00",
+    "2026-12-19T23:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "afterwork-christmas-edition-quality-hotel-waterfront",
+   "date": "2026-12-05",
+   "time": "",
+   "title": "Afterwork – Christmas Edition",
+   "venue": "Quality Hotel Waterfront",
+   "address": "",
+   "cat": "julebord",
+   "price": "795 kr",
+   "priceMin": 795,
+   "soldOut": false,
+   "uncertain": false,
+   "url": "https://www.strawberry.no/hotell/norge/alesund/quality-hotel-waterfront-alesund/pakketilbud/julebord/",
+   "note": "Juletapasbuffet med ribbe, pinnekjøtt, julepølser og kålrabistappe, pluss asiatisk ribbe, julesild, bolinhos med pinnekjøtt og mer, og dessertbuffet med sjokoladefontene. Fredager og lørdager til 12. des. Prisen er per person. Klokkeslett står ikke på siden; bestill hos hotellet.",
+   "moreShows": [
+    "2026-12-11",
+    "2026-12-12"
+   ],
+   "addedAt": "2026-10-26T21:12:29Z"
   },
   {
    "id": "julebuffet-quality-hotel-alesund",
@@ -1421,6 +1281,54 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/64795-leprous-terminalen-byscene",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "ranglefredag-dampsentralen",
+   "date": "2026-12-11",
+   "time": "23:00",
+   "title": "RANGLEFREDAG",
+   "venue": "Dampsentralen",
+   "address": "",
+   "cat": "konsert",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.dampsentralen.no/kalender/8939xp3xcj6h96l-k89kn-tp8km-fnfgz-cyjsg",
+   "addedAt": "2026-12-02T17:17:24Z"
+  },
+  {
+   "id": "julebuffet-brasserie-normandie-scandic-parken",
+   "date": "2026-12-11",
+   "time": "",
+   "title": "Julebuffet i Brasserie Normandie",
+   "venue": "Scandic Parken",
+   "address": "Storgata 16, 6002 Ålesund",
+   "cat": "julebord",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "uncertain": false,
+   "url": "https://www.parkenhotel.no/post/julen-p%C3%A5-parken-2026",
+   "note": "Stor varm julebuffet, dessertbuffet og kaffe, og trubadur i lobbybaren om kvelden. Også 20., 21. og 27. nov og 4. og 11. des. Pris og klokkeslett står ikke på hotellets side; bestilling på e-post til Scandic Parken.",
+   "addedAt": "2026-10-26T20:53:51Z"
+  },
+  {
+   "id": "julegilde-quality-hotel-alesund",
+   "date": "2026-12-11",
+   "time": "",
+   "title": "Julegilde på Skansekaia",
+   "venue": "Quality Hotel Ålesund",
+   "address": "Sorenskriver Bulls gate 7, 6002 Ålesund",
+   "cat": "julebord",
+   "soldOut": false,
+   "uncertain": false,
+   "url": "https://www.strawberry.no/hotell/norge/alesund/quality-hotel-alesund/tilbud/promo/NO151-julebord/",
+   "price": "745 kr",
+   "priceMin": 745,
+   "note": "Buffet med varme, tradisjonelle retter og dessert, deretter DJ og dans. Fredager: også 27. nov, 4. og 11. des. Prisen er per person. Klokkeslett står ikke på siden; bestill hos hotellet.",
+   "addedAt": "2026-10-26T21:12:29Z"
   },
   {
    "id": "julemarkedet-i-alesund-sentrum-2026",
