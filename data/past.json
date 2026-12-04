@@ -2530,6 +2530,40 @@
    "url": "https://www.vitimusea.no/arrangement/lansering-aarbok-for-sunnmoere-2026-102-aargang",
    "addedAt": "2026-11-10T08:20:11Z",
    "last": "2026-12-03"
+  },
+  {
+   "id": "julekonsert-spjelkavik-kyrkje-spjelkavik-kyrkje",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "title": "Julekonsert i Spjelkavik kyrkje",
+   "venue": "Spjelkavik kirke",
+   "address": "Vestmoa 20, 6018 Ålesund",
+   "cat": "konsert",
+   "price": "375 kr",
+   "priceMin": 375,
+   "soldOut": false,
+   "note": "Rabatt: Barn Spjelkavik 218 kr.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/66724-julekonsert-spjelkavik-kyrkje",
+   "addedAt": "2026-10-19T12:59:56Z",
+   "last": "2026-12-04"
+  },
+  {
+   "id": "sip-and-decorate-racoon-coffee",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "title": "Sip and Decorate",
+   "venue": "Racoon Coffee",
+   "address": "Kongens gate 6, 6002 Ålesund",
+   "cat": "konsert",
+   "price": "186 kr",
+   "priceMin": 186,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67740-sip-and-decorate",
+   "addedAt": "2026-11-21T20:54:37Z",
+   "last": "2026-12-04"
   }
  ]
 }
