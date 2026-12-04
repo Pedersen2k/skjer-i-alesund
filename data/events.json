@@ -238,9 +238,9 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-04T13:17:26Z",
+  "updatedAt": "2026-12-04T15:17:24Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -313,7 +313,7 @@
     ],
     [
      "2026-12-06T13:00",
-     "few"
+     "sold"
     ],
     [
      "2026-12-06T16:00",
@@ -1568,6 +1568,22 @@
    "note": "Helaftens julebord på fjorden: tradisjonell julemat, dessert og kaffe. Fra Ålesund kl. 19:30, tilbake 23:30 (fra Langevåg kl. 19:00, tilbake 00:00). Pris står ikke på arrangørens side; bestilling og spørsmål til booking@cruise-service.no.",
    "url": "https://www.cruise-service.no/en/event-details-1/julebord-pa-ms-bruvik-6",
    "addedAt": "2026-12-02T07:46:57Z"
+  },
+  {
+   "id": "oconnors-2026-12-12-ugly-christmas-sweater-party-o-connor-s",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "title": "🎅 UGLY CHRISTMAS SWEATER PARTY! 🎅",
+   "venue": "O'Connor's",
+   "address": "Brunholmgata 10, 6004 Ålesund",
+   "cat": "klubb",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://oconnors.no/alesund/event/%f0%9f%8e%85-ugly-christmas-sweater-party-%f0%9f%8e%85-uaftbp3zpu/",
+   "addedAt": "2026-12-04T15:17:24Z"
   },
   {
    "id": "parkens-store-julebord-abba-scandic-parken",
