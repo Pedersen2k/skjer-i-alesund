@@ -238,7 +238,7 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-04T11:17:27Z",
+  "updatedAt": "2026-12-04T13:17:26Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -3110,29 +3110,10 @@
    "price": "895 kr",
    "priceMin": 895,
    "soldOut": false,
-   "shows": [
-    [
-     "2027-02-12T17:00",
-     ""
-    ],
-    [
-     "2027-02-13T14:00",
-     "sold"
-    ],
-    [
-     "2027-03-05T17:00",
-     ""
-    ],
-    [
-     "2027-03-06T14:00",
-     ""
-    ]
-   ],
-   "note": "",
+   "note": "Flere forestillinger: 5. mar, 6. mar.",
    "uncertain": false,
    "url": "https://vinobar.no/product/kurs-i-napolitansk-pizza-m-passende-viner-12-02-2027-kl-1700/",
    "moreShows": [
-    "2027-02-13T14:00",
     "2027-03-05T17:00",
     "2027-03-06T14:00"
    ],
