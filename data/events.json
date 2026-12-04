@@ -238,7 +238,7 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-04T17:17:22Z",
+  "updatedAt": "2026-12-04T19:17:21Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -256,36 +256,6 @@
   ]
  },
  "events": [
-  {
-   "id": "notteknekkeren-arbeideren-kulturhus",
-   "date": "2026-12-04",
-   "time": "18:00",
-   "title": "Nøtteknekkeren",
-   "venue": "Arbeideren kulturhus",
-   "address": "Lorkenesgata 2, 6002 Ålesund",
-   "cat": "show",
-   "price": "299 kr",
-   "priceMin": 299,
-   "soldOut": false,
-   "few": true,
-   "shows": [
-    [
-     "2026-12-04T18:00",
-     "sold"
-    ],
-    [
-     "2026-12-05T13:00",
-     "few"
-    ]
-   ],
-   "note": "Premiere 1. desember. Dørene åpner 17.30.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/66800-notteknekkeren-gr-2",
-   "moreShows": [
-    "2026-12-05T13:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
   {
    "id": "parken-49740-parken-kulturhus",
    "date": "2026-12-04",
@@ -353,44 +323,6 @@
     "2026-12-19T18:00"
    ],
    "addedAt": "2026-10-26T20:53:51Z"
-  },
-  {
-   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
-   "date": "2026-12-04",
-   "time": "18:30",
-   "title": "Juleshow på Løvenvold Vol. 4",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata 11, 6002 Ålesund",
-   "cat": "standup",
-   "price": "699 kr",
-   "priceMin": 699,
-   "soldOut": false,
-   "soldShows": [
-    "2026-12-04T18:30",
-    "2026-12-04T21:00",
-    "2026-12-05T18:30",
-    "2026-12-05T21:00",
-    "2026-12-11T18:30",
-    "2026-12-12T18:30",
-    "2026-12-18T18:30"
-   ],
-   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 17.30. Også kl. 21:00. Utsolgt: 18:30, 21:00, 5. des, 11. des, 12. des, 18. des. Flere forestillinger: 5. des, 10. des, 11. des, 12. des, 17. des m.fl.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/62688-juleshow-pa-lovenvold-vol-4-0412",
-   "moreShows": [
-    "2026-12-04T21:00",
-    "2026-12-05T18:30",
-    "2026-12-05T21:00",
-    "2026-12-10T18:30",
-    "2026-12-11T18:30",
-    "2026-12-11T21:00",
-    "2026-12-12T18:30",
-    "2026-12-12T21:00",
-    "2026-12-17T18:30",
-    "2026-12-18T18:30",
-    "2026-12-18T21:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "julekonsert-spjelkavik-kyrkje-spjelkavik-kyrkje",
@@ -515,6 +447,42 @@
    "note": "Dans til Mona Jill Trio kl. 20–23:30, med spekemat. Swing, tango, svensk bugg eller linedance. Bindende påmelding på SMS (se arrangøren).",
    "url": "https://www.vardehuset.no/",
    "addedAt": "2026-11-10T08:20:11Z"
+  },
+  {
+   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "title": "Juleshow på Løvenvold Vol. 4",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata 11, 6002 Ålesund",
+   "cat": "standup",
+   "price": "699 kr",
+   "priceMin": 699,
+   "soldOut": false,
+   "soldShows": [
+    "2026-12-04T21:00",
+    "2026-12-05T18:30",
+    "2026-12-05T21:00",
+    "2026-12-11T18:30",
+    "2026-12-12T18:30",
+    "2026-12-18T18:30"
+   ],
+   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 20.00. Utsolgt: 21:00, 5. des, 11. des, 12. des, 18. des. Flere forestillinger: 5. des, 10. des, 11. des, 12. des, 17. des m.fl.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/62702-ekstrashow-juleshow-pa-lovenvold-vol-4-0412",
+   "moreShows": [
+    "2026-12-05T18:30",
+    "2026-12-05T21:00",
+    "2026-12-10T18:30",
+    "2026-12-11T18:30",
+    "2026-12-11T21:00",
+    "2026-12-12T18:30",
+    "2026-12-12T21:00",
+    "2026-12-17T18:30",
+    "2026-12-18T18:30",
+    "2026-12-18T21:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "karaoke-pa-venterommet-venterommet-terminalen",
@@ -766,6 +734,36 @@
     "2026-12-06T12:00"
    ],
    "addedAt": "2026-11-30T12:01:14Z"
+  },
+  {
+   "id": "notteknekkeren-arbeideren-kulturhus",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "title": "Nøtteknekkeren",
+   "venue": "Arbeideren kulturhus",
+   "address": "Lorkenesgata 2, 6002 Ålesund",
+   "cat": "show",
+   "price": "299 kr",
+   "priceMin": 299,
+   "soldOut": false,
+   "few": true,
+   "shows": [
+    [
+     "2026-12-05T13:00",
+     "few"
+    ],
+    [
+     "2026-12-06T13:00",
+     "sold"
+    ]
+   ],
+   "note": "Premiere 1. desember. Dørene åpner 12.30.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/66801-notteknekkeren-gr-1",
+   "moreShows": [
+    "2026-12-06T13:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "aafk-2026-12-05-aalesund-bodo-glimt",
@@ -3655,7 +3653,7 @@
    "cat": "konsert",
    "price": "260–485 kr",
    "priceMin": 260,
-   "soldOut": false,
+   "soldOut": true,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51565-vekslepenger/",
@@ -3851,7 +3849,7 @@
    "cat": "konsert",
    "price": "200–325 kr",
    "priceMin": 200,
-   "soldOut": false,
+   "soldOut": true,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51478-hamlet/",
@@ -4140,7 +4138,7 @@
    "cat": "konsert",
    "price": "195–505 kr",
    "priceMin": 195,
-   "soldOut": false,
+   "soldOut": true,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51912-prima-facie/",
