@@ -238,7 +238,7 @@
    "https://tikkio.com/events/67527-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs"
   ],
-  "updatedAt": "2026-12-03T21:47:29Z",
+  "updatedAt": "2026-12-04T05:17:25Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -256,104 +256,6 @@
   ]
  },
  "events": [
-  {
-   "id": "jul-i-sentrum-langapent-i-apotekergata-2026",
-   "date": "2026-12-03",
-   "time": "11:00",
-   "title": "Jul i sentrum – Langåpent i Apotekergata",
-   "venue": "Jugendstilsenteret og KUBE",
-   "address": "Apotekergata 16, 6004 Ålesund",
-   "cat": "happening",
-   "price": "Gratis",
-   "priceMin": 0,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Langåpent til kl. 18: Jugendstilsenteret og KUBE, Sverre Eidsvik Skipshandel, Butikken på hjørnet og Galleri Artifex. Gratis å gå i den julepyntede gata; i museet er det 2 for 1 på inngangsbilletter, og alle som kjøper billett er med i trekningen av et Viti-årskort. 25 % rabatt i delishopen hos Butikken på hjørnet.",
-   "url": "https://www.vitimusea.no/musea/jugendstilsenteret-kube",
-   "addedAt": "2026-12-02T07:14:55Z"
-  },
-  {
-   "id": "parken-49740-parken-kulturhus",
-   "date": "2026-12-03",
-   "time": "18:00",
-   "title": "Putti Plutti Pott",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "barn",
-   "price": "350 kr",
-   "priceMin": 350,
-   "soldOut": false,
-   "shows": [
-    [
-     "2026-12-03T18:00",
-     ""
-    ],
-    [
-     "2026-12-04T18:00",
-     "few"
-    ],
-    [
-     "2026-12-05T13:00",
-     "sold"
-    ],
-    [
-     "2026-12-05T16:00",
-     "sold"
-    ],
-    [
-     "2026-12-06T13:00",
-     "few"
-    ],
-    [
-     "2026-12-06T16:00",
-     "sold"
-    ]
-   ],
-   "statusSrc": "parken",
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/49740-putti-plutti-pott/",
-   "moreShows": [
-    "2026-12-04T18:00",
-    "2026-12-05T13:00",
-    "2026-12-05T16:00",
-    "2026-12-06T13:00",
-    "2026-12-06T16:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "hap-i-ei-gryte-julekonsert-alesund-kirke-2026",
-   "date": "2026-12-03",
-   "time": "18:00",
-   "title": "Håp i ei gryte – julekonsert",
-   "venue": "Ålesund kirke",
-   "address": "Kirkegata 2, 6004 Ålesund",
-   "cat": "konsert",
-   "price": "105 kr",
-   "priceMin": 105,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Julekonsert til inntekt for Frelsesarméens varmestue i Ålesund, med konferansier Yvonne Haagensen, Green Machine-bandet og flere musikere. Dørene åpner 17.00. Billett på forhånd anbefales; Vipps eller kontant i døra.",
-   "url": "https://frelsesarmeensrusomsorgaalesund.hoopla.no/event/385229809",
-   "addedAt": "2026-12-02T07:36:11Z"
-  },
-  {
-   "id": "moljegapet-blandakor-julekonsert-skarbovik-kirke-2026",
-   "date": "2026-12-03",
-   "time": "18:30",
-   "title": "Moljegapet blandakor i julestemning",
-   "venue": "Skarbøvik kirke",
-   "address": "Ole Thoresens gate 19, 6006 Ålesund",
-   "cat": "konsert",
-   "price": "200 kr",
-   "priceMin": 200,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Førjulskonsert med Moljegapet blandakor (dirigent Fred Røyseth), gjestesolist Einar Heen og pianist Eli-Marita Håker Holm. Barn under 12 år gratis. Vipps eller kontant ved inngangen.",
-   "url": "https://www.volsdalen.menighet.no/Aktiviteter/Artikler/Vis/ArticleId/77/Skarbovik-kirke",
-   "addedAt": "2026-12-02T07:36:11Z"
-  },
   {
    "id": "notteknekkeren-arbeideren-kulturhus",
    "date": "2026-12-04",
@@ -381,6 +283,52 @@
    "url": "https://tikkio.com/events/66800-notteknekkeren-gr-2",
    "moreShows": [
     "2026-12-05T13:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "parken-49740-parken-kulturhus",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "title": "Putti Plutti Pott",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "barn",
+   "price": "350 kr",
+   "priceMin": 350,
+   "soldOut": false,
+   "few": true,
+   "shows": [
+    [
+     "2026-12-04T18:00",
+     "few"
+    ],
+    [
+     "2026-12-05T13:00",
+     "sold"
+    ],
+    [
+     "2026-12-05T16:00",
+     "sold"
+    ],
+    [
+     "2026-12-06T13:00",
+     "few"
+    ],
+    [
+     "2026-12-06T16:00",
+     "sold"
+    ]
+   ],
+   "statusSrc": "parken",
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/49740-putti-plutti-pott/",
+   "moreShows": [
+    "2026-12-05T13:00",
+    "2026-12-05T16:00",
+    "2026-12-06T13:00",
+    "2026-12-06T16:00"
    ],
    "addedAt": "2026-10-19T12:59:56Z"
   },
@@ -2868,9 +2816,7 @@
    "cat": "show",
    "price": "150 kr",
    "priceMin": 150,
-   "soldOut": false,
-   "few": true,
-   "statusSrc": "parken",
+   "soldOut": true,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51800-verden-sett-fra-moskva/",
