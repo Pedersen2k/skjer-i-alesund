@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-04T07:03:32Z",
+  "updatedAt": "2026-12-04T09:22:16Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -2160,7 +2160,7 @@
   {
    "id": "EDI20240230",
    "title": "ViQueens",
-   "age": 0,
+   "age": 6,
    "minutes": 90,
    "genres": [
     "Familiefilm"
