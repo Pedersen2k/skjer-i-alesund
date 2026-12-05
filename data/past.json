@@ -2634,6 +2634,26 @@
    "last": "2026-12-04"
   },
   {
+   "id": "aafk-2026-12-05-aalesund-bodo-glimt",
+   "date": "2026-12-05",
+   "time": "16:00",
+   "title": "Aalesund – Bodø/Glimt",
+   "home": "Aalesund",
+   "away": "Bodø/Glimt",
+   "league": "Eliteserien",
+   "venue": "Color Line Stadion",
+   "address": "",
+   "cat": "sport",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "Fotball. Pris og billetter hos AaFK (TicketCo).",
+   "uncertain": false,
+   "url": "https://aafk.ticketco.events/no/nb",
+   "addedAt": "2026-10-19T12:59:56Z",
+   "last": "2026-12-05"
+  },
+  {
    "id": "jul-pa-garden-barneridning-med-julehester-borgund-dyreklubb",
    "date": "2026-12-05",
    "time": "12:00",

@@ -244,6 +244,10 @@
    "jul-pa-garden-barneridning-med-julehester-borgund-dyreklubb": [
     "2026-12-02T13:17:27Z",
     "2026-12-05T13:17:21Z"
+   ],
+   "aafk-2026-12-05-aalesund-bodo-glimt": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-05T17:17:24Z"
    ]
   },
   "tikkioChecked": [
@@ -251,7 +255,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-05T15:17:22Z",
+  "updatedAt": "2026-12-05T17:17:24Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -393,25 +397,6 @@
     "2026-12-06T13:00",
     "2026-12-06T16:00"
    ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "aafk-2026-12-05-aalesund-bodo-glimt",
-   "date": "2026-12-05",
-   "time": "16:00",
-   "title": "Aalesund – Bodø/Glimt",
-   "home": "Aalesund",
-   "away": "Bodø/Glimt",
-   "league": "Eliteserien",
-   "venue": "Color Line Stadion",
-   "address": "",
-   "cat": "sport",
-   "price": "",
-   "priceMin": null,
-   "soldOut": false,
-   "note": "Fotball. Pris og billetter hos AaFK (TicketCo).",
-   "uncertain": false,
-   "url": "https://aafk.ticketco.events/no/nb",
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
@@ -3198,7 +3183,7 @@
    "cat": "konsert",
    "price": "261–320 kr",
    "priceMin": 261,
-   "soldOut": false,
+   "soldOut": true,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/47488-kakejazz/",
@@ -3513,7 +3498,7 @@
    "cat": "konsert",
    "price": "260–485 kr",
    "priceMin": 260,
-   "soldOut": false,
+   "soldOut": true,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51565-vekslepenger/",
@@ -3964,7 +3949,7 @@
    "cat": "show",
    "price": "470 kr",
    "priceMin": 470,
-   "soldOut": false,
+   "soldOut": true,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/52051-bukkene-bruse-pa-badeland/",
@@ -3998,7 +3983,7 @@
    "cat": "konsert",
    "price": "195–505 kr",
    "priceMin": 195,
-   "soldOut": false,
+   "soldOut": true,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51912-prima-facie/",
