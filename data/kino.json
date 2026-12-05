@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-05T09:22:20Z",
+  "updatedAt": "2026-12-05T11:22:04Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -58,7 +58,7 @@
       "Norsk tale",
       "Utekstet"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/0ade3800-1aa6-47e3-aee9-73602b99995b",
+     "url": "",
      "club": false
     },
     {
@@ -69,7 +69,7 @@
       "Utekstet",
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/23725d24-5497-4557-b284-3fd1e245800b",
+     "url": "",
      "club": false
     },
     {
@@ -564,6 +564,15 @@
      "club": false
     },
     {
+     "start": "2026-12-15T20:30:00",
+     "screen": "Sal 2",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/01945c4a-5832-4f62-9b46-a5ff24f5c85b",
+     "club": false
+    },
+    {
      "start": "2026-12-16T00:01:00",
      "screen": "Sal 2",
      "tags": [
@@ -915,7 +924,7 @@
       "Norsk tale",
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/2acf8853-ba90-4329-89e4-ed0554d09ab0",
+     "url": "",
      "club": false
     },
     {
@@ -1020,7 +1029,7 @@
       "Norsk tale",
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/ebfa2a0e-aa19-4e29-b200-54f4106750ef",
+     "url": "",
      "club": false
     },
     {
@@ -1108,7 +1117,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/1085ec00-1dbc-48b6-93a0-0e2dc505bec1",
+     "url": "",
      "club": false
     },
     {
@@ -1356,7 +1365,7 @@
       "Norsk tale",
       "Utekstet"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/6ba076d8-c295-4186-ad7a-2a4433a59ade",
+     "url": "",
      "club": false
     },
     {
@@ -1515,7 +1524,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/699a9750-1eb8-4a74-9a18-893ecb9b6ee5",
+     "url": "",
      "club": false
     },
     {

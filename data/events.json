@@ -236,6 +236,10 @@
    "klassisk-jul-julefavorittar-med-tradisjonar-spjelkavik-kyrkj": [
     "2026-11-21T13:29:12Z",
     "2026-12-04T21:17:22Z"
+   ],
+   "kids-gingerbread-decorating-blend-by-racoon": [
+    "2026-11-21T20:54:37Z",
+    "2026-12-05T11:17:25Z"
    ]
   },
   "tikkioChecked": [
@@ -243,7 +247,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-05T09:17:22Z",
+  "updatedAt": "2026-12-05T11:17:25Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -261,22 +265,6 @@
   ]
  },
  "events": [
-  {
-   "id": "kids-gingerbread-decorating-blend-by-racoon",
-   "date": "2026-12-05",
-   "time": "09:30",
-   "title": "Kids Gingerbread Decorating",
-   "venue": "Blend by Racoon",
-   "address": "",
-   "cat": "konsert",
-   "price": "140 kr",
-   "priceMin": 140,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/67741-kids-gingerbread-decorating",
-   "addedAt": "2026-11-21T20:54:37Z"
-  },
   {
    "id": "julemarked-hatlane-skole-2026",
    "date": "2026-12-05",
