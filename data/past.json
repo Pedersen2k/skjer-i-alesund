@@ -2671,6 +2671,23 @@
    "last": "2026-12-05"
   },
   {
+   "id": "kamelen-terminalen-byscene",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "title": "Kamelen",
+   "venue": "Terminalen Byscene",
+   "address": "Keiser Wilhelms g. 6, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "490 kr",
+   "priceMin": 490,
+   "soldOut": false,
+   "note": "Dørene åpner 20.00. Rabatt: ÅSS / Studentbillett 390 kr, DNB-kunde 392 kr.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/65855-kamelen-terminalen-byscene",
+   "addedAt": "2026-10-19T12:59:56Z",
+   "last": "2026-12-05"
+  },
+  {
    "id": "kids-gingerbread-decorating-blend-by-racoon",
    "date": "2026-12-05",
    "time": "09:30",

@@ -1,10 +1,6 @@
 {
  "meta": {
   "gone": {
-   "parken-46413-parken-kulturhus": [
-    "2026-10-19T12:59:56Z",
-    "2026-11-05T22:13:24Z"
-   ],
    "parken-46661-parken-kulturhus": [
     "2026-10-19T12:59:56Z",
     "2026-11-06T19:59:11Z"
@@ -240,6 +236,10 @@
    "aafk-2026-12-05-aalesund-bodo-glimt": [
     "2026-10-19T12:59:56Z",
     "2026-12-05T17:17:24Z"
+   ],
+   "kamelen-terminalen-byscene": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-05T22:19:28Z"
    ]
   },
   "tikkioChecked": [
@@ -247,7 +247,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-05T21:17:26Z",
+  "updatedAt": "2026-12-05T22:19:28Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -534,54 +534,6 @@
    "addedAt": "2026-11-10T08:20:11Z"
   },
   {
-   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
-   "date": "2026-12-05",
-   "time": "21:00",
-   "title": "Juleshow på Løvenvold Vol. 4",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata 11, 6002 Ålesund",
-   "cat": "standup",
-   "price": "699 kr",
-   "priceMin": 699,
-   "soldOut": false,
-   "soldShows": [
-    "2026-12-05T21:00",
-    "2026-12-11T18:30",
-    "2026-12-12T18:30",
-    "2026-12-18T18:30"
-   ],
-   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 20.00. Utsolgt: 21:00, 11. des, 12. des, 18. des. Flere forestillinger: 10. des, 11. des, 12. des, 17. des, 18. des.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/62703-ekstrashow-juleshow-pa-lovenvold-vol-4-0512",
-   "moreShows": [
-    "2026-12-10T18:30",
-    "2026-12-11T18:30",
-    "2026-12-11T21:00",
-    "2026-12-12T18:30",
-    "2026-12-12T21:00",
-    "2026-12-17T18:30",
-    "2026-12-18T18:30",
-    "2026-12-18T21:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "kamelen-terminalen-byscene",
-   "date": "2026-12-05",
-   "time": "21:00",
-   "title": "Kamelen",
-   "venue": "Terminalen Byscene",
-   "address": "Keiser Wilhelms g. 6, 6003 Ålesund",
-   "cat": "konsert",
-   "price": "490 kr",
-   "priceMin": 490,
-   "soldOut": false,
-   "note": "Dørene åpner 20.00. Rabatt: ÅSS / Studentbillett 390 kr, DNB-kunde 392 kr.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/65855-kamelen-terminalen-byscene",
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
    "id": "dj-hver-lordag-bryt-tapas",
    "date": "2026-12-05",
    "time": "21:00",
@@ -633,28 +585,6 @@
    "url": "https://www.dampsentralen.no/kalender/ja685kh779w6cww-5f5sk-ebkfh-bhmy7-bp7tw",
    "moreShows": [
     "2026-12-12T23:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "livrore-dj-liv-rore-moa",
-   "date": "2026-12-05",
-   "time": "23:00",
-   "title": "DJ hver helg",
-   "venue": "Liv & Røre Moa",
-   "address": "Langelandsvegen 35, 6010 Ålesund",
-   "cat": "klubb",
-   "price": "",
-   "priceMin": null,
-   "soldOut": false,
-   "note": "Nattklubb fredag og lørdag kl. 23–03, hver helg til 19. des. DJ-er: Sierra, Nic og Hamy.",
-   "uncertain": false,
-   "url": "https://livrore.no/dj-hver-helg-pa-liv-rore/",
-   "moreShows": [
-    "2026-12-11T23:00",
-    "2026-12-12T23:00",
-    "2026-12-18T23:00",
-    "2026-12-19T23:00"
    ],
    "addedAt": "2026-10-19T12:59:56Z"
   },
@@ -1042,6 +972,36 @@
    "addedAt": "2026-12-02T11:17:23Z"
   },
   {
+   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "title": "Juleshow på Løvenvold Vol. 4",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata 11, 6002 Ålesund",
+   "cat": "standup",
+   "price": "699 kr",
+   "priceMin": 699,
+   "soldOut": false,
+   "soldShows": [
+    "2026-12-11T18:30",
+    "2026-12-12T18:30",
+    "2026-12-18T18:30"
+   ],
+   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 17.30. Utsolgt: 11. des, 12. des, 18. des. Flere forestillinger: 11. des, 12. des, 17. des, 18. des.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/62690-juleshow-pa-lovenvold-vol-4-1012",
+   "moreShows": [
+    "2026-12-11T18:30",
+    "2026-12-11T21:00",
+    "2026-12-12T18:30",
+    "2026-12-12T21:00",
+    "2026-12-17T18:30",
+    "2026-12-18T18:30",
+    "2026-12-18T21:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
    "id": "parken-44479-parken-kulturhus",
    "date": "2026-12-10",
    "time": "19:00",
@@ -1234,6 +1194,27 @@
    "uncertain": false,
    "url": "https://www.dampsentralen.no/kalender/8939xp3xcj6h96l-k89kn-tp8km-fnfgz-cyjsg",
    "addedAt": "2026-12-02T17:17:24Z"
+  },
+  {
+   "id": "livrore-dj-liv-rore-moa",
+   "date": "2026-12-11",
+   "time": "23:00",
+   "title": "DJ hver helg",
+   "venue": "Liv & Røre Moa",
+   "address": "Langelandsvegen 35, 6010 Ålesund",
+   "cat": "klubb",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "Nattklubb fredag og lørdag kl. 23–03, hver helg til 19. des. DJ-er: Nic og Hamy.",
+   "uncertain": false,
+   "url": "https://livrore.no/dj-hver-helg-pa-liv-rore/",
+   "moreShows": [
+    "2026-12-12T23:00",
+    "2026-12-18T23:00",
+    "2026-12-19T23:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "julebuffet-brasserie-normandie-scandic-parken",
