@@ -240,6 +240,10 @@
    "kamelen-terminalen-byscene": [
     "2026-10-19T12:59:56Z",
     "2026-12-05T22:19:28Z"
+   ],
+   "viti-foerjulssondag-paa-sunnmore-museum-sunnmore-museum": [
+    "2026-11-03T13:17:40Z",
+    "2026-12-06T15:17:20Z"
    ]
   },
   "tikkioChecked": [
@@ -247,7 +251,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-06T14:26:19Z",
+  "updatedAt": "2026-12-06T15:17:20Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -265,22 +269,6 @@
   ]
  },
  "events": [
-  {
-   "id": "viti-foerjulssondag-paa-sunnmore-museum-sunnmore-museum",
-   "date": "2026-12-06",
-   "time": "12:00",
-   "title": "Førjulssøndag på Sunnmøre museum",
-   "venue": "Sunnmøre museum",
-   "address": "Museumsvegen 12, 6015 Ålesund",
-   "cat": "happening",
-   "price": "150 kr",
-   "priceMin": 150,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.vitimusea.no/arrangement/foerjulssondag-paa-sunnmore-museum",
-   "addedAt": "2026-11-03T13:17:40Z"
-  },
   {
    "id": "juleutstilling-kreativklynge-2026",
    "date": "2026-12-06",
@@ -3034,7 +3022,7 @@
    "cat": "barn",
    "price": "470 kr",
    "priceMin": 470,
-   "soldOut": true,
+   "soldOut": false,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51479-dyrene-i-hakkebakkeskogen/",
@@ -3279,7 +3267,7 @@
    "cat": "konsert",
    "price": "260–485 kr",
    "priceMin": 260,
-   "soldOut": true,
+   "soldOut": false,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51565-vekslepenger/",
@@ -3475,7 +3463,7 @@
    "cat": "konsert",
    "price": "200–325 kr",
    "priceMin": 200,
-   "soldOut": true,
+   "soldOut": false,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51478-hamlet/",
@@ -3764,7 +3752,7 @@
    "cat": "konsert",
    "price": "195–505 kr",
    "priceMin": 195,
-   "soldOut": true,
+   "soldOut": false,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51912-prima-facie/",
