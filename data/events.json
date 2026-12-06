@@ -1,14 +1,6 @@
 {
  "meta": {
   "gone": {
-   "parken-46661-parken-kulturhus": [
-    "2026-10-19T12:59:56Z",
-    "2026-11-06T19:59:11Z"
-   ],
-   "parken-47866-parken-kulturhus": [
-    "2026-10-19T12:59:56Z",
-    "2026-11-06T19:59:11Z"
-   ],
    "musikkbingo-dampsentralen": [
     "2026-10-19T12:59:56Z",
     "2026-11-10T08:20:11Z"
@@ -252,6 +244,10 @@
    "notteknekkeren-arbeideren-kulturhus": [
     "2026-10-19T12:59:56Z",
     "2026-12-06T19:17:24Z"
+   ],
+   "marie-lovas-duo-lovenvold-theater": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-06T21:17:20Z"
    ]
   },
   "tikkioChecked": [
@@ -259,7 +255,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-06T19:17:24Z",
+  "updatedAt": "2026-12-06T21:17:20Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -343,22 +339,6 @@
     "2026-12-13T14:00"
    ],
    "addedAt": "2026-10-26T21:12:29Z"
-  },
-  {
-   "id": "marie-lovas-duo-lovenvold-theater",
-   "date": "2026-12-06",
-   "time": "18:00",
-   "title": "Marie Løvås Duo – julekonsert",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata, Storgata 11, 6002 Ålesund",
-   "cat": "konsert",
-   "price": "299 kr",
-   "priceMin": 299,
-   "soldOut": false,
-   "note": "Dørene åpner 17.00.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/66907-marie-lovas",
-   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "adventskonsert-aaum-2026",

@@ -2859,6 +2859,23 @@
    "last": "2026-12-05"
   },
   {
+   "id": "marie-lovas-duo-lovenvold-theater",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "title": "Marie Løvås Duo – julekonsert",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata, Storgata 11, 6002 Ålesund",
+   "cat": "konsert",
+   "price": "299 kr",
+   "priceMin": 299,
+   "soldOut": false,
+   "note": "Dørene åpner 17.00.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/66907-marie-lovas",
+   "addedAt": "2026-10-19T12:59:56Z",
+   "last": "2026-12-06"
+  },
+  {
    "id": "notteknekkeren-arbeideren-kulturhus",
    "date": "2026-12-06",
    "time": "17:00",
