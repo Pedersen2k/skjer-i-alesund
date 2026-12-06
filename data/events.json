@@ -244,6 +244,14 @@
    "viti-foerjulssondag-paa-sunnmore-museum-sunnmore-museum": [
     "2026-11-03T13:17:40Z",
     "2026-12-06T15:17:20Z"
+   ],
+   "parken-49740-parken-kulturhus": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-06T19:17:24Z"
+   ],
+   "notteknekkeren-arbeideren-kulturhus": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-06T19:17:24Z"
    ]
   },
   "tikkioChecked": [
@@ -251,7 +259,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-06T17:17:20Z",
+  "updatedAt": "2026-12-06T19:17:24Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -302,36 +310,6 @@
    "addedAt": "2026-11-30T12:01:14Z"
   },
   {
-   "id": "parken-49740-parken-kulturhus",
-   "date": "2026-12-06",
-   "time": "13:00",
-   "title": "Putti Plutti Pott",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "barn",
-   "price": "350 kr",
-   "priceMin": 350,
-   "soldOut": true,
-   "shows": [
-    [
-     "2026-12-06T13:00",
-     "sold"
-    ],
-    [
-     "2026-12-06T16:00",
-     "sold"
-    ]
-   ],
-   "statusSrc": "parken",
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/49740-putti-plutti-pott/",
-   "moreShows": [
-    "2026-12-06T16:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
    "id": "adventslunch-thon-hotel-alesund-2026",
    "date": "2026-12-06",
    "time": "13:00",
@@ -365,22 +343,6 @@
     "2026-12-13T14:00"
    ],
    "addedAt": "2026-10-26T21:12:29Z"
-  },
-  {
-   "id": "notteknekkeren-arbeideren-kulturhus",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "title": "Nøtteknekkeren",
-   "venue": "Arbeideren kulturhus",
-   "address": "Lorkenesgata 2, 6002 Ålesund",
-   "cat": "show",
-   "price": "299 kr",
-   "priceMin": 299,
-   "soldOut": true,
-   "note": "Premiere 1. desember. Dørene åpner 16.30.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/66804-notteknekkeren-gr-2",
-   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "marie-lovas-duo-lovenvold-theater",
@@ -2530,6 +2492,22 @@
    "addedAt": "2026-11-17T11:59:34Z"
   },
   {
+   "id": "parken-51675-parken-kulturhus",
+   "date": "2027-02-05",
+   "time": "19:00",
+   "title": "På sporet av folkemusikken",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "135–385 kr",
+   "priceMin": 135,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/51675-pa-sporet-av-folkemusikken/",
+   "addedAt": "2026-11-17T11:59:34Z"
+  },
+  {
    "id": "parken-49087-parken-kulturhus",
    "date": "2027-02-05",
    "time": "19:00",
@@ -2546,22 +2524,6 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/49087-finn-tre-feil/",
    "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "parken-51675-parken-kulturhus",
-   "date": "2027-02-05",
-   "time": "19:00",
-   "title": "På sporet av folkemusikken",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "konsert",
-   "price": "135–385 kr",
-   "priceMin": 135,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/51675-pa-sporet-av-folkemusikken/",
-   "addedAt": "2026-11-17T11:59:34Z"
   },
   {
    "id": "hilde-marie-kjersem-med-venner-lovenvold-theater",

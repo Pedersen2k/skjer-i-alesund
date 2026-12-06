@@ -2859,6 +2859,54 @@
    "last": "2026-12-05"
   },
   {
+   "id": "notteknekkeren-arbeideren-kulturhus",
+   "date": "2026-12-06",
+   "time": "17:00",
+   "title": "Nøtteknekkeren",
+   "venue": "Arbeideren kulturhus",
+   "address": "Lorkenesgata 2, 6002 Ålesund",
+   "cat": "show",
+   "price": "299 kr",
+   "priceMin": 299,
+   "soldOut": true,
+   "note": "Premiere 1. desember. Dørene åpner 16.30.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/66804-notteknekkeren-gr-2",
+   "addedAt": "2026-10-19T12:59:56Z",
+   "last": "2026-12-06"
+  },
+  {
+   "id": "parken-49740-parken-kulturhus",
+   "date": "2026-12-06",
+   "time": "13:00",
+   "title": "Putti Plutti Pott",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "barn",
+   "price": "350 kr",
+   "priceMin": 350,
+   "soldOut": true,
+   "shows": [
+    [
+     "2026-12-06T13:00",
+     "sold"
+    ],
+    [
+     "2026-12-06T16:00",
+     "sold"
+    ]
+   ],
+   "statusSrc": "parken",
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/49740-putti-plutti-pott/",
+   "moreShows": [
+    "2026-12-06T16:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z",
+   "last": "2026-12-06"
+  },
+  {
    "id": "viti-foerjulssondag-paa-sunnmore-museum-sunnmore-museum",
    "date": "2026-12-06",
    "time": "12:00",
