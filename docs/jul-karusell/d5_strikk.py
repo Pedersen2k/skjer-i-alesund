@@ -49,22 +49,25 @@ def day(sl):
     dr = ImageDraw.Draw(img)
     dr.text((60, 190), sl["name"].upper(), font=F("EricaOne-Regular", 130 if len(sl["name"]) < 8 else 104), fill=WHITE)
     dr.text((66, 345), sl["date"].upper(), font=F("Outfit-Bold", 46), fill=RED)
+    n = len(sl["items"]); rh = min(165, 830 // n); h = rh - 14; k = max(.95, min(1.12, h / 130))
     y = 440
     for i, e in enumerate(sl["items"]):
-        col = [RED, WHITE][i % 2]
-        dr.rounded_rectangle((50, y, W - 50, y + 130), radius=22, fill=hx("#1d3770"))
-        for x in range(66, W - 66, 22): dr.line((x, y + 8, x + 12, y + 8), fill=hx("#6f86b8"), width=3); dr.line((x, y + 122, x + 12, y + 122), fill=hx("#6f86b8"), width=3)
-        dr.text((84, y + 65), first(e), font=F("Outfit-Bold", 52), fill=GOLD, anchor="lm")
+        dr.rounded_rectangle((50, y, W - 50, y + h), radius=22, fill=hx("#1d3770"))
+        for x in range(66, W - 66, 22): dr.line((x, y + 8, x + 12, y + 8), fill=hx("#6f86b8"), width=3); dr.line((x, y + h - 8, x + 12, y + h - 8), fill=hx("#6f86b8"), width=3)
+        mid = y + h / 2
+        dr.text((84, mid), first(e), font=F("Outfit-Bold", int(52 * k)), fill=GOLD, anchor="lm")
+        if extra(e): dr.text((84, mid + 34 * k), extra(e), font=F("InstrumentSans-Bold", int(22 * k)), fill=hx("#a9b8dc"), anchor="lm")
         pr = price(e); pw = 0
         if pr:
-            pf = F("InstrumentSans-Bold", 28); pw = dr.textlength(pr, font=pf) + 34
-            pill(dr, W - 74 - pw, y + 38, W - 74, y + 92, fill=RED if pr != "Gratis" else GOLD)
-            dr.text((W - 74 - pw / 2, y + 65), pr, font=pf, fill=WHITE if pr != "Gratis" else NAVY, anchor="mm")
-        room = W - 74 - pw - 330
-        dr.text((310, y + 58), fit(dr, clean(e["title"]), F("InstrumentSans-Bold", 34), room), font=F("InstrumentSans-Bold", 34), fill=WHITE, anchor="ls")
-        dr.text((310, y + 70), fit(dr, ven(e, sl), F("InstrumentSans-Regular", 26), room), font=F("InstrumentSans-Regular", 26), fill=hx("#a9b8dc"))
-        y += 146
-    band(img, H - 40 - 9 * 11 - 11, cell=11, rows=9) if False else None
+            pf = F("InstrumentSans-Bold", int(28 * k)); pw = dr.textlength(pr, font=pf) + 34 * k
+            pill(dr, W - 74 - pw, mid - 27 * k, W - 74, mid + 27 * k, fill=RED if pr != "Gratis" else GOLD)
+            dr.text((W - 74 - pw / 2, mid), pr, font=pf, fill=WHITE if pr != "Gratis" else NAVY, anchor="mm")
+        room = W - 74 - pw - 20 - (84 + 230 * k)
+        tx = 84 + 230 * k
+        dr.text((tx, mid - 4 * k), fit(dr, clean(e["title"]), F("InstrumentSans-Bold", int(34 * k)), room), font=F("InstrumentSans-Bold", int(34 * k)), fill=WHITE, anchor="ls")
+        dr.text((tx, mid + 8 * k), fit(dr, ven(e, sl), F("InstrumentSans-Regular", int(26 * k)), room), font=F("InstrumentSans-Regular", int(26 * k)), fill=hx("#a9b8dc"))
+        y += rh
+    dr.text((W // 2, 1302), "alle priser og billetter: kaskjerda.no", font=F("InstrumentSans-Bold", 28), fill=GOLD, anchor="mm")
     return img
 
 
