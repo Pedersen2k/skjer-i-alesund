@@ -57,3 +57,16 @@ Hele uka i Ålesund, tirsdag til søndag 🌊
 
 #ålesund #alesund #skjeriålesund #kaskjerda #hvaskjeriålesund #jul #konsert #sunnmøre
 ```
+
+## 5. «Jul i Ålesund», Strikk-designet (`docs/jul-karusell/bilder/d5-1.png` … `d5-8.png`)
+```text
+Jul i Ålesund denne uka 🎄
+27 julearrangementer fra tirsdag 8. til søndag 13. desember, og 7 av dem er gratis.
+
+Sveip for dag for dag: julekonserter, juleshow, julemarked, juleverksted og familiedag.
+
+🎟️ Alle priser og billettlenker: kaskjerda.no (lenke i bio)
+💾 Lagre innlegget og send det til den du skal på julekonsert med!
+
+#ålesund #alesund #skjeriålesund #kaskjerda #hvaskjeriålesund #jul #julekonsert #juleshow #julemarked #førjul #advent #sunnmøre
+```
