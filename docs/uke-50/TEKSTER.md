@@ -45,3 +45,15 @@ Alt med billettlenker: kaskjerda.no (lenke i bio)
 ```
 
 Sjekk før posting: utsolgte, usikre og bedriftsarrangementer er ikke med. Tirsdag har bare to arrangementer i programmet (Spjelkavik kirke og Ylvis & Calle).
+
+## 4. «Sjø»-karusellen: hele uka tirsdag–søndag (`sjo/bilder/`, 10 bilder)
+Samme design som «Helga»-forsiden (mørk havgrønn, korall, sol og bølger). Laget med `sjo/lag.py`. 42 arrangementer, tirsdag 8.–søndag 13. des. (utsolgte og usikre er ikke med).
+```text
+Hele uka i Ålesund, tirsdag til søndag 🌊
+42 arrangementer. Sveip for dag for dag, med klokkeslett, sted og pris!
+
+🎟️ Alt med priser og billettlenker: kaskjerda.no (lenke i bio)
+💾 Lagre innlegget og send det til den du skal ut med!
+
+#ålesund #alesund #skjeriålesund #kaskjerda #hvaskjeriålesund #jul #konsert #sunnmøre
+```
