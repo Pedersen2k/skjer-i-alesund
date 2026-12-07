@@ -61,7 +61,7 @@ Hele uka i Ålesund, tirsdag til søndag 🌊
 ## 5. «Jul i Ålesund», Strikk-designet (`docs/jul-karusell/bilder/d5-1.png` … `d5-8.png`)
 ```text
 Jul i Ålesund denne uka 🎄
-28 julearrangementer fra onsdag 9. til søndag 13. desember, og 7 av dem er gratis.
+28 julearrangementer fra onsdag 9. til søndag 13. desember, og 9 av dem er gratis.
 
 Sveip for dag for dag: julekonserter, juleshow, julemarked, juleverksted og familiedag.
 
