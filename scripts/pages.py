@@ -1220,6 +1220,12 @@ def main():
         ukepost.render_all(today, OUT / "uka")
     except Exception as err:
         print(f"Lager ikke ukebilder ({err!r})", file=sys.stderr)
+    # «Jul i Ålesund»-karusellen (30. nov – 26. des.), se scripts/julepost.py. Bare bilder, ingen side.
+    try:
+        import julepost
+        julepost.render_all(today, OUT / "jul-uka")
+    except Exception as err:
+        print(f"Lager ikke julebilder ({err!r})", file=sys.stderr)
     # «I kveld»-historien til Instagram, se scripts/ikveld.py. Bare bildet, ingen side.
     try:
         import ikveld

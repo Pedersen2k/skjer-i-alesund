@@ -70,3 +70,22 @@ Sveip for dag for dag: julekonserter, juleshow, julemarked, juleverksted og fami
 
 #ålesund #alesund #skjeriålesund #kaskjerda #hvaskjeriålesund #jul #julekonsert #juleshow #julemarked #førjul #advent #sunnmøre
 ```
+
+## 6. «Jul i Ålesund» onsdag 9.–søndag 13. des. (ferdig, laget av `scripts/julepost.py`, bildene i `docs/jul-karusell/ferdig/`)
+```text
+Ingen snø i Ålesund ennå ❄️ Men julestemning? Den fikser vi selv 🎄
+
+26 julearrangementer fra onsdag til søndag, og 7 av dem er helt gratis:
+🎶 julekonserter og adventskonserter, fra kirkene til Parken
+🎭 juleshow og standup på Løvenvold
+🎁 julemarked i Korsatunnelen og juleverksted
+🧸 jul for barn og familie
+🪩 ugly christmas sweater party på O'Connor's
+
+Finn fram den styggeste julegenseren, lue og votter, og sveip for dag for dag ➡️
+
+🎟️ Alle priser og billettlenker: kaskjerda.no (lenke i bio)
+💾 Lagre innlegget og send det til den du skal på julekonsert med!
+
+#ålesund #alesund #skjeriålesund #kaskjerda #hvaskjeriålesund #visitålesund #sunnmøre #jul #førjul #advent #julestemning #julekonsert #konsert #juleshow #julemarked #uglychristmassweater
+```

@@ -550,6 +550,12 @@ def main():
     else:
         title = f"Uka i Ålesund: {pages.range_text(mon, mon + datetime.timedelta(days=DAYS - 1))}"
         body = uka_body(mon, days, v) if days else ""
+        try:  # i julesesongen kommer «Jul i Ålesund» (julepost.py) i stedet
+            import julepost
+            if julepost.will_post(today):
+                body = ""
+        except Exception:
+            pass
     if len(sys.argv) > 2:
         Path(sys.argv[2]).write_text(body)
     else:

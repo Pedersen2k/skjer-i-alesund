@@ -1,0 +1,41 @@
+name: Julepost
+
+# «Jul i Ålesund»: ukentlig Instagram-karusell med julearrangementene (30. nov – 26. des.), lagt i et issue (eieren får e-post).
+# Erstatter «Uka i Ålesund» i julesesongen (ukepost.py hopper over «uka» da).
+# Bildene lages av «Oppdater og publiser» og ligger i jul-uka/ på nettsiden.
+# Kan også startes for hånd under Actions → Julepost → Run workflow.
+
+on:
+  schedule:
+    - cron: "50 5 * * 1"   # mandag, UTC. Vintertid ca. 06:50.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  julepost:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Lag teksten
+        id: post
+        run: python3 scripts/julepost.py body.md
+
+      - name: Legg posten i et issue
+        if: steps.post.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ steps.post.outputs.title }}
+        run: |
+          # Forrige ukes julepost lukkes, så bare den nyeste er åpen
+          for num in $(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search '"Jul i Ålesund:" in:title' --json number --jq '.[].number'); do
+            gh issue close "$num" --repo "$GITHUB_REPOSITORY" --comment "Erstattet av en nyere post."
+          done
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file body.md --assignee "$GITHUB_REPOSITORY_OWNER"
