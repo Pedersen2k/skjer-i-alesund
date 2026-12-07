@@ -28,7 +28,7 @@ def clean(t):
     return re.sub(r"[\U0001F000-\U0001FFFF☀-➿️‍]", "", t).strip()
 
 
-def load(s=datetime.date(2026, 12, 8), e=datetime.date(2026, 12, 13)):
+def load(s=datetime.date(2026, 12, 9), e=datetime.date(2026, 12, 13)):
     ev = json.loads((ROOT / "data" / "events.json").read_text())["events"]
     cfg = pages.jul_config()
     occ = pages.occurrences([x for x in ev if x["cat"] not in pages.SEPARATE and not x.get("soldOut") and not x.get("uncertain")], s, e)
@@ -38,7 +38,7 @@ def load(s=datetime.date(2026, 12, 8), e=datetime.date(2026, 12, 13)):
 EVS = load()
 FRI = [o for o in EVS if o["date"] == "2026-12-11"]
 FEAT = next(o for o in EVS if o["title"].startswith("Gjermund"))
-DAYS = [datetime.date(2026, 12, d) for d in range(8, 14)]
+DAYS = [datetime.date(2026, 12, d) for d in range(9, 14)]
 CNT = {d: sum(1 for o in EVS if o["date"] == d.isoformat()) for d in DAYS}
 FREE = sum(1 for o in EVS if o.get("priceMin") == 0)
 
@@ -143,7 +143,7 @@ def moname(d):
     return pages.MO[d.month - 1]
 
 
-def _slides(groups=((8, 9), (10,), (11,), (12,), (13,)), cap=6):
+def _slides(groups=((9,), (10,), (11,), (12,), (13,)), cap=6):
     """Dagsbilder for uka: små dager slås sammen, store deles i to."""
     out = []
     for g in groups:

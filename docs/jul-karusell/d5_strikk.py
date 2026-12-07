@@ -27,7 +27,7 @@ def bg():
 def cover():
     img = bg(); band(img, 60); band(img, H - 60 - 9 * 15 - 15)
     dr = ImageDraw.Draw(img)
-    dr.text((66, 250), "UKE 3 I ADVENT · 8.–13. DES", font=F("InstrumentSans-Bold", 30), fill=GOLD)
+    dr.text((66, 250), "UKE 3 I ADVENT · 9.–13. DES", font=F("InstrumentSans-Bold", 30), fill=GOLD)
     dr.text((66 + 8, 310 + 8), "JUL I", font=F("EricaOne-Regular", 250), fill=hx("#08142e"))
     dr.text((66, 310), "JUL I", font=F("EricaOne-Regular", 250), fill=WHITE)
     sz = 250
