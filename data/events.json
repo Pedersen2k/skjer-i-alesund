@@ -255,9 +255,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-07T09:25:58Z",
+  "updatedAt": "2026-12-07T11:17:26Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 2,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -710,6 +710,7 @@
    "price": "530 kr",
    "priceMin": 530,
    "soldOut": false,
+   "few": true,
    "note": "18 år. Dørene åpner 20.00. Rabatt: DNB-kunde 424 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/64795-leprous-terminalen-byscene",
@@ -1038,6 +1039,22 @@
    "note": "Åpne atelierer og gallerier i sentrum kl. 12–16 (Studio Ragnhild Søvik åpner kl. 13), 19 kunstnere og gallerier, blant andre Aggregat, Brunholmen Kunstgalleri, Galleri Artifex, KHÅK Kunsthall og Kreativklynge. Digitalt kunstkart på Google Maps hos arrangøren. Første gang, samtidig som julemarkedet i Korsatunnelen.",
    "url": "https://bypatrioten.com/event/art-open-alesund-2026/",
    "addedAt": "2026-11-30T12:01:14Z"
+  },
+  {
+   "id": "grafikkverksted-khak-kunsthall",
+   "date": "2026-12-13",
+   "time": "13:00",
+   "title": "Grafikkverksted",
+   "venue": "KHÅK Kunsthall",
+   "address": "Keiser Wilhelms gate 36, Ålesund",
+   "cat": "happening",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "note": "Dørene åpner 12.00.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/68024-grafikkverksted",
+   "addedAt": "2026-12-07T11:17:26Z"
   },
   {
    "id": "familiejulebord-quality-hotel-alesund",
