@@ -44,4 +44,4 @@ Alt med billettlenker: kaskjerda.no (lenke i bio)
 #ålesund #alesund #skjeriålesund #kaskjerda #hvaskjeriålesund #jul #sunnmøre
 ```
 
-Sjekk før posting: utsolgte og usikre arrangementer er ikke med. Tirsdag står bare to på lista (Spjelkavik kirke og Ylvis & Calle); resten av tirsdagen er enten utsolgt eller ikke i programmet.
+Sjekk før posting: utsolgte, usikre og bedriftsarrangementer er ikke med. Tirsdag har bare to arrangementer i programmet (Spjelkavik kirke og Ylvis & Calle).
