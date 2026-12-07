@@ -1269,5 +1269,35 @@
     "uncertain": false,
     "note": "Helaftens julebord på fjorden: tradisjonell julemat, dessert og kaffe. Fra Ålesund kl. 19:30, tilbake 23:30 (fra Langevåg kl. 19:00, tilbake 00:00). Pris står ikke på arrangørens side; bestilling og spørsmål til booking@cruise-service.no.",
     "url": "https://www.cruise-service.no/en/event-details-1/julebord-pa-ms-bruvik-6"
+  },
+  {
+    "id": "luciakonsert-spjelkavik-2026",
+    "date": "2026-12-13",
+    "time": "18:00",
+    "title": "Luciakonsert i Spjelkavik kyrkje",
+    "venue": "Spjelkavik kirke",
+    "address": "Vestmoa 20, 6018 Ålesund",
+    "cat": "konsert",
+    "price": "Gratis",
+    "priceMin": 0,
+    "soldOut": false,
+    "uncertain": false,
+    "note": "Spjelkavik Barne- og Ungdomskantori med Aspiranter: luciatog og sang, lussekattar i kjellaren etter konserten. Gratis, frivillig kollekt til Korskulen. Kilde: Bypatrioten.",
+    "url": "https://www.spjelkavik.kyrkjelyd.no/"
+  },
+  {
+    "id": "juleverksted-redd-barna-bibliotek-2026",
+    "date": "2026-12-12",
+    "time": "13:00",
+    "title": "Juleverksted med Redd Barna",
+    "venue": "Ålesund bibliotek",
+    "address": "Keiser Wilhelms gate 16, 6003 Ålesund",
+    "cat": "barn",
+    "price": "Gratis",
+    "priceMin": 0,
+    "soldOut": false,
+    "uncertain": false,
+    "note": "Lag julepynt, tegn og kos deg med pepperkaker i barneavdelingen kl. 13–15. Gratis og åpent for alle. Sammen med Redd Barna. Kilde: Bypatrioten.",
+    "url": "https://alesundsbiblioteka.no/"
   }
 ]

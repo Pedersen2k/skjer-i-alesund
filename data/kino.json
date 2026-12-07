@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-07T07:21:09Z",
+  "updatedAt": "2026-12-07T17:07:23Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -62,7 +62,7 @@
   {
    "id": "BVI20200545",
    "title": "Avengers: Doomsday",
-   "age": null,
+   "age": 12,
    "minutes": 150,
    "genres": [
     "Action",
@@ -830,7 +830,7 @@
      "start": "2026-12-07T13:45:00",
      "screen": "4",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/d7db6469-d8d8-4430-b091-d0f1530bc57f",
+     "url": "",
      "club": false
     },
     {
@@ -892,7 +892,7 @@
      "start": "2026-12-07T12:30:00",
      "screen": "3",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/8b0339a4-9d0f-42c4-87a2-d0f8d2ea9692",
+     "url": "",
      "club": false
     },
     {
@@ -901,7 +901,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/b9d6adc2-9217-44fa-be96-309641a83334",
+     "url": "",
      "club": false
     },
     {
@@ -1025,7 +1025,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/2e8504dd-01d0-4f68-9d60-440fd564ee3e",
+     "url": "",
      "club": false
     },
     {
@@ -1034,7 +1034,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/d417d4a6-f8fb-491f-97e2-b872eaaecbb4",
+     "url": "",
      "club": false
     },
     {
@@ -1094,7 +1094,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/bbbeffe5-18f1-49fc-bf47-1fb8942f92e0",
+     "url": "",
      "club": false
     },
     {
@@ -1103,7 +1103,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/76112eb2-1838-46f0-b85a-a35ca2ae02b5",
+     "url": "",
      "club": false
     },
     {
@@ -1291,7 +1291,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/6a69bb09-3d8a-42b6-86ae-d34d5fa3b7be",
+     "url": "",
      "club": true
     },
     {
@@ -1366,7 +1366,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/a96b8de3-ac4d-4d56-8309-882c972d91a7",
+     "url": "",
      "club": false
     },
     {
@@ -1416,7 +1416,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/1493944c-a9da-44e8-ad76-3aa1e88265ae",
+     "url": "",
      "club": false
     },
     {
@@ -1576,7 +1576,7 @@
      "tags": [
       "Dolby Atmos"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/5ba9a0db-2d43-4b8c-8f39-73c7bfbc741c",
+     "url": "",
      "club": false
     },
     {
@@ -1585,7 +1585,7 @@
      "tags": [
       "Dolby Atmos"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/c69b101d-347a-4230-b827-5da3ac32d46a",
+     "url": "",
      "club": false
     },
     {
@@ -1696,7 +1696,7 @@
      "start": "2026-12-07T12:00:00",
      "screen": "1 isense",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/d22b7a66-a463-49f3-8ef7-1077a579b391",
+     "url": "",
      "club": false
     },
     {
@@ -1705,7 +1705,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/7cf78ce3-78a1-4b3b-92ea-95702c1aba5d",
+     "url": "",
      "club": false
     },
     {
@@ -1792,7 +1792,7 @@
      "start": "2026-12-07T18:00:00",
      "screen": "4",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/678a4ce1-0796-43d9-a561-814881041b49",
+     "url": "",
      "club": false
     },
     {
@@ -2025,7 +2025,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/25869123-af07-40a6-9dee-cd818fa91139",
+     "url": "",
      "club": true
     },
     {
@@ -2109,7 +2109,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/83af203e-5354-45fe-837b-5046a0640c05",
+     "url": "",
      "club": false
     },
     {
