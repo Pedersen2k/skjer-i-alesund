@@ -276,9 +276,9 @@ def feature_slide(e, path):
     dr.text((94, y + 56), venue, font=FG(38, 500), fill="#4a5a80")
     y += 56 + 54 + 20
     pr = price(e) or "Se kaskjerda.no"
-    pw = dr.textlength(pr, font=ER(44)) + 56
+    pw = dr.textlength(pr, font=FG(46, 800)) + 60
     pill(dr, 94, y + 10, 94 + pw, y + 90, NAVY)
-    dr.text((94 + pw / 2, y + 50), pr, font=ER(44), fill=GOLD, anchor="mm")
+    dr.text((94 + pw / 2, y + 50), pr, font=FG(46, 800), fill=GOLD, anchor="mm")
     dr.text((W - 90, y + 50), "kaskjerda.no", font=FG(34, 800), fill=NAVY, anchor="rm")
     img.save(path, optimize=True)
 
