@@ -47,27 +47,27 @@ def cover():
     return img
 
 
-def day():
+def day(sl):
     img = base(); dr = ImageDraw.Draw(img)
-    dr.text((160, 70), "Fredag 11. des", font=F(HAND, 110), fill=RED)
+    dr.text((160, 70), sl["hand"], font=F(HAND, 110 if not sl["multi"] else 84), fill=RED)
     dr.text((160, 200), "Nissen har krysset av det som er verdt det:", font=F("Lora-Italic", 34), fill=INK)
     y = 290
     notes = ["for hele familien", "ta med bestemor", "ta med venner", "ta med humor", "stemning på topp", "kos med de nærmeste"]
-    for i, e in enumerate(FRI):
+    for i, e in enumerate(sl["items"]):
         dr.rounded_rectangle((160, y + 8, 220, y + 68), radius=8, outline=INK, width=4)
         tick(dr, 168, y + 12, .85, [GREEN, BLUE, GREEN, RED, GREEN, BLUE][i])
         dr.text((250, y + 36), first(e), font=F(HAND, 62), fill=RED, anchor="lm")
         pr = price(e)
-        if pr: dr.text((W - 60, y + 36), pr, font=F(HAND, 48), fill=GREEN if pr == "Gratis" else INK, anchor="rm")
-        dr.text((470, y + 20), fit(dr, clean(e["title"]), F("Lora-Bold", 30), 420 if pr else 540), font=F("Lora-Bold", 30), fill=INK, anchor="lm")
-        dr.text((470, y + 62), fit(dr, e["venue"], F("InstrumentSans-Regular", 26), 540), font=F("InstrumentSans-Regular", 26), fill=hx("#5a6470"), anchor="lm")
+        if pr: dr.text((W - 60, y + 36), pr, font=F(HAND, 42), fill=GREEN if pr == "Gratis" else INK, anchor="rm")
+        dr.text((470, y + 20), fit(dr, clean(e["title"]), F("Lora-Bold", 30), 330 if pr else 520), font=F("Lora-Bold", 30), fill=INK, anchor="lm")
+        dr.text((470, y + 62), fit(dr, ven(e, sl), F("InstrumentSans-Regular", 26), 540), font=F("InstrumentSans-Regular", 26), fill=hx("#5a6470"), anchor="lm")
         y += 150
     return img
 
 
 def feature():
     img = base(); dr = ImageDraw.Draw(img)
-    dr.text((160, 60), "Kjære nisse,", font=F(HAND, 80), fill=RED)
+    dr.text((160, 60), "Hei, nisse!", font=F(HAND, 80), fill=RED)
     dr.text((160, 170), "i uke 3 ønsker jeg meg:", font=F(HAND, 64), fill=RED)
     dr.text((160, 360), "Gjermund", font=F("Lora-Bold", 120), fill=INK)
     dr.text((160, 490), "Larsen trio", font=F("Lora-Bold", 120), fill=INK)
@@ -81,4 +81,4 @@ def feature():
 
 
 def slides():
-    return [cover(), day(), feature()]
+    return [cover()] + [day(sl) for sl in SLIDES] + [feature()]

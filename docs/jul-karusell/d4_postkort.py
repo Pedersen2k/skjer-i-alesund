@@ -79,22 +79,22 @@ def cover():
     return img
 
 
-def day():
+def day(sl):
     img = base(); dr = ImageDraw.Draw(img)
-    dr.text((66, 80), "Fredag 11. desember", font=F("IBMPlexSerif-Bold", 62), fill=INK)
-    dr.text((66, 176), "Dette skjer på julefredagen:", font=F("Lora-BoldItalic", 44), fill=GREEN)
-    stamp(img, 820, 80, 150, 180, RED, "FRE", "", num="11", rot=3)
+    dr.text((66, 80), sl["long"], font=F("IBMPlexSerif-Bold", 62), fill=INK)
+    dr.text((66, 176), "Dette skjer" + (f" ({sl['date'].split(' · ')[1]})" if " · " in sl["date"] else "") + ":", font=F("Lora-BoldItalic", 44), fill=GREEN)
+    stamp(img, 820, 80, 150, 180, RED, sl["short"], "", num=str(sl["d"].day), rot=3)
     y = 300
-    for e in FRI:
+    for e in sl["items"]:
         dr.text((66, y), first(e), font=F("JetBrainsMono-Bold", 44), fill=RED)
         pr = price(e) or "–"
         dr.text((W - 66, y), pr, font=F("JetBrainsMono-Bold", 36), fill=GREEN if pr == "Gratis" else INK, anchor="ra")
         t = fit(dr, clean(e["title"]), F("IBMPlexSerif-Bold", 34), 470)
         dr.text((290, y - 2), t, font=F("IBMPlexSerif-Bold", 34), fill=INK)
-        dr.text((290, y + 48), fit(dr, e["venue"] + (("  " + extra(e)) if extra(e) else ""), F("IBMPlexSerif-Regular", 28), 700), font=F("IBMPlexSerif-Regular", 28), fill=hx("#6b5a4a"))
+        dr.text((290, y + 48), fit(dr, ven(e, sl) + (("  " + extra(e)) if extra(e) else ""), F("IBMPlexSerif-Regular", 28), 700), font=F("IBMPlexSerif-Regular", 28), fill=hx("#6b5a4a"))
         dr.line((66, y + 100, W - 66, y + 100), fill=hx("#2a2320", 70), width=2)
         y += 140
-    postmark(img, 850, 1230, "11.12", rot=8)
+    postmark(img, 850, 1230, f"{sl['d'].day}.12", rot=8)
     return img
 
 
@@ -120,4 +120,4 @@ def feature():
 
 
 def slides():
-    return [cover(), day(), feature()]
+    return [cover()] + [day(sl) for sl in SLIDES] + [feature()]

@@ -49,14 +49,14 @@ def cover():
     return img
 
 
-def day():
+def day(sl):
     img = bg(7); dr = ImageDraw.Draw(img)
     candle(img, 140, 330, 130, w=80)
     dr = ImageDraw.Draw(img)
-    dr.text((230, 120), "Fredag", font=F("Gloock-Regular", 118), fill=CREAM)
-    dr.text((234, 250), "11. desember", font=F("InstrumentSerif-Italic", 56), fill=GOLD)
+    dr.text((230, 120), sl["name"], font=F("Gloock-Regular", 118), fill=CREAM)
+    dr.text((234, 250), sl["date"], font=F("InstrumentSerif-Italic", 56), fill=GOLD)
     y = 380
-    for e in FRI:
+    for e in sl["items"]:
         def f(d, s, y=y): d.rounded_rectangle((60 * s, y * s, 1020 * s, (y + 132) * s), radius=30 * s, fill=(255, 255, 255, 22), outline=(255, 207, 112, 70), width=2 * s)
         deco(img, f); dr = ImageDraw.Draw(img)
         def fl(d, s, y=y):
@@ -70,7 +70,7 @@ def day():
             dr.text((1000 - pw / 2, y + 66), pr, font=pf, fill=hx("#241a52") if pr == "Gratis" else CREAM, anchor="mm")
         room = 1000 - pw - 330
         dr.text((330, y + 62), fit(dr, clean(e["title"]), F("InstrumentSans-Bold", 34), room), font=F("InstrumentSans-Bold", 34), fill=CREAM, anchor="ls")
-        dr.text((330, y + 72), fit(dr, e["venue"], F("InstrumentSans-Regular", 26), room), font=F("InstrumentSans-Regular", 26), fill=hx("#b9b4e0"))
+        dr.text((330, y + 72), fit(dr, ven(e, sl), F("InstrumentSans-Regular", 26), room), font=F("InstrumentSans-Regular", 26), fill=hx("#b9b4e0"))
         y += 148
     return img
 
@@ -91,4 +91,4 @@ def feature():
 
 
 def slides():
-    return [cover(), day(), feature()]
+    return [cover()] + [day(sl) for sl in SLIDES] + [feature()]

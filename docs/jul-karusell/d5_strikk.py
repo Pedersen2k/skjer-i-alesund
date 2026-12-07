@@ -44,17 +44,17 @@ def cover():
     return img
 
 
-def day():
+def day(sl):
     img = bg(); band(img, 40, cell=11, rows=9)
     dr = ImageDraw.Draw(img)
-    dr.text((60, 190), "FREDAG", font=F("EricaOne-Regular", 130), fill=WHITE)
-    dr.text((66, 330), "11. DESEMBER", font=F("EricaOne-Regular", 52), fill=RED)
-    y = 430
-    for i, e in enumerate(FRI):
+    dr.text((60, 190), sl["name"].upper(), font=F("EricaOne-Regular", 130 if len(sl["name"]) < 8 else 104), fill=WHITE)
+    dr.text((66, 345), sl["date"].upper(), font=F("Outfit-Bold", 46), fill=RED)
+    y = 440
+    for i, e in enumerate(sl["items"]):
         col = [RED, WHITE][i % 2]
         dr.rounded_rectangle((50, y, W - 50, y + 130), radius=22, fill=hx("#1d3770"))
         for x in range(66, W - 66, 22): dr.line((x, y + 8, x + 12, y + 8), fill=hx("#6f86b8"), width=3); dr.line((x, y + 122, x + 12, y + 122), fill=hx("#6f86b8"), width=3)
-        dr.text((84, y + 65), first(e), font=F("EricaOne-Regular", 50), fill=GOLD, anchor="lm")
+        dr.text((84, y + 65), first(e), font=F("Outfit-Bold", 52), fill=GOLD, anchor="lm")
         pr = price(e); pw = 0
         if pr:
             pf = F("InstrumentSans-Bold", 28); pw = dr.textlength(pr, font=pf) + 34
@@ -62,7 +62,7 @@ def day():
             dr.text((W - 74 - pw / 2, y + 65), pr, font=pf, fill=WHITE if pr != "Gratis" else NAVY, anchor="mm")
         room = W - 74 - pw - 330
         dr.text((310, y + 58), fit(dr, clean(e["title"]), F("InstrumentSans-Bold", 34), room), font=F("InstrumentSans-Bold", 34), fill=WHITE, anchor="ls")
-        dr.text((310, y + 70), fit(dr, e["venue"], F("InstrumentSans-Regular", 26), room), font=F("InstrumentSans-Regular", 26), fill=hx("#a9b8dc"))
+        dr.text((310, y + 70), fit(dr, ven(e, sl), F("InstrumentSans-Regular", 26), room), font=F("InstrumentSans-Regular", 26), fill=hx("#a9b8dc"))
         y += 146
     band(img, H - 40 - 9 * 11 - 11, cell=11, rows=9) if False else None
     return img
@@ -79,10 +79,10 @@ def feature():
     dr.text((94, 640), "Christmas Sessions", font=F("Lora-BoldItalic", 56), fill=NAVY)
     dr.text((94, 740), "Fredag 11. des. · kl. 19:00", font=F("InstrumentSans-Bold", 42), fill=NAVY)
     dr.text((94, 800), FEAT["venue"], font=F("InstrumentSans-Regular", 38), fill=hx("#4a5a80"))
-    pill(dr, 94, 880, 380, 960, fill=NAVY); dr.text((237, 920), price(FEAT), font=F("EricaOne-Regular", 44), fill=GOLD, anchor="mm")
+    pill(dr, 94, 880, 380, 960, fill=NAVY); dr.text((237, 920), price(FEAT), font=F("Outfit-Bold", 46), fill=GOLD, anchor="mm")
     dr.text((W - 90, 920), "kaskjerda.no", font=F("InstrumentSans-Bold", 34), fill=NAVY, anchor="rm")
     return img
 
 
 def slides():
-    return [cover(), day(), feature()]
+    return [cover()] + [day(sl) for sl in SLIDES] + [feature()]

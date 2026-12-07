@@ -141,3 +141,34 @@ def dayname(d):
 
 def moname(d):
     return pages.MO[d.month - 1]
+
+
+def _slides(groups=((8, 9), (10,), (11,), (12,), (13,)), cap=6):
+    """Dagsbilder for uka: små dager slås sammen, store deles i to."""
+    out = []
+    for g in groups:
+        ds = [datetime.date(2026, 12, x) for x in g]
+        items = [o for o in EVS if o["date"] in {d.isoformat() for d in ds}]
+        k = math.ceil(len(items) / cap); size = math.ceil(len(items) / k)
+        parts = [items[i:i + size] for i in range(0, len(items), size)]
+        for pi, it in enumerate(parts, 1):
+            multi = len(ds) > 1
+            d0 = ds[0]
+            part = f" · {pi} av {len(parts)}" if len(parts) > 1 else ""
+            out.append({
+                "items": it, "multi": multi, "d": d0,
+                "name": " og ".join(dayname(d)[:3] for d in ds).capitalize() if multi else dayname(d0).capitalize(),
+                "long": " og ".join(dayname(d) for d in ds).capitalize() if multi else f"{dayname(d0).capitalize()} {d0.day}. desember",
+                "num": f"{ds[0].day}–{ds[-1].day}" if multi else str(d0.day),
+                "date": (f"{ds[0].day}.–{ds[-1].day}. desember" if multi else f"{d0.day}. desember") + part,
+                "hand": (" og ".join(dayname(d)[:3] for d in ds).capitalize() + f" {ds[0].day}.–{ds[-1].day}. des" if multi else f"{dayname(d0).capitalize()} {d0.day}. des"),
+                "short": dayname(d0)[:3].upper(),
+            })
+    return out
+
+
+SLIDES = _slides()
+
+
+def ven(e, sl):
+    return (dayname(datetime.date.fromisoformat(e["date"])).capitalize() + " · " + e["venue"]) if sl["multi"] else e["venue"]

@@ -52,12 +52,12 @@ def cover():
     return img
 
 
-def day():
+def day(sl):
     img = sky(2, 200); dr = ImageDraw.Draw(img)
-    dr.text((66, 66), "11. DESEMBER", font=F("InstrumentSans-Bold", 30), fill=MINT)
-    dr.text((60, 100), "Fredag", font=F("Gloock-Regular", 150), fill=CREAM)
+    dr.text((66, 66), sl["date"].upper(), font=F("InstrumentSans-Bold", 30), fill=MINT)
+    dr.text((60, 100), sl["name"], font=F("Gloock-Regular", 150), fill=CREAM)
     y = 320
-    for e in FRI:
+    for e in sl["items"]:
         dr.text((66, y + 48), first(e), font=F("Gloock-Regular", 56), fill=GOLD, anchor="lm")
         pr = price(e); pw = 0
         if pr:
@@ -65,7 +65,7 @@ def day():
             dr.text((W - 66, y + 48), pr, font=pf, fill=MINT if pr == "Gratis" else CREAM, anchor="rm")
         room = W - 66 - pw - 40 - 300
         dr.text((300, y + 40), fit(dr, clean(e["title"]), F("InstrumentSans-Bold", 36), room), font=F("InstrumentSans-Bold", 36), fill=CREAM, anchor="ls")
-        dr.text((300, y + 52), fit(dr, e["venue"], F("InstrumentSans-Regular", 27), room), font=F("InstrumentSans-Regular", 27), fill=hx("#9fc4c4"))
+        dr.text((300, y + 52), fit(dr, ven(e, sl), F("InstrumentSans-Regular", 27), room), font=F("InstrumentSans-Regular", 27), fill=hx("#9fc4c4"))
         dr.line((66, y + 112, W - 66, y + 112), fill=hx("#ffffff", 40), width=2)
         y += 132
     return img
@@ -84,4 +84,4 @@ def feature():
 
 
 def slides():
-    return [cover(), day(), feature()]
+    return [cover()] + [day(sl) for sl in SLIDES] + [feature()]

@@ -37,7 +37,7 @@ def cover():
     return img
 
 
-def day():
+def day(sl):
     img = base(5); dr = ImageDraw.Draw(img)
     dr.text((66, 66), "ÅPNE LUKA", font=F("InstrumentSans-Bold", 30), fill=GOLD)
     dr.text((W - 66, 66), "kaskjerda.no", font=F("InstrumentSans-Bold", 30), fill=GOLD, anchor="ra")
@@ -47,11 +47,11 @@ def day():
         d.polygon([(40 * s, 130 * s), (130 * s, 170 * s), (130 * s, 1260 * s), (40 * s, 1300 * s)], fill=CREAM)
         d.ellipse((120 * s, 300 * s, 1000 * s, 1200 * s), fill=hx("#ffb24a", 40))
     deco(img, f, blur=0); dr = ImageDraw.Draw(img)
-    dr.text((170, 150), "11", font=F("Gloock-Regular", 220), fill=GOLD)
-    dr.text((470, 190), "Fredag", font=F("Gloock-Regular", 96), fill=CREAM)
-    dr.text((474, 300), "11. desember · her skjer det", font=F("InstrumentSerif-Italic", 40), fill=hx("#e9c9a0"))
+    dr.text((170, 150 if len(sl["num"]) < 3 else 190), sl["num"], font=F("Gloock-Regular", 220 if len(sl["num"]) < 3 else 130), fill=GOLD)
+    dr.text((470, 190), sl["name"], font=F("Gloock-Regular", 96), fill=CREAM)
+    dr.text((474, 300), sl["date"], font=F("InstrumentSerif-Italic", 40), fill=hx("#e9c9a0"))
     y = 420
-    for e in FRI:
+    for e in sl["items"]:
         pill(dr, 170, y, 1000, y + 130, fill=hx("#ffffff", 16)) if False else dr.rounded_rectangle((170, y, 1000, y + 132), radius=30, fill=hx("#4a1020"))
         dr.text((200, y + 66), first(e), font=F("Gloock-Regular", 52), fill=GOLD, anchor="lm")
         if extra(e): dr.text((200, y + 108), extra(e), font=F("InstrumentSans-Bold", 20), fill=hx("#e9c9a0"), anchor="lm")
@@ -62,7 +62,7 @@ def day():
             dr.text((984 - pw / 2, y + 66), pr, font=pf, fill=INKR if pr == "Gratis" else CREAM, anchor="mm")
         room = 984 - pw - 360
         dr.text((360, y + 52), fit(dr, clean(e["title"]), F("InstrumentSans-Bold", 34), room), font=F("InstrumentSans-Bold", 34), fill=CREAM, anchor="ls")
-        dr.text((360, y + 66), fit(dr, e["venue"], F("InstrumentSans-Regular", 26), room), font=F("InstrumentSans-Regular", 26), fill=hx("#e9c9a0"))
+        dr.text((360, y + 66), fit(dr, ven(e, sl), F("InstrumentSans-Regular", 26), room), font=F("InstrumentSans-Regular", 26), fill=hx("#e9c9a0"))
         y += 146
     return img
 
@@ -76,8 +76,8 @@ def feature():
         for i in range(8): star(d, 160 + i * 110, 230, 18, hx("#c9a24a"), s, 4, .38)
     deco(img, f); dr = ImageDraw.Draw(img)
     dr.text((540, 330), "Konsert", font=F("InstrumentSerif-Italic", 60), fill=hx("#b3202f"), anchor="mm")
-    lines = wrap(dr, clean(FEAT["title"]).replace(" – ", "\n").split("\n")[0] if False else "Gjermund Larsen", F("Gloock-Regular", 118), 900, 1)
-    for i, l in enumerate(lines): dr.text((540, 470 + i * 120), l, font=F("Gloock-Regular", 118), fill=INKR, anchor="mm")
+    lines = wrap(dr, clean(FEAT["title"]).replace(" – ", "\n").split("\n")[0] if False else "Gjermund Larsen", F("Gloock-Regular", 104), 900, 1)
+    for i, l in enumerate(lines): dr.text((540, 470 + i * 120), l, font=F("Gloock-Regular", 104), fill=INKR, anchor="mm")
     dr.text((540, 600), "trio · Christmas Sessions", font=F("InstrumentSerif-Italic", 70), fill=hx("#1f5d46"), anchor="mm")
     dr.line((300, 740, 780, 740), fill=hx("#c9a24a"), width=4)
     dr.text((540, 830), "Fredag 11. desember · kl. 19:00", font=F("InstrumentSans-Bold", 44), fill=INKR, anchor="mm")
@@ -89,4 +89,4 @@ def feature():
 
 
 def slides():
-    return [cover(), day(), feature()]
+    return [cover()] + [day(sl) for sl in SLIDES] + [feature()]

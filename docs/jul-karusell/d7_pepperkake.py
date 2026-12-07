@@ -76,13 +76,13 @@ def cover():
     return img
 
 
-def day():
+def day(sl):
     img = base(); dr = ImageDraw.Draw(img)
-    icing_text(dr, (60, 90), "FREDAG", 150)
-    dr.text((66, 285), "11. DESEMBER · SMAK PÅ DAGEN", font=F("InstrumentSans-Bold", 30), fill=RED)
+    icing_text(dr, (60, 90), sl["name"].upper(), 150 if len(sl["name"]) < 8 else 120)
+    dr.text((66, 285), sl["date"].upper(), font=F("InstrumentSans-Bold", 30), fill=RED)
     cols = [RED, YEL, GREEN, BLUE, RED, YEL]
     y = 350
-    for i, e in enumerate(FRI):
+    for i, e in enumerate(sl["items"]):
         def f(d, s, y=y, i=i):
             d.rounded_rectangle((50 * s, (y + 6) * s, 1030 * s, (y + 136) * s), radius=36 * s, fill=(60, 30, 10, 55))
             d.rounded_rectangle((50 * s, y * s, 1030 * s, (y + 130) * s), radius=36 * s, fill=BROWN)
@@ -91,7 +91,7 @@ def day():
                 d.ellipse((x * s, (y - 2) * s, (x + 30) * s, (y + 22) * s), fill=ICING); x += 28
             d.ellipse((72 * s, (y + 52) * s, 108 * s, (y + 88) * s), fill=cols[i])
         deco(img, f); dr = ImageDraw.Draw(img)
-        dr.text((130, y + 72), first(e), font=F("EricaOne-Regular", 48), fill=ICING, anchor="lm")
+        dr.text((130, y + 72), first(e), font=F("Outfit-Bold", 48), fill=ICING, anchor="lm")
         pr = price(e); pw = 0
         if pr:
             pf = F("InstrumentSans-Bold", 28); pw = dr.textlength(pr, font=pf) + 36
@@ -99,7 +99,7 @@ def day():
             dr.text((1010 - pw / 2, y + 73), pr, font=pf, fill=GREEN if pr == "Gratis" else DBROWN, anchor="mm")
         room = 1010 - pw - 360
         dr.text((340, y + 70), fit(dr, clean(e["title"]), F("InstrumentSans-Bold", 34), room), font=F("InstrumentSans-Bold", 34), fill=ICING, anchor="ls")
-        dr.text((340, y + 80), fit(dr, e["venue"], F("InstrumentSans-Regular", 26), room), font=F("InstrumentSans-Regular", 26), fill=hx("#f1d3b0"))
+        dr.text((340, y + 80), fit(dr, ven(e, sl), F("InstrumentSans-Regular", 26), room), font=F("InstrumentSans-Regular", 26), fill=hx("#f1d3b0"))
         y += 150
     return img
 
@@ -125,10 +125,10 @@ def feature():
     dr.text((540, 740), "Christmas Sessions", font=F("Lora-BoldItalic", 54), fill=ICING, anchor="mm")
     dr.text((540, 830), "Fre 11. des · kl. 19:00", font=F("InstrumentSans-Bold", 42), fill=ICING, anchor="mm")
     dr.text((540, 890), FEAT["venue"], font=F("InstrumentSans-Regular", 36), fill=hx("#f1d3b0"), anchor="mm")
-    pill(dr, 400, 940, 680, 1020, fill=ICING); dr.text((540, 980), price(FEAT), font=F("EricaOne-Regular", 44), fill=RED, anchor="mm")
+    pill(dr, 400, 940, 680, 1020, fill=ICING); dr.text((540, 980), price(FEAT), font=F("Outfit-Bold", 46), fill=RED, anchor="mm")
     dr.text((540, 1285), "kaskjerda.no", font=F("InstrumentSans-Bold", 32), fill=DBROWN, anchor="mm")
     return img
 
 
 def slides():
-    return [cover(), day(), feature()]
+    return [cover()] + [day(sl) for sl in SLIDES] + [feature()]

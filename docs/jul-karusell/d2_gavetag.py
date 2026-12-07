@@ -69,16 +69,16 @@ def cover():
     return img
 
 
-def day():
+def day(sl):
     img = kraft(); dr = ImageDraw.Draw(img)
     def f(d, s):
         pts = [(x * s, (70 + 40 * math.sin(x / 150)) * s) for x in range(-10, W + 20, 10)]
         d.line(pts, fill=hx("#6d5b3a"), width=6 * s)
     deco(img, f)
-    dr.text((66, 100), "Fredag 11. desember", font=F("Gloock-Regular", 80), fill=hx("#4a2a0a"))
-    dr.text((66, 196), "seks hengelapper å åpne →", font=F(HAND, 48), fill=hx("#8f1a21"))
+    dr.text((66, 100), sl["long"], font=F("Gloock-Regular", 80), fill=hx("#4a2a0a"))
+    dr.text((66, 196), f"{len(sl['items'])} hengelapper å åpne" + (" · " + sl["date"].split(" · ")[0] if sl["multi"] else "") + (" · del " + sl["date"].split(" · ")[1] if " · " in sl["date"] else ""), font=F(HAND, 48), fill=hx("#8f1a21"))
     ang = [-3, 2.5, 2, -2.5, -2, 3]
-    for i, e in enumerate(FRI):
+    for i, e in enumerate(sl["items"]):
         x = 40 + (i % 2) * 520; y = 270 + (i // 2) * 335
         tag(img, (x, y, x + 480, y + 310), ang[i], fill=CREAM)
         t = Image.new("RGBA", (W, H), (0, 0, 0, 0)); td = ImageDraw.Draw(t)
@@ -87,7 +87,7 @@ def day():
         for j, l in enumerate(wrap(td, clean(e["title"]), F(SER, 31), 410, 2)):
             td.text((x + 34, y + 172 + j * 36), l, font=F(SER, 31), fill=hx("#2b1a0a"))
         pr = price(e)
-        td.text((x + 34, y + 262), fit(td, e["venue"], F("InstrumentSans-Regular", 23), 300 if pr else 410), font=F("InstrumentSans-Regular", 23), fill=hx("#6b4a3a"))
+        td.text((x + 34, y + 262), fit(td, ven(e, sl), F("InstrumentSans-Regular", 23), 300 if pr else 410), font=F("InstrumentSans-Regular", 23), fill=hx("#6b4a3a"))
         if pr: td.text((x + 446, y + 262), pr, font=F("InstrumentSans-Bold", 25), fill=hx("#1f5d46") if pr == "Gratis" else hx("#2b1a0a"), anchor="ra")
         img.alpha_composite(t.rotate(ang[i], center=(x + 240, y + 155), resample=Image.BICUBIC))
     return img
@@ -109,4 +109,4 @@ def feature():
 
 
 def slides():
-    return [cover(), day(), feature()]
+    return [cover()] + [day(sl) for sl in SLIDES] + [feature()]
