@@ -255,9 +255,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-07T09:17:22Z",
+  "updatedAt": "2026-12-07T09:25:58Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 2,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -891,6 +891,22 @@
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
+   "id": "juleverksted-redd-barna-bibliotek-2026",
+   "date": "2026-12-12",
+   "time": "13:00",
+   "title": "Juleverksted med Redd Barna",
+   "venue": "Ålesund bibliotek",
+   "address": "Keiser Wilhelms gate 16, 6003 Ålesund",
+   "cat": "barn",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Lag julepynt, tegn og kos deg med pepperkaker i barneavdelingen kl. 13–15. Gratis og åpent for alle. Sammen med Redd Barna. Kilde: Bypatrioten.",
+   "url": "https://alesundsbiblioteka.no/",
+   "addedAt": "2026-12-07T09:25:58Z"
+  },
+  {
    "id": "parken-49425-parken-kulturhus",
    "date": "2026-12-12",
    "time": "19:00",
@@ -1054,6 +1070,22 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/67191-julekonsert-med-velledalskoret-og-posh-trio",
    "addedAt": "2026-10-28T11:55:09Z"
+  },
+  {
+   "id": "luciakonsert-spjelkavik-2026",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "title": "Luciakonsert i Spjelkavik kyrkje",
+   "venue": "Spjelkavik kirke",
+   "address": "Vestmoa 20, 6018 Ålesund",
+   "cat": "konsert",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Spjelkavik Barne- og Ungdomskantori med Aspiranter: luciatog og sang, lussekattar i kjellaren etter konserten. Gratis, frivillig kollekt til Korskulen. Kilde: Bypatrioten.",
+   "url": "https://www.spjelkavik.kyrkjelyd.no/",
+   "addedAt": "2026-12-07T09:25:58Z"
   },
   {
    "id": "parken-44202-parken-kulturhus",
