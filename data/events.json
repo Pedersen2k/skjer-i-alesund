@@ -255,9 +255,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-07T11:17:26Z",
+  "updatedAt": "2026-12-07T13:17:21Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 1,
+  "lastAdded": 0,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -1764,6 +1764,7 @@
    "price": "624 kr",
    "priceMin": 624,
    "soldOut": false,
+   "few": true,
    "note": "Dørene åpner 20.00. Rabatt: DNB-kunde 499 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/65476-vassendgutane-terminalen-byscene",

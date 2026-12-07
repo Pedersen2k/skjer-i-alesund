@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-07T11:22:02Z",
+  "updatedAt": "2026-12-07T13:21:26Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -62,7 +62,7 @@
   {
    "id": "BVI20200545",
    "title": "Avengers: Doomsday",
-   "age": null,
+   "age": 12,
    "minutes": 150,
    "genres": [
     "Action",
@@ -830,7 +830,7 @@
      "start": "2026-12-07T13:45:00",
      "screen": "4",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/d7db6469-d8d8-4430-b091-d0f1530bc57f",
+     "url": "",
      "club": false
     },
     {
@@ -892,7 +892,7 @@
      "start": "2026-12-07T12:30:00",
      "screen": "3",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/8b0339a4-9d0f-42c4-87a2-d0f8d2ea9692",
+     "url": "",
      "club": false
     },
     {
@@ -1291,7 +1291,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/6a69bb09-3d8a-42b6-86ae-d34d5fa3b7be",
+     "url": "",
      "club": true
     },
     {
@@ -1576,7 +1576,7 @@
      "tags": [
       "Dolby Atmos"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/5ba9a0db-2d43-4b8c-8f39-73c7bfbc741c",
+     "url": "",
      "club": false
     },
     {
@@ -2025,7 +2025,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/25869123-af07-40a6-9dee-cd818fa91139",
+     "url": "",
      "club": true
     },
     {
@@ -2109,7 +2109,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/83af203e-5354-45fe-837b-5046a0640c05",
+     "url": "",
      "club": false
     },
     {
