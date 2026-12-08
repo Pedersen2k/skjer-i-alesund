@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-07T17:07:23Z",
+  "updatedAt": "2026-12-08T05:21:43Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -827,20 +827,6 @@
    "premiere": "2026-11-13",
    "shows": [
     {
-     "start": "2026-12-07T13:45:00",
-     "screen": "4",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-07T20:30:00",
-     "screen": "4",
-     "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/129630e7-105f-4550-8ac5-3f6c71936100",
-     "club": false
-    },
-    {
      "start": "2026-12-08T13:45:00",
      "screen": "4",
      "tags": [],
@@ -888,22 +874,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/c103dfec09c25b19ec70e6c5c3fe406a0ca4296d-1500x2122.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-11-27",
    "shows": [
-    {
-     "start": "2026-12-07T12:30:00",
-     "screen": "3",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-07T17:45:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-08T17:45:00",
      "screen": "Sal 2",
@@ -1020,24 +990,6 @@
    "premiere": "2024-11-01",
    "shows": [
     {
-     "start": "2026-12-07T12:10:00",
-     "screen": "4",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-07T16:30:00",
-     "screen": "4",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-08T12:10:00",
      "screen": "4",
      "tags": [
@@ -1088,24 +1040,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/6709e48a4ac96bb7821de663e44feff52c689458-1190x1684.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-11-06",
    "shows": [
-    {
-     "start": "2026-12-07T15:15:00",
-     "screen": "3",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-07T17:15:00",
-     "screen": "3",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-08T14:30:00",
      "screen": "3",
@@ -1286,24 +1220,6 @@
    "premiere": "2026-10-30",
    "shows": [
     {
-     "start": "2026-12-07T13:15:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": true
-    },
-    {
-     "start": "2026-12-07T19:30:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "https://www.odeonkino.no/booking/kjop/fbeafd58-3312-4400-976b-a43dde601d7c",
-     "club": true
-    },
-    {
      "start": "2026-12-08T13:00:00",
      "screen": "Sal 6",
      "tags": [
@@ -1361,15 +1277,6 @@
    "premiere": "2026-10-16",
    "shows": [
     {
-     "start": "2026-12-07T12:00:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-08T12:00:00",
      "screen": "Sal 2",
      "tags": [
@@ -1410,24 +1317,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/4fe030b928d64fd21116e82118c14e872c70ee09-1240x1754.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-10-16",
    "shows": [
-    {
-     "start": "2026-12-07T15:30:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-07T18:15:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "https://www.odeonkino.no/booking/kjop/e768a47b-b72a-4c79-a3a0-c0e80b267a18",
-     "club": false
-    },
     {
      "start": "2026-12-08T15:30:00",
      "screen": "Sal 5",
@@ -1571,33 +1460,6 @@
    "premiere": "2026-11-18",
    "shows": [
     {
-     "start": "2026-12-07T14:15:00",
-     "screen": "1 isense",
-     "tags": [
-      "Dolby Atmos"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-07T17:45:00",
-     "screen": "1 isense",
-     "tags": [
-      "Dolby Atmos"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-07T20:15:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "https://www.odeonkino.no/booking/kjop/273a6dd4-8ca3-44b8-b2f9-a2660ecfeeb2",
-     "club": false
-    },
-    {
      "start": "2026-12-08T14:15:00",
      "screen": "1 isense",
      "tags": [
@@ -1693,22 +1555,6 @@
    "premiere": "2026-11-13",
    "shows": [
     {
-     "start": "2026-12-07T12:00:00",
-     "screen": "1 isense",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-07T17:00:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-08T12:00:00",
      "screen": "1 isense",
      "tags": [],
@@ -1788,22 +1634,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/516c1eee0a0e5b8a8de321d87f9752271cd37fe0-954x1350.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-04",
    "shows": [
-    {
-     "start": "2026-12-07T18:00:00",
-     "screen": "4",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-07T21:10:00",
-     "screen": "1 isense",
-     "tags": [
-      "Dolby Atmos"
-     ],
-     "url": "https://www.odeonkino.no/booking/kjop/ee214bf8-2091-4937-b385-519ccfdb49f4",
-     "club": false
-    },
     {
      "start": "2026-12-08T18:00:00",
      "screen": "4",
@@ -2020,24 +1850,6 @@
    "premiere": "2026-12-04",
    "shows": [
     {
-     "start": "2026-12-07T12:45:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": true
-    },
-    {
-     "start": "2026-12-07T20:45:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "https://www.odeonkino.no/booking/kjop/9eaafe24-9488-439e-ba13-bd0b1cea6b73",
-     "club": true
-    },
-    {
      "start": "2026-12-08T12:00:00",
      "screen": "Sal 5",
      "tags": [
@@ -2103,22 +1915,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/6aa7e5292065b386328165fbb04c8202a34c87c4-1500x2122.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-11-20",
    "shows": [
-    {
-     "start": "2026-12-07T14:10:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-07T19:15:00",
-     "screen": "3",
-     "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/28339780-62c6-4132-af23-195017cb3c56",
-     "club": false
-    },
     {
      "start": "2026-12-08T14:10:00",
      "screen": "Sal 2",
