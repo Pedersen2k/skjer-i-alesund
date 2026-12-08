@@ -255,9 +255,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-08T09:17:25Z",
+  "updatedAt": "2026-12-08T11:17:27Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -2211,7 +2211,7 @@
    "cat": "show",
    "price": "100 kr",
    "priceMin": 100,
-   "soldOut": true,
+   "soldOut": false,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51792-forstelinja/",
@@ -2368,7 +2368,7 @@
    "cat": "show",
    "price": "150 kr",
    "priceMin": 150,
-   "soldOut": true,
+   "soldOut": false,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51802-ta-telling-med-elling/",
@@ -2850,6 +2850,22 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/47488-kakejazz/",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "weniff-14th-edition-lovenvold-theater",
+   "date": "2027-03-04",
+   "time": "11:00",
+   "title": "WENIFF 14th Edition",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata, Storgata 11, 6002 Ålesund",
+   "cat": "konsert",
+   "price": "399 kr",
+   "priceMin": 399,
+   "soldOut": false,
+   "note": "Dørene åpner 10.00. Rabatt: Dagspass Student 149 kr, Early Bird Dagspass 149 kr.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/68041-weniff-14th-edition-lovenvold-theater",
+   "addedAt": "2026-12-08T11:17:27Z"
   },
   {
    "id": "weniff-2027",
