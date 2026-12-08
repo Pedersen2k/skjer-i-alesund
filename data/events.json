@@ -255,9 +255,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-08T13:17:25Z",
+  "updatedAt": "2026-12-08T15:17:26Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 2,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -1450,6 +1450,22 @@
    "addedAt": "2026-10-27T07:56:21Z"
   },
   {
+   "id": "julequiz-med-ante-og-terje-terminalen-byscene",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "title": "JuleQuiz med Ante og Terje",
+   "venue": "Terminalen Byscene",
+   "address": "Keiser Wilhelms gate 6, Ålesund",
+   "cat": "quiz",
+   "price": "580 kr",
+   "priceMin": 580,
+   "soldOut": false,
+   "note": "Dørene åpner 19.00. Rabatt: ÅSS - Bordreservasjon (maks 6 personer) 480 kr.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/68049-julenotter-med-ante-og-terje-terminalen",
+   "addedAt": "2026-12-08T15:17:26Z"
+  },
+  {
    "id": "haakons-julequiz-fabrikken-kulturscene",
    "date": "2026-12-18",
    "time": "20:00",
@@ -2086,6 +2102,24 @@
    "addedAt": "2026-11-06T19:59:11Z"
   },
   {
+   "id": "parken-52548-parken-kulturhus",
+   "date": "2027-01-20",
+   "time": "19:00",
+   "title": "Edvard Munch og Vincent van Gogh av Magne Bruteig",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "180–280 kr",
+   "priceMin": 180,
+   "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/52548-edvard-munch-og-vincent-van-gogh-av-magne-bruteig/",
+   "addedAt": "2026-12-08T15:17:26Z"
+  },
+  {
    "id": "olsmaking-og-historiefortelling-pa-kaab-bryggeri-devoldfabri",
    "date": "2027-01-20",
    "time": "19:00",
@@ -2423,22 +2457,6 @@
    "addedAt": "2026-11-17T11:59:34Z"
   },
   {
-   "id": "parken-51675-parken-kulturhus",
-   "date": "2027-02-05",
-   "time": "19:00",
-   "title": "På sporet av folkemusikken",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "konsert",
-   "price": "135–385 kr",
-   "priceMin": 135,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/51675-pa-sporet-av-folkemusikken/",
-   "addedAt": "2026-11-17T11:59:34Z"
-  },
-  {
    "id": "parken-49087-parken-kulturhus",
    "date": "2027-02-05",
    "time": "19:00",
@@ -2455,6 +2473,22 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/49087-finn-tre-feil/",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "parken-51675-parken-kulturhus",
+   "date": "2027-02-05",
+   "time": "19:00",
+   "title": "På sporet av folkemusikken",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "135–385 kr",
+   "priceMin": 135,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/51675-pa-sporet-av-folkemusikken/",
+   "addedAt": "2026-11-17T11:59:34Z"
   },
   {
    "id": "hilde-marie-kjersem-med-venner-lovenvold-theater",
@@ -2666,6 +2700,7 @@
    "price": "495 kr",
    "priceMin": 495,
    "soldOut": false,
+   "few": true,
    "note": "Dørene åpner 18.00.",
    "uncertain": false,
    "url": "https://tikkio.com/events/65545-nils-ingar-aadne-tenk-det",
