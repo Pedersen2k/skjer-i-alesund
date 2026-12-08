@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-08T17:22:02Z",
+  "updatedAt": "2026-12-08T19:22:09Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -755,12 +755,12 @@
      "club": false
     },
     {
-     "start": "2026-12-16T22:00:00",
+     "start": "2026-12-16T21:55:00",
      "screen": "Sal 6",
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/ade52912-a914-4235-8345-6e3b465dd4a2",
+     "url": "https://www.odeonkino.no/booking/kjop/168e7080-4264-48fb-a763-d92d09f40bc1",
      "club": false
     },
     {
@@ -812,12 +812,12 @@
      "club": false
     },
     {
-     "start": "2026-12-17T22:00:00",
+     "start": "2026-12-17T21:55:00",
      "screen": "Sal 6",
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/01c450eb-5712-4e28-a410-0e5c758117b0",
+     "url": "https://www.odeonkino.no/booking/kjop/79d39953-f6c8-4f7b-bc40-f6c76030d4c1",
      "club": false
     },
     {
@@ -1590,7 +1590,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/35fadeec-3699-4918-9153-a9609ee1650a",
+     "url": "",
      "club": true
     },
     {
@@ -1899,7 +1899,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/df0ea496-9244-4411-b525-1e6a8e4bd7c8",
+     "url": "",
      "club": false
     },
     {
@@ -2174,21 +2174,21 @@
      "club": false
     },
     {
-     "start": "2026-12-16T22:40:00",
+     "start": "2026-12-16T22:35:00",
      "screen": "Sal 5",
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/33b2ee17-49d9-4489-aebf-77de22c7c66c",
+     "url": "https://www.odeonkino.no/booking/kjop/f669549b-75a5-44d9-95a2-6f463c18c0ae",
      "club": false
     },
     {
-     "start": "2026-12-17T22:40:00",
+     "start": "2026-12-17T22:35:00",
      "screen": "Sal 5",
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/13e24c7f-1b3f-4c3f-b298-315e8dfc3af3",
+     "url": "https://www.odeonkino.no/booking/kjop/8390b885-8cdf-48fa-85ba-f3a01429b5b9",
      "club": false
     }
    ]
@@ -2455,7 +2455,7 @@
      "start": "2026-12-08T19:15:00",
      "screen": "3",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/c233a37c-0762-4cd8-9c79-b74d7ba0e2aa",
+     "url": "",
      "club": false
     },
     {
