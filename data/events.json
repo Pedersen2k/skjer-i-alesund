@@ -255,7 +255,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-08T21:17:22Z",
+  "updatedAt": "2026-12-09T05:17:23Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -273,52 +273,6 @@
   ]
  },
  "events": [
-  {
-   "id": "parken-48003-parken-kulturhus",
-   "date": "2026-12-08",
-   "time": "19:00",
-   "title": "Ylvis & Calle",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "show",
-   "price": "680 kr",
-   "priceMin": 680,
-   "soldOut": false,
-   "few": true,
-   "shows": [
-    [
-     "2026-12-08T19:00",
-     "sold"
-    ],
-    [
-     "2026-12-08T21:00",
-     "few"
-    ]
-   ],
-   "statusSrc": "parken",
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/48003-ylvis-calle/",
-   "moreShows": [
-    "2026-12-08T21:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "julekonsert-spjelkavik-kirke-gjallarhorn-2026",
-   "date": "2026-12-08",
-   "time": "19:00",
-   "title": "Julekonsert i Spjelkavik kirke",
-   "venue": "Spjelkavik kirke",
-   "address": "Vestmoa 20, 6018 Ålesund",
-   "cat": "konsert",
-   "price": "Pris hos arrangør",
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Gjallarhorn Brass med Sunnmøre Senior Storband og Nørvøy Ungdomskorps som gjester. Billetter selges i døra, pris står ikke oppgitt.",
-   "url": "https://www.spjelkavik.kyrkjelyd.no/",
-   "addedAt": "2026-11-01T21:47:04Z"
-  },
   {
    "id": "coca-cola-juletraileren-extra-skarbovik-2026",
    "date": "2026-12-09",
