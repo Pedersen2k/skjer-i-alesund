@@ -263,9 +263,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-09T13:17:25Z",
+  "updatedAt": "2026-12-09T15:17:25Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 5,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -1611,8 +1611,8 @@
    "venue": "Parken kulturhus",
    "address": "Parkgata 3B, 6003 Ålesund",
    "cat": "konsert",
-   "price": "450 kr",
-   "priceMin": 450,
+   "price": "455 kr",
+   "priceMin": 455,
    "soldOut": false,
    "note": "",
    "uncertain": false,
@@ -1941,6 +1941,24 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/45587-john-hammersmark/",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "parken-52373-parken-kulturhus",
+   "date": "2027-01-11",
+   "time": "18:00",
+   "title": "Elin Tvedt: Sårbar styrke",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "85–255 kr",
+   "priceMin": 85,
+   "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/52373-elin-tvedt-sarbar-styrke/",
+   "addedAt": "2026-12-09T15:17:25Z"
   },
   {
    "id": "parken-47759-parken-kulturhus",
