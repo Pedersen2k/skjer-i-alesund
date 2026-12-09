@@ -248,6 +248,14 @@
    "marie-lovas-duo-lovenvold-theater": [
     "2026-10-19T12:59:56Z",
     "2026-12-06T21:17:20Z"
+   ],
+   "cowork-sunnmore-2026-dampsentralen": [
+    "2026-11-10T11:58:45Z",
+    "2026-12-09T13:17:25Z"
+   ],
+   "the-nightsthifts-fabrikken-kulturscene": [
+    "2026-11-30T05:17:23Z",
+    "2026-12-09T13:17:25Z"
    ]
   },
   "tikkioChecked": [
@@ -255,9 +263,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-09T11:17:23Z",
+  "updatedAt": "2026-12-09T13:17:25Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 1,
+  "lastAdded": 5,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -828,6 +836,22 @@
    "note": "Årets siste byvandring for hele familien, kl. 12–13 fra ytterst på Skansekaia, med en overraskelse i enden. Gratis, men ta ut billett på Tikkio så arrangøren kan forberede seg.",
    "url": "https://tikkio.com/events/67776",
    "addedAt": "2026-11-30T09:25:44Z"
+  },
+  {
+   "id": "x-mass-art-market-dampsentralen",
+   "date": "2026-12-12",
+   "time": "13:00",
+   "title": "X-MASS Art Market",
+   "venue": "Dampsentralen",
+   "address": "",
+   "cat": "konsert",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.dampsentralen.no/kalender/8939xp3xcj6h96l-k89kn-tp8km-fnfgz-cyjsg-498k7",
+   "addedAt": "2026-12-09T13:17:25Z"
   },
   {
    "id": "viti-familiedag-jul-i-apotekergaarden-jugendstilsenteret-og-",
@@ -1612,10 +1636,10 @@
    "addedAt": "2026-10-28T11:55:09Z"
   },
   {
-   "id": "cowork-sunnmore-2026-dampsentralen",
+   "id": "cowork-pa-sunnmore-2026-dampsentralen",
    "date": "2026-12-21",
    "time": "08:00",
-   "title": "Cowork Sunnmøre 2026",
+   "title": "COWORK PÅ SUNNMØRE 2026",
    "venue": "Dampsentralen",
    "address": "",
    "cat": "konsert",
@@ -1853,6 +1877,22 @@
    "addedAt": "2026-11-20T14:02:01Z"
   },
   {
+   "id": "romjulsbingo-med-signe-stunden-fabrikken-kulturscene",
+   "date": "2026-12-30",
+   "time": "20:00",
+   "title": "Romjulsbingo med SIGNE STUNDEN",
+   "venue": "Fabrikken Kulturscene",
+   "address": "",
+   "cat": "quiz",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "Dørene åpner 19.00.",
+   "uncertain": false,
+   "url": "https://billetto.no/e/romjulsbingo-med-signe-stunden-onsdag-30-desember-billetter-2048028",
+   "addedAt": "2026-12-09T13:17:25Z"
+  },
+  {
    "id": "flyt-bar-nyttarsfest-alesund-ms-bruvik",
    "date": "2026-12-31",
    "time": "21:30",
@@ -1935,6 +1975,22 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/67343-bransjeprat-med-musikkprisen-panelsamtale-med-juryen-terminalen-byscene",
    "addedAt": "2026-11-03T13:48:40Z"
+  },
+  {
+   "id": "prisdryss-2026-lovenvold-theater",
+   "date": "2027-01-14",
+   "time": "19:00",
+   "title": "Prisdryss 2026",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata 11, 6002 Ålesund",
+   "cat": "konsert",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "note": "Dørene åpner 18.15.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67645-prisdryss-2026",
+   "addedAt": "2026-12-09T13:17:25Z"
   },
   {
    "id": "parken-49634-parken-kulturhus",
@@ -2379,6 +2435,38 @@
    "addedAt": "2026-11-27T01:00:32Z"
   },
   {
+   "id": "alesund-bobler-part-1-13-00-16-00-fa-plasser-igjen-fabrikken",
+   "date": "2027-01-30",
+   "time": "",
+   "title": "Ålesund BOBLER (Part 1: 13.00-16.00) - FÅ PLASSER IGJEN",
+   "venue": "Fabrikken Kulturscene",
+   "address": "",
+   "cat": "konsert",
+   "price": "995 kr",
+   "priceMin": 995,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.fabrikkenkulturscene.no/program/alesund-bobler-part-1-13-00-16-00",
+   "addedAt": "2026-12-09T13:17:25Z"
+  },
+  {
+   "id": "alesund-bobler-part-2-18-00-21-00-utsolgt-fabrikken-kultursc",
+   "date": "2027-01-30",
+   "time": "",
+   "title": "Ålesund BOBLER (Part 2: 18.00-21.00) - UTSOLGT",
+   "venue": "Fabrikken Kulturscene",
+   "address": "",
+   "cat": "konsert",
+   "price": "995 kr",
+   "priceMin": 995,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.fabrikkenkulturscene.no/program/alesund-bobler-part-2-1800-2100",
+   "addedAt": "2026-12-09T13:17:25Z"
+  },
+  {
    "id": "vinkurs-vin-til-biff-wagyu-m-anders-goranson-vino-bar",
    "date": "2027-02-03",
    "time": "18:00",
@@ -2691,10 +2779,10 @@
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
-   "id": "the-nightsthifts-fabrikken-kulturscene",
+   "id": "the-nightsthift-fabrikken-kulturscene",
    "date": "2027-02-12",
    "time": "20:30",
-   "title": "The Nightsthifts",
+   "title": "The Nightsthift",
    "venue": "Fabrikken Kulturscene",
    "address": "",
    "cat": "konsert",
