@@ -198,7 +198,7 @@ def page(*args, jul=False, **kw):
             .replace('(document.documentElement.dataset.tema==="kveld")', "(document.documentElement.dataset.tema!==undefined)"))
 
 
-def _page(path, title, description, body, ld=None, up=None, image=None, raw=False, head_extra="", body_class="", lang="nb"):
+def _page(path, title, description, body, ld=None, up=None, image=None, raw=False, head_extra="", body_class="", lang="nb", robots=None):
     """Hele HTML-dokumentet. path er relativ adresse, f.eks. «konserter/».
     up er veien tilbake til roten; 404-siden vises på vilkårlige adresser og bruker derfor full adresse.
     image er (adresse, bredde, høyde) for forhåndsvisningsbildet, ellers brukes logoen."""
@@ -212,7 +212,7 @@ def _page(path, title, description, body, ld=None, up=None, image=None, raw=Fals
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{escape(title)}</title>
 <meta name="description" content="{escape(description)}">
-{'<meta name="robots" content="noindex">' if path == "404.html" else f'<meta name="robots" content="{ROBOTS_META}">' + chr(10) + f'<link rel="canonical" href="{url}">'}
+{'<meta name="robots" content="noindex">' if path == "404.html" else f'<meta name="robots" content="{robots or ROBOTS_META}">' + chr(10) + f'<link rel="canonical" href="{url}">'}
 {ICON_LINKS.format(up=up)}
 <meta property="og:type" content="website">
 <meta property="og:locale" content="{"en_GB" if lang == "en" else "nb_NO"}">
@@ -1623,7 +1623,8 @@ def past_event_page(e, events, path, weekend):
   </main>
   <nav class="more"><div class="row"><a class="chip" href="{up}{cat_path}">Flere: {CAT_LABEL[c]}</a>{f'<a class="chip" href="{up}konserter-{e["date"][:4]}/">Konserter i {e["date"][:4]}</a>' if c == "konsert" and f"konserter-{e['date'][:4]}/" in YEAR_PAGES.values() else ""}<a class="chip" href="{up}denne-helgen/">Denne helgen</a><a class="chip" href="{up}">Hele programmet</a></div></nav>"""
     trail = [(SITE, BASE), (CATS.get(c, CATS["happening"])[1], BASE + cat_path), (e["title"], BASE + path)]
-    return page(path, title, desc, body, {"@context": "https://schema.org", "@graph": [breadcrumb_ld(trail)]})
+    # noindex,follow: Google har nedvurdert nettstedet for mange tynne sider (nov. 2026), og «er over»-sidene er like hverandre
+    return page(path, title, desc, body, {"@context": "https://schema.org", "@graph": [breadcrumb_ld(trail)]}, robots="noindex,follow")
 
 
 # Det undersidene trenger i tillegg til forsidens stil
