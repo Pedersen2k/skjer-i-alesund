@@ -2937,6 +2937,23 @@
    ],
    "addedAt": "2026-10-19T12:59:56Z",
    "last": "2026-12-08"
+  },
+  {
+   "id": "neon-ion-venterommet-terminalen",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "title": "Neon Ion",
+   "venue": "Venterommet, Terminalen",
+   "address": "Keiser Wilhelms g. 6, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "199 kr",
+   "priceMin": 199,
+   "soldOut": false,
+   "note": "Dørene åpner 18.00. Rabatt: DNB-kunde 159 kr.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67495-neon-ion-venterommet",
+   "addedAt": "2026-11-11T10:10:27Z",
+   "last": "2026-12-09"
   }
  ]
 }
