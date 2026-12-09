@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-09T07:36:37Z",
+  "updatedAt": "2026-12-09T09:21:51Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -648,15 +648,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/b00629b172f3db6742ae4b967392141e40020cf0-1240x1754.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-25",
    "shows": [
-    {
-     "start": "2026-12-13T13:00:00",
-     "screen": "3",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "https://www.odeonkino.no/booking/kjop/c05a5106-0bf7-424f-8290-68fabb5c0d26",
-     "club": false
-    },
     {
      "start": "2026-12-25T10:00:00",
      "screen": "1 isense",
