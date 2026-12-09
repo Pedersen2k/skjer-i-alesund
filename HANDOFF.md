@@ -25,6 +25,8 @@ Kort oversikt. All detaljert historikk (beslutninger, forslag som ikke ble valgt
 | `data/status.json`, `status.html` | Skjult dashboard `status/` |
 | `docs/` | Mockuper og forslag (ikke publisert); `docs/HANDOFF-arkiv.md` er full historikk |
 
+- 9 Dec: Google-synligheten falt ca. 97 % over natta 17.–18. nov. (Search Console: sidene er fortsatt indeksert, 293, men «Oppdaget – ikke indeksert» steg til 78; ingen manuelle tiltak; passer med kjernenyheten 10.–24. nov. og mange maldrevne sider). Tiltak 1: «er over»-sidene (165) har `noindex,follow` (`past_event_page()`, `robots=` i `_page()`). Planlagt, ikke gjort: noindex på arrangementssider uten notat og pris, høyere terskel for scene-/månedssider, noindex på `i-morgen/`, `i-kveld/`, `denne-uka/`. Sjekk Search Console igjen etter Googles desember-oppdatering.
+
 ## Faste rutiner
 - **Daglig julesjekk** (Claude-oppgave `trig_011NAMxmv4Q1oyjsyo9JttDG`, hver dag kl. 07:41 til 27. des; eieren krever at dette gjøres HVER dag): ny økt sjekker Bypatrioten, Tikkio (inkl. Langevåg/Skodje/Tennfjord, som eieren vil ha med), Parken, kirker, julebord-steder og julegrantenning, legger det som mangler i `manual.json`/`julebord.json`, merger og publiserer. Skru av etter jul.
 - **Ukentlig julesjekk** (Claude-oppgave, mandager 10:23 til 21. des): Bypatrioten, Fjord Norway, Atlanterhavsparken, julegrantenning, kyrkja.alesund.no. Nye desemberkonserter hos Parken er ofte julekonserter uten «jul» i tittelen: legg dem i `data/jul.json` `include`.
