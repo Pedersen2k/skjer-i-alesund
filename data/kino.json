@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-10T11:22:10Z",
+  "updatedAt": "2026-12-10T13:22:02Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -2481,7 +2481,7 @@
      "tags": [
       "Dolby Atmos"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/e70f2790-2317-4c7b-b813-132a1195f5e9",
+     "url": "",
      "club": false
     },
     {
