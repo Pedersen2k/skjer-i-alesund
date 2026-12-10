@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-10T13:22:02Z",
+  "updatedAt": "2026-12-10T15:22:11Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -299,6 +299,15 @@
       "LUXE"
      ],
      "url": "https://www.odeonkino.no/booking/kjop/5f76b580-76f3-4688-9fd7-fe643e90e6ed",
+     "club": false
+    },
+    {
+     "start": "2026-12-16T21:55:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/165112fe-b1d7-4e9d-ad69-045bcabc694c",
      "club": false
     },
     {
@@ -843,7 +852,7 @@
   {
    "id": "EDI20251026",
    "title": "Dune: Part Three",
-   "age": 15,
+   "age": 12,
    "minutes": 150,
    "genres": [
     "Action",
@@ -944,15 +953,6 @@
       "Dolby Atmos"
      ],
      "url": "https://www.odeonkino.no/booking/kjop/31cae2a0-c161-4915-a9fd-568bdbf91153",
-     "club": false
-    },
-    {
-     "start": "2026-12-16T21:55:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "https://www.odeonkino.no/booking/kjop/168e7080-4264-48fb-a763-d92d09f40bc1",
      "club": false
     },
     {
@@ -1677,7 +1677,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/7609b2d3-b7d9-40f4-9562-01d3f51e85b5",
+     "url": "",
      "club": false
     },
     {
@@ -2167,7 +2167,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/d068a161-0444-4b35-ba1c-4cc0d5a62a27",
+     "url": "",
      "club": true
     },
     {
@@ -2226,7 +2226,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/317c59cc-1894-4ab1-a0be-f01f18551f9d",
+     "url": "",
      "club": false
     },
     {
@@ -2303,7 +2303,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/6812d68b-52df-4d19-85f2-a700f7b43a4b",
+     "url": "",
      "club": false
     },
     {

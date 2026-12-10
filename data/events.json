@@ -1,22 +1,6 @@
 {
  "meta": {
   "gone": {
-   "vin-til-julemat-anders-goransson-vino-bar": [
-    "2026-11-10T08:20:11Z",
-    "2026-11-10T14:26:19Z"
-   ],
-   "vin-til-julemat-mindor-klauseth-vino-bar": [
-    "2026-11-10T08:20:11Z",
-    "2026-11-10T14:26:19Z"
-   ],
-   "trygve-seim-andreas-utnem-sobra-2026": [
-    "2026-11-01T21:47:04Z",
-    "2026-11-10T14:26:19Z"
-   ],
-   "alesund-bobler-2027": [
-    "2026-11-01T21:47:04Z",
-    "2026-11-10T14:26:19Z"
-   ],
    "julelystenning-devoldfabrikken": [
     "2026-11-10T08:20:11Z",
     "2026-11-10T16:13:41Z"
@@ -263,9 +247,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-10T13:17:28Z",
+  "updatedAt": "2026-12-10T15:17:29Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 1,
+  "lastAdded": 0,
   "sources": [
    "aafk",
    "dampsentralen",
