@@ -228,6 +228,10 @@
    "parken-45560-parken-kulturhus": [
     "2026-10-19T12:59:56Z",
     "2026-12-09T21:17:25Z"
+   ],
+   "juleverksted-med-sunnmorsposten-sunnmorsposten": [
+    "2026-11-27T10:32:50Z",
+    "2026-12-10T19:17:24Z"
    ]
   },
   "tikkioChecked": [
@@ -235,9 +239,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-10T17:19:02Z",
+  "updatedAt": "2026-12-10T19:17:24Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 1,
+  "lastAdded": 0,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -254,22 +258,6 @@
  },
  "events": [
   {
-   "id": "juleverksted-med-sunnmorsposten-sunnmorsposten",
-   "date": "2026-12-10",
-   "time": "18:00",
-   "title": "Juleverksted med Sunnmørsposten",
-   "venue": "Sunnmørsposten",
-   "address": "Keiser Wilhelms g. 22, 6003 Ålesund",
-   "cat": "happening",
-   "price": "Gratis",
-   "priceMin": 0,
-   "soldOut": false,
-   "note": "Dørene åpner 17.30.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/67698-juleverksted-med-sunnmorsposten",
-   "addedAt": "2026-11-27T10:32:50Z"
-  },
-  {
    "id": "ingen-fasit-en-kveld-for-ungdom-i-idretten-dampsentralen",
    "date": "2026-12-10",
    "time": "18:00",
@@ -284,36 +272,6 @@
    "uncertain": false,
    "url": "https://www.dampsentralen.no/kalender/8939xp3xcj6h96l-k89kn-2mahn-gclw3",
    "addedAt": "2026-12-02T11:17:23Z"
-  },
-  {
-   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
-   "date": "2026-12-10",
-   "time": "18:30",
-   "title": "Juleshow på Løvenvold Vol. 4",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata 11, 6002 Ålesund",
-   "cat": "standup",
-   "price": "699 kr",
-   "priceMin": 699,
-   "soldOut": false,
-   "soldShows": [
-    "2026-12-11T18:30",
-    "2026-12-12T18:30",
-    "2026-12-18T18:30"
-   ],
-   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 17.30. Utsolgt: 11. des, 12. des, 18. des. Flere forestillinger: 11. des, 12. des, 17. des, 18. des.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/62690-juleshow-pa-lovenvold-vol-4-1012",
-   "moreShows": [
-    "2026-12-11T18:30",
-    "2026-12-11T21:00",
-    "2026-12-12T18:30",
-    "2026-12-12T21:00",
-    "2026-12-17T18:30",
-    "2026-12-18T18:30",
-    "2026-12-18T21:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "parken-44479-parken-kulturhus",
@@ -433,6 +391,35 @@
     "2026-12-19T18:00"
    ],
    "addedAt": "2026-10-26T20:53:51Z"
+  },
+  {
+   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
+   "date": "2026-12-11",
+   "time": "18:30",
+   "title": "Juleshow på Løvenvold Vol. 4",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata 11, 6002 Ålesund",
+   "cat": "standup",
+   "price": "699 kr",
+   "priceMin": 699,
+   "soldOut": false,
+   "soldShows": [
+    "2026-12-11T18:30",
+    "2026-12-12T18:30",
+    "2026-12-18T18:30"
+   ],
+   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 17.30. Også kl. 21:00. Utsolgt: 18:30, 12. des, 18. des. Flere forestillinger: 12. des, 17. des, 18. des.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/62691-juleshow-pa-lovenvold-vol-4-1112",
+   "moreShows": [
+    "2026-12-11T21:00",
+    "2026-12-12T18:30",
+    "2026-12-12T21:00",
+    "2026-12-17T18:30",
+    "2026-12-18T18:30",
+    "2026-12-18T21:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "jul-pa-molja-thon-hotel-alesund",

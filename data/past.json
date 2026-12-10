@@ -3005,6 +3005,23 @@
    "url": "https://www.sobrascene.no/event-details/syngande-kommune-allsang-pa-sobra-scene",
    "addedAt": "2026-11-19T14:26:48Z",
    "last": "2026-12-09"
+  },
+  {
+   "id": "juleverksted-med-sunnmorsposten-sunnmorsposten",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "title": "Juleverksted med Sunnmørsposten",
+   "venue": "Sunnmørsposten",
+   "address": "Keiser Wilhelms g. 22, 6003 Ålesund",
+   "cat": "happening",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "note": "Dørene åpner 17.30.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67698-juleverksted-med-sunnmorsposten",
+   "addedAt": "2026-11-27T10:32:50Z",
+   "last": "2026-12-10"
   }
  ]
 }
