@@ -243,7 +243,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-11T09:17:22Z",
+  "updatedAt": "2026-12-11T10:55:07Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 1,
   "sources": [
@@ -1370,6 +1370,22 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/48634-anita-valderhaug-m-gjester/",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "julepunk-med-screwups-the-promdates-fabrikken-kulturscene",
+   "date": "2026-12-19",
+   "time": "21:00",
+   "title": "Julepunk med Screwups & The Promdates",
+   "venue": "Fabrikken Kulturscene",
+   "address": "",
+   "cat": "konsert",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "Dørene åpner 19.00.",
+   "uncertain": false,
+   "url": "https://billetto.no/e/julepunk-med-screwups-the-promdates-salongen-lordag-19-desember-billetter-2046886?utm_source=web&amp;utm_medium=program",
+   "addedAt": "2026-12-11T10:55:07Z"
   },
   {
    "id": "homecoming-med-lars-hove-aase-henrik-nesdal-terminalen-bysce",
