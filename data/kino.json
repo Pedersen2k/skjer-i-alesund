@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-11T10:59:09Z",
+  "updatedAt": "2026-12-11T13:22:03Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -787,13 +787,6 @@
      "club": false
     },
     {
-     "start": "2026-12-22T20:30:00",
-     "screen": "4",
-     "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/82625ee2-f9e8-46c3-8a21-24142cb16c8b",
-     "club": false
-    },
-    {
      "start": "2026-12-23T11:30:00",
      "screen": "1 isense",
      "tags": [],
@@ -1489,7 +1482,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/1967d67b-0938-4dca-827d-f0185d0fd559",
+     "url": "",
      "club": false
     },
     {
@@ -1614,7 +1607,7 @@
      "start": "2026-12-11T12:45:00",
      "screen": "4",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/bfb17e51-edb1-407e-9b74-df7e6312b6dd",
+     "url": "",
      "club": false
     },
     {
@@ -1879,7 +1872,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/219a8b1b-258f-4428-8672-c5605192e5f3",
+     "url": "",
      "club": false
     },
     {
@@ -1888,7 +1881,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/2f7dbcf5-bc91-4bc3-9143-345295e13aa5",
+     "url": "",
      "club": false
     },
     {
@@ -2353,7 +2346,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/badde32d-bbd6-4534-8f74-26898ba21de5",
+     "url": "",
      "club": true
     },
     {
@@ -2622,7 +2615,7 @@
      "tags": [
       "Dolby Atmos"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/4d185692-6be4-467c-a483-8132433418e5",
+     "url": "",
      "club": false
     },
     {
@@ -3135,7 +3128,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/378b798b-9bec-4906-8325-f1b1b013a521",
+     "url": "",
      "club": false
     },
     {
