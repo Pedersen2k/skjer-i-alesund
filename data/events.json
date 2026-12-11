@@ -239,7 +239,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-11T17:17:29Z",
+  "updatedAt": "2026-12-11T19:17:20Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -293,35 +293,6 @@
     "2026-12-19T18:00"
    ],
    "addedAt": "2026-10-26T20:53:51Z"
-  },
-  {
-   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
-   "date": "2026-12-11",
-   "time": "18:30",
-   "title": "Juleshow på Løvenvold Vol. 4",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata 11, 6002 Ålesund",
-   "cat": "standup",
-   "price": "699 kr",
-   "priceMin": 699,
-   "soldOut": false,
-   "soldShows": [
-    "2026-12-11T18:30",
-    "2026-12-12T18:30",
-    "2026-12-18T18:30"
-   ],
-   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 17.30. Også kl. 21:00. Utsolgt: 18:30, 12. des, 18. des. Flere forestillinger: 12. des, 17. des, 18. des.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/62691-juleshow-pa-lovenvold-vol-4-1112",
-   "moreShows": [
-    "2026-12-11T21:00",
-    "2026-12-12T18:30",
-    "2026-12-12T21:00",
-    "2026-12-17T18:30",
-    "2026-12-18T18:30",
-    "2026-12-18T21:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "jul-pa-molja-thon-hotel-alesund",
@@ -421,6 +392,55 @@
    "note": "Dørene åpner kl. 20:00. Langevåg ligger på Sula. Pris: oppgitt av eieren.",
    "url": "https://tikkio.com/events/67560-robert-post",
    "addedAt": "2026-11-30T08:28:59Z"
+  },
+  {
+   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "title": "Juleshow på Løvenvold Vol. 4",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata 11, 6002 Ålesund",
+   "cat": "standup",
+   "price": "699 kr",
+   "priceMin": 699,
+   "soldOut": false,
+   "shows": [
+    [
+     "2026-12-11T21:00",
+     ""
+    ],
+    [
+     "2026-12-12T18:30",
+     "sold"
+    ],
+    [
+     "2026-12-12T21:00",
+     ""
+    ],
+    [
+     "2026-12-17T18:30",
+     "few"
+    ],
+    [
+     "2026-12-18T18:30",
+     "sold"
+    ],
+    [
+     "2026-12-18T21:00",
+     ""
+    ]
+   ],
+   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 20.00.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/62704-ekstrashow-juleshow-pa-lovenvold-vol-4-1112",
+   "moreShows": [
+    "2026-12-12T18:30",
+    "2026-12-12T21:00",
+    "2026-12-17T18:30",
+    "2026-12-18T18:30",
+    "2026-12-18T21:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "leprous-terminalen-byscene",
@@ -1667,6 +1687,7 @@
    "price": "650 kr",
    "priceMin": 650,
    "soldOut": false,
+   "few": true,
    "note": "Dørene åpner 18.30. Rabatt: Student 350 kr, Medlem 550 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/67806-julejazz-26",
