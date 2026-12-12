@@ -1,10 +1,6 @@
 {
  "meta": {
   "gone": {
-   "parken-47679-parken-kulturhus": [
-    "2026-10-19T12:59:56Z",
-    "2026-11-12T20:03:44Z"
-   ],
    "oconnors-2026-11-12-pubquiz-hos-o-8217-connor-8217-o-connor-": [
     "2026-10-19T12:59:56Z",
     "2026-11-12T21:56:54Z"
@@ -236,6 +232,14 @@
    "viti-familiedag-jul-i-apotekergaarden-jugendstilsenteret-og-": [
     "2026-10-19T12:59:56Z",
     "2026-12-12T15:17:22Z"
+   ],
+   "x-mass-art-market-dampsentralen": [
+    "2026-12-09T13:17:25Z",
+    "2026-12-12T20:45:06Z"
+   ],
+   "parken-49425-parken-kulturhus": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-12T20:45:06Z"
    ]
   },
   "tikkioChecked": [
@@ -243,7 +247,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-12T19:22:07Z",
+  "updatedAt": "2026-12-12T20:45:06Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -333,22 +337,6 @@
    "addedAt": "2026-11-30T09:25:44Z"
   },
   {
-   "id": "x-mass-art-market-dampsentralen",
-   "date": "2026-12-12",
-   "time": "13:00",
-   "title": "X-MASS Art Market",
-   "venue": "Dampsentralen",
-   "address": "",
-   "cat": "konsert",
-   "price": "",
-   "priceMin": null,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.dampsentralen.no/kalender/8939xp3xcj6h96l-k89kn-tp8km-fnfgz-cyjsg-498k7",
-   "addedAt": "2026-12-09T13:17:25Z"
-  },
-  {
    "id": "juleverksted-redd-barna-bibliotek-2026",
    "date": "2026-12-12",
    "time": "13:00",
@@ -383,24 +371,6 @@
     "2026-12-19T18:00"
    ],
    "addedAt": "2026-10-26T20:53:51Z"
-  },
-  {
-   "id": "parken-49425-parken-kulturhus",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "title": "Velvet Christmas",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "konsert",
-   "price": "205–380 kr",
-   "priceMin": 205,
-   "soldOut": false,
-   "few": true,
-   "statusSrc": "parken",
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/49425-velvet-christmas/",
-   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "julebord-pa-ms-bruvik-12-des-2026",
@@ -2191,22 +2161,6 @@
    "addedAt": "2026-11-17T11:59:34Z"
   },
   {
-   "id": "parken-51675-parken-kulturhus",
-   "date": "2027-02-05",
-   "time": "19:00",
-   "title": "På sporet av folkemusikken",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "konsert",
-   "price": "135–385 kr",
-   "priceMin": 135,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/51675-pa-sporet-av-folkemusikken/",
-   "addedAt": "2026-11-17T11:59:34Z"
-  },
-  {
    "id": "parken-49087-parken-kulturhus",
    "date": "2027-02-05",
    "time": "19:00",
@@ -2221,6 +2175,22 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/49087-finn-tre-feil/",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "parken-51675-parken-kulturhus",
+   "date": "2027-02-05",
+   "time": "19:00",
+   "title": "På sporet av folkemusikken",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "135–385 kr",
+   "priceMin": 135,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/51675-pa-sporet-av-folkemusikken/",
+   "addedAt": "2026-11-17T11:59:34Z"
   },
   {
    "id": "hilde-marie-kjersem-med-venner-lovenvold-theater",
