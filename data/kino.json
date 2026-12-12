@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-11T21:26:02Z",
+  "updatedAt": "2026-12-12T04:17:19Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -91,16 +91,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/5e68bea3e1d9339d61dfffdff0641b39800174d3-1240x1754.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-04",
    "shows": [
-    {
-     "start": "2026-12-11T16:00:00",
-     "screen": "3",
-     "tags": [
-      "Norsk tale",
-      "Utekstet"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-12T10:30:00",
      "screen": "4",
@@ -1642,31 +1632,6 @@
    "premiere": "2026-11-13",
    "shows": [
     {
-     "start": "2026-12-11T12:15:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-11T17:30:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-11T20:45:00",
-     "screen": "3",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-12T18:50:00",
      "screen": "4",
      "tags": [],
@@ -1768,20 +1733,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/c103dfec09c25b19ec70e6c5c3fe406a0ca4296d-1500x2122.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-11-27",
    "shows": [
-    {
-     "start": "2026-12-11T12:45:00",
-     "screen": "4",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-11T19:15:00",
-     "screen": "4",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-12T18:00:00",
      "screen": "3",
@@ -2040,42 +1991,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/6709e48a4ac96bb7821de663e44feff52c689458-1190x1684.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-11-06",
    "shows": [
-    {
-     "start": "2026-12-11T12:00:00",
-     "screen": "3",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-11T14:00:00",
-     "screen": "3",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-11T15:15:00",
-     "screen": "4",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-11T17:15:00",
-     "screen": "4",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-12T10:30:00",
      "screen": "Sal 5",
@@ -2402,15 +2317,6 @@
    "premiere": "2026-12-10",
    "shows": [
     {
-     "start": "2026-12-11T18:30:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-12T15:30:00",
      "screen": "Sal 6",
      "tags": [
@@ -2435,17 +2341,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/051358c6db07b7d5eb86cc8bc9374ff3715237ec-1500x2223.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-04",
    "shows": [
-    {
-     "start": "2026-12-11T15:00:00",
-     "screen": "Sal 2",
-     "tags": [
-      "Norsk tale",
-      "Utekstet",
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-12T10:30:00",
      "screen": "3",
@@ -2552,15 +2447,6 @@
    "premiere": "2026-10-30",
    "shows": [
     {
-     "start": "2026-12-11T12:30:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": true
-    },
-    {
      "start": "2026-12-14T12:15:00",
      "screen": "Sal 6",
      "tags": [
@@ -2660,15 +2546,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/4fe030b928d64fd21116e82118c14e872c70ee09-1240x1754.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-10-16",
    "shows": [
-    {
-     "start": "2026-12-11T16:00:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-12T20:30:00",
      "screen": "3",
@@ -2821,33 +2698,6 @@
    "premiere": "2026-11-18",
    "shows": [
     {
-     "start": "2026-12-11T14:00:00",
-     "screen": "1 isense",
-     "tags": [
-      "Dolby Atmos"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-11T17:30:00",
-     "screen": "1 isense",
-     "tags": [
-      "Dolby Atmos"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-11T20:15:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-12T18:30:00",
      "screen": "1 isense",
      "tags": [
@@ -2912,15 +2762,6 @@
    "premiere": "2026-11-13",
    "shows": [
     {
-     "start": "2026-12-11T17:00:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-12T20:40:00",
      "screen": "Sal 6",
      "tags": [
@@ -2970,20 +2811,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/516c1eee0a0e5b8a8de321d87f9752271cd37fe0-954x1350.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-04",
    "shows": [
-    {
-     "start": "2026-12-11T18:15:00",
-     "screen": "3",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-11T21:00:00",
-     "screen": "1 isense",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-12T18:30:00",
      "screen": "Sal 2",
@@ -3333,15 +3160,6 @@
    "premiere": "2026-12-04",
    "shows": [
     {
-     "start": "2026-12-11T20:30:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": true
-    },
-    {
      "start": "2026-12-12T20:50:00",
      "screen": "Sal 5",
      "tags": [
@@ -3405,24 +3223,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/6aa7e5292065b386328165fbb04c8202a34c87c4-1500x2122.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-11-20",
    "shows": [
-    {
-     "start": "2026-12-11T13:15:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-11T19:20:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-12T17:00:00",
      "screen": "Sal 5",
