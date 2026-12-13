@@ -224,6 +224,14 @@
    "grafikkverksted-khak-kunsthall": [
     "2026-12-07T11:17:26Z",
     "2026-12-13T15:21:42Z"
+   ],
+   "julekonsert-med-velledalskoret-og-posh-trio-lovenvold-theate": [
+    "2026-10-28T11:55:09Z",
+    "2026-12-13T19:17:24Z"
+   ],
+   "sparkling-afternoon-vino-bar": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-13T19:17:24Z"
    ]
   },
   "tikkioChecked": [
@@ -231,7 +239,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-13T17:17:20Z",
+  "updatedAt": "2026-12-13T19:17:24Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -314,22 +322,6 @@
    "priceMin": 625,
    "note": "Kl. 14–17, også 13. des. Voksne 625 kr, barn 4–11 år 295 kr, gratis for barn 0–3 år. Med juleverksted for barna og besøk av julenissen.",
    "addedAt": "2026-10-26T21:12:29Z"
-  },
-  {
-   "id": "julekonsert-med-velledalskoret-og-posh-trio-lovenvold-theate",
-   "date": "2026-12-13",
-   "time": "18:00",
-   "title": "Julekonsert med Velledalskoret og POSH trio",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata, Storgata 11, 6002 Ålesund",
-   "cat": "konsert",
-   "price": "300 kr",
-   "priceMin": 300,
-   "soldOut": false,
-   "note": "Dørene åpner 17.00.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/67191-julekonsert-med-velledalskoret-og-posh-trio",
-   "addedAt": "2026-10-28T11:55:09Z"
   },
   {
    "id": "luciakonsert-spjelkavik-2026",
@@ -573,6 +565,8 @@
    "price": "690 kr",
    "priceMin": 690,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/43586-christmas-with-nordic-tenors-2026/",
@@ -1002,6 +996,8 @@
    "price": "455 kr",
    "priceMin": 455,
    "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/46386-snowing-on-my-piano/",
@@ -1166,22 +1162,6 @@
    "note": "Dørene åpner 20.00. Rabatt: DNB-kunde 499 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/65476-vassendgutane-terminalen-byscene",
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "sparkling-afternoon-vino-bar",
-   "date": "2026-12-28",
-   "time": "18:00",
-   "title": "Sparkling Afternoon",
-   "venue": "Vino Bar",
-   "address": "Apotekergata 10, 6004 Ålesund",
-   "cat": "happening",
-   "price": "995 kr",
-   "priceMin": 995,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://vinobar.no/product/sparkling-afternoon-28-12-2026-kl-1800/",
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
@@ -2133,40 +2113,6 @@
    "addedAt": "2026-11-12T18:00:17Z"
   },
   {
-   "id": "kurs-i-napolitansk-pizza-m-passende-viner-vino-bar",
-   "date": "2027-02-12",
-   "time": "17:00",
-   "title": "Kurs i napolitansk pizza m/passende viner",
-   "venue": "Vino Bar",
-   "address": "Apotekergata 10, 6004 Ålesund",
-   "cat": "happening",
-   "price": "895 kr",
-   "priceMin": 895,
-   "soldOut": false,
-   "shows": [
-    [
-     "2027-02-12T17:00",
-     "sold"
-    ],
-    [
-     "2027-03-05T17:00",
-     ""
-    ],
-    [
-     "2027-03-06T14:00",
-     ""
-    ]
-   ],
-   "note": "",
-   "uncertain": false,
-   "url": "https://vinobar.no/product/kurs-i-napolitansk-pizza-m-passende-viner-12-02-2027-kl-1700/",
-   "moreShows": [
-    "2027-03-05T17:00",
-    "2027-03-06T14:00"
-   ],
-   "addedAt": "2026-11-26T00:59:49Z"
-  },
-  {
    "id": "bbb-biff-bearnaise-bordeaux-vino-bar",
    "date": "2027-02-12",
    "time": "18:00",
@@ -2246,6 +2192,26 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/66757-janove-terminalen",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "kurs-i-napolitansk-pizza-m-passende-viner-vino-bar",
+   "date": "2027-02-13",
+   "time": "14:00",
+   "title": "Kurs i napolitansk pizza m/passende viner",
+   "venue": "Vino Bar",
+   "address": "Apotekergata 10, 6004 Ålesund",
+   "cat": "happening",
+   "price": "895 kr",
+   "priceMin": 895,
+   "soldOut": false,
+   "note": "Flere forestillinger: 5. mar, 6. mar.",
+   "uncertain": false,
+   "url": "https://vinobar.no/product/kurs-i-napolitansk-pizza-m-passende-viner-13-02-2027-kl-1400/",
+   "moreShows": [
+    "2027-03-05T17:00",
+    "2027-03-06T14:00"
+   ],
+   "addedAt": "2026-11-26T00:59:49Z"
   },
   {
    "id": "parken-49672-parken-kulturhus",

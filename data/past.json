@@ -3451,6 +3451,23 @@
    "url": "https://tikkio.com/events/68024-grafikkverksted",
    "addedAt": "2026-12-07T11:17:26Z",
    "last": "2026-12-13"
+  },
+  {
+   "id": "julekonsert-med-velledalskoret-og-posh-trio-lovenvold-theate",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "title": "Julekonsert med Velledalskoret og POSH trio",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata, Storgata 11, 6002 Ålesund",
+   "cat": "konsert",
+   "price": "300 kr",
+   "priceMin": 300,
+   "soldOut": false,
+   "note": "Dørene åpner 17.00.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67191-julekonsert-med-velledalskoret-og-posh-trio",
+   "addedAt": "2026-10-28T11:55:09Z",
+   "last": "2026-12-13"
   }
  ]
 }
