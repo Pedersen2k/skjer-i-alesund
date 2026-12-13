@@ -3434,6 +3434,23 @@
    "url": "https://www.dampsentralen.no/kalender/8939xp3xcj6h96l-k89kn-tp8km-fnfgz-cyjsg-498k7",
    "addedAt": "2026-12-09T13:17:25Z",
    "last": "2026-12-12"
+  },
+  {
+   "id": "grafikkverksted-khak-kunsthall",
+   "date": "2026-12-13",
+   "time": "13:00",
+   "title": "Grafikkverksted",
+   "venue": "KHÅK Kunsthall",
+   "address": "Keiser Wilhelms gate 36, Ålesund",
+   "cat": "happening",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "note": "Dørene åpner 12.00.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/68024-grafikkverksted",
+   "addedAt": "2026-12-07T11:17:26Z",
+   "last": "2026-12-13"
   }
  ]
 }
