@@ -1299,5 +1299,20 @@
     "uncertain": false,
     "note": "Lag julepynt, tegn og kos deg med pepperkaker i barneavdelingen kl. 13–15. Gratis og åpent for alle. Sammen med Redd Barna. Kilde: Bypatrioten.",
     "url": "https://alesundsbiblioteka.no/"
+  },
+  {
+    "id": "songfest-for-advent-borgund-2026",
+    "date": "2026-12-20",
+    "time": "11:00",
+    "title": "Songfest for advent – vi syng jula inn",
+    "venue": "Borgund kirke",
+    "address": "Borgundgavlen 30, 6015 Ålesund",
+    "cat": "konsert",
+    "price": "Pris hos arrangør",
+    "priceMin": null,
+    "soldOut": false,
+    "uncertain": false,
+    "note": "Borgund kyrkjekor leier et program inspirert av den engelske tradisjonen Lessons and Carols, med Yuri Hachimoto på fløyte og allsang.",
+    "url": "https://www.borgund.menighet.no/"
   }
 ]
