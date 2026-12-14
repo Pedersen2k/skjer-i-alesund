@@ -235,7 +235,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-14T09:22:00Z",
+  "updatedAt": "2026-12-14T09:27:04Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 1,
   "sources": [
@@ -865,6 +865,22 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/67780",
    "addedAt": "2026-12-01T11:17:31Z"
+  },
+  {
+   "id": "songfest-for-advent-borgund-2026",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "title": "Songfest for advent – vi syng jula inn",
+   "venue": "Borgund kirke",
+   "address": "Borgundgavlen 30, 6015 Ålesund",
+   "cat": "konsert",
+   "price": "Pris hos arrangør",
+   "priceMin": null,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Borgund kyrkjekor leier et program inspirert av den engelske tradisjonen Lessons and Carols, med Yuri Hachimoto på fløyte og allsang.",
+   "url": "https://www.borgund.menighet.no/",
+   "addedAt": "2026-12-14T09:27:04Z"
   },
   {
    "id": "parken-46386-parken-kulturhus",
