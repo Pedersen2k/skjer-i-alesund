@@ -3506,6 +3506,23 @@
    "url": "https://www.parkenkulturhus.no/program/44202-christel-alsos/",
    "addedAt": "2026-10-19T12:59:56Z",
    "last": "2026-12-13"
+  },
+  {
+   "id": "klassisk-jul-julefavorittar-med-tradisjonar-spjelkavik-kirke",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "title": "Klassisk Jul  – julefavorittar med tradisjonar",
+   "venue": "Spjelkavik kirke",
+   "address": "Vestmoa 20, 6018 Ålesund",
+   "cat": "konsert",
+   "price": "300 kr",
+   "priceMin": 300,
+   "soldOut": false,
+   "note": "Dørene åpner 18.30.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67606-klassisk-jul-med-todenes-brandal",
+   "addedAt": "2026-11-21T13:29:12Z",
+   "last": "2026-12-14"
   }
  ]
 }
