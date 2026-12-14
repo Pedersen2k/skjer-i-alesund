@@ -235,7 +235,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-14T05:21:58Z",
+  "updatedAt": "2026-12-14T07:17:29Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -649,6 +649,7 @@
    "price": "580 kr",
    "priceMin": 580,
    "soldOut": false,
+   "few": true,
    "note": "Dørene åpner 19.00. Rabatt: ÅSS - Bordreservasjon (maks 6 personer) 480 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/68049-julenotter-med-ante-og-terje-terminalen",
