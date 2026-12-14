@@ -235,9 +235,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-14T15:22:28Z",
+  "updatedAt": "2026-12-14T17:17:26Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 1,
+  "lastAdded": 0,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -264,7 +264,7 @@
    "price": "300 kr",
    "priceMin": 300,
    "soldOut": false,
-   "note": "Dørene åpner 17.30.",
+   "note": "Dørene åpner 18.30.",
    "uncertain": false,
    "url": "https://tikkio.com/events/67606-klassisk-jul-med-todenes-brandal",
    "addedAt": "2026-11-21T13:29:12Z"
