@@ -1,10 +1,6 @@
 {
  "meta": {
   "gone": {
-   "viti-dans-for-unge-vaksne-aalesunda-sunnmore-museum": [
-    "2026-10-19T12:59:56Z",
-    "2026-11-14T13:59:13Z"
-   ],
    "matine-bjorn-bjarte-lovenvold-theater-lovenvold-theater": [
     "2026-11-12T18:00:17Z",
     "2026-11-14T17:46:41Z"
@@ -239,9 +235,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-14T13:17:28Z",
+  "updatedAt": "2026-12-14T15:17:25Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -1826,22 +1822,6 @@
    "addedAt": "2026-11-17T11:59:34Z"
   },
   {
-   "id": "parken-51675-parken-kulturhus",
-   "date": "2027-02-05",
-   "time": "19:00",
-   "title": "På sporet av folkemusikken",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "konsert",
-   "price": "135–385 kr",
-   "priceMin": 135,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/51675-pa-sporet-av-folkemusikken/",
-   "addedAt": "2026-11-17T11:59:34Z"
-  },
-  {
    "id": "parken-49087-parken-kulturhus",
    "date": "2027-02-05",
    "time": "19:00",
@@ -1856,6 +1836,22 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/49087-finn-tre-feil/",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "parken-51675-parken-kulturhus",
+   "date": "2027-02-05",
+   "time": "19:00",
+   "title": "På sporet av folkemusikken",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "135–385 kr",
+   "priceMin": 135,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/51675-pa-sporet-av-folkemusikken/",
+   "addedAt": "2026-11-17T11:59:34Z"
   },
   {
    "id": "hilde-marie-kjersem-med-venner-lovenvold-theater",
@@ -2802,6 +2798,24 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51493-lydhor-william-sundman-saaf/",
    "addedAt": "2026-11-12T18:00:17Z"
+  },
+  {
+   "id": "parken-52701-parken-kulturhus",
+   "date": "2027-04-27",
+   "time": "19:00",
+   "title": "Viljeskallen -Petter Northug i samtale med Thor Gotaas",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "480–530 kr",
+   "priceMin": 480,
+   "soldOut": false,
+   "few": true,
+   "statusSrc": "parken",
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/52701-viljeskallen-petter-northug-i-samtale-med-thor-gotaas/",
+   "addedAt": "2026-12-14T15:17:25Z"
   },
   {
    "id": "parken-51478-parken-kulturhus",
