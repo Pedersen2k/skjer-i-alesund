@@ -231,7 +231,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-15T15:22:14Z",
+  "updatedAt": "2026-12-15T17:17:24Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -810,6 +810,7 @@
    "price": "150 kr",
    "priceMin": 150,
    "soldOut": false,
+   "few": true,
    "note": "Rabatt: DNB-kunde 100 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/67755-homecoming-med-lars-hove-aase-henrik-nesdal-terminalen",
