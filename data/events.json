@@ -231,7 +231,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-14T22:41:23Z",
+  "updatedAt": "2026-12-15T05:17:22Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -249,22 +249,6 @@
   ]
  },
  "events": [
-  {
-   "id": "alesund-filmklubb-perfect-days-2026",
-   "date": "2026-12-14",
-   "time": "19:15",
-   "title": "Ålesund Filmklubb: Perfect Days",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata 11, 6002 Ålesund",
-   "cat": "show",
-   "price": "100 kr",
-   "priceMin": 100,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Wim Wenders (2023), 2 t 4 min, tillatt for alle, japansk tale med norsk tekst. Filmklubben krever medlemskap (filmklubbmedlem.no). Pris, dørtid og medlemspris (100 kr, student/under 18 år 50 kr, dørene åpner 18:30, medlemskap 150 kr med første film, sesongkort 400 kr).",
-   "url": "https://www.alesundfilmklubb.com/program/",
-   "addedAt": "2026-11-01T21:47:04Z"
-  },
   {
    "id": "parken-41531-parken-kulturhus",
    "date": "2026-12-15",
