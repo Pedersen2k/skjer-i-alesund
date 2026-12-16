@@ -239,9 +239,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-16T13:22:04Z",
+  "updatedAt": "2026-12-16T15:17:32Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 1,
+  "lastAdded": 0,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -377,22 +377,6 @@
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
-   "id": "livrore-2026-12-17-musikkquiz-med-oystein-liv-rore-moa",
-   "date": "2026-12-17",
-   "time": "18:00",
-   "title": "Musikkquiz med Øystein",
-   "venue": "Liv & Røre Moa",
-   "address": "Langelandsvegen 35, 6010 Ålesund",
-   "cat": "quiz",
-   "price": "75 kr",
-   "priceMin": 75,
-   "soldOut": false,
-   "note": "Aldersgrense 20 år. Arrangementssiden sier kl. 18:00, men teksten under sier kl. 19:00. Sjekk hos Liv & Røre.",
-   "uncertain": true,
-   "url": "https://livrore.no/event/musikkquiz-med-oystein-pa-liv-rore-pm20s7yfwv/",
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
    "id": "juletapas-pa-rorbua-2026",
    "date": "2026-12-17",
    "time": "18:00",
@@ -440,6 +424,22 @@
     "2026-12-18T18:30",
     "2026-12-18T21:00"
    ],
+   "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "livrore-2026-12-17-musikkquiz-med-oystein-liv-rore-moa",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "title": "Musikkquiz med Øystein",
+   "venue": "Liv & Røre Moa",
+   "address": "Langelandsvegen 35, 6010 Ålesund",
+   "cat": "quiz",
+   "price": "75 kr",
+   "priceMin": 75,
+   "soldOut": false,
+   "note": "Aldersgrense 20 år.",
+   "uncertain": false,
+   "url": "https://livrore.no/event/musikkquiz-med-oystein-pa-liv-rore-pm20s7yfwv/",
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
