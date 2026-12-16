@@ -3271,6 +3271,23 @@
    "last": "2026-12-15"
   },
   {
+   "id": "til-deg-som-venter-kl-18-00-venterommet-terminalen",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "title": "TIL DEG SOM VENTER – Kl. 18:00",
+   "venue": "Venterommet, Terminalen",
+   "address": "Keiser Wilhelms g. 6, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "200 kr",
+   "priceMin": 200,
+   "soldOut": true,
+   "note": "Dørene åpner 17.30. Rabatt: Billett barn/ungdom 100 kr.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/67159-mia-og-emilie-venterommet",
+   "addedAt": "2026-10-30T11:54:01Z",
+   "last": "2026-12-16"
+  },
+  {
    "id": "viti-babyomvisning-i-jugendstilsenteret-jugendstilsenteret-o",
    "date": "2026-12-16",
    "time": "12:00",
