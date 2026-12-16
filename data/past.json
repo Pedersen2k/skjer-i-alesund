@@ -3269,6 +3269,23 @@
    "url": "https://www.parkenkulturhus.no/program/41531-yoga-piano/",
    "addedAt": "2026-10-19T12:59:56Z",
    "last": "2026-12-15"
+  },
+  {
+   "id": "viti-babyomvisning-i-jugendstilsenteret-jugendstilsenteret-o",
+   "date": "2026-12-16",
+   "time": "12:00",
+   "title": "Mini på museet: Babyomvisning i Jugendstilsenteret",
+   "venue": "Jugendstilsenteret og KUBE",
+   "address": "Apotekergata 16, Ålesund",
+   "cat": "barn",
+   "price": "60 kr",
+   "priceMin": 60,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.vitimusea.no/arrangement/babyomvisning-i-jugendstilsenteret",
+   "addedAt": "2026-10-19T12:59:56Z",
+   "last": "2026-12-16"
   }
  ]
 }
