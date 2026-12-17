@@ -248,6 +248,14 @@
    "livrore-2026-12-17-musikkquiz-med-oystein-liv-rore-moa": [
     "2026-10-19T12:59:56Z",
     "2026-12-17T21:17:31Z"
+   ],
+   "gingerbread-decorating-night-racoon-coffee": [
+    "2026-12-05T19:17:21Z",
+    "2026-12-17T22:49:09Z"
+   ],
+   "bigbang-terminalen-byscene": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-17T22:49:09Z"
    ]
   },
   "tikkioChecked": [
@@ -255,7 +263,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-17T21:17:31Z",
+  "updatedAt": "2026-12-17T22:49:09Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -288,39 +296,6 @@
    "note": "Rorbua åpner for en koselig førjulskveld kl. 18–23, med juletapastallerken for de som ønsker det. Aldersgrense 18 år. På Sula.",
    "url": "https://tikkio.com/events/67923-juletapas-pa-rorbua",
    "addedAt": "2026-12-02T07:14:55Z"
-  },
-  {
-   "id": "gingerbread-decorating-night-racoon-coffee",
-   "date": "2026-12-17",
-   "time": "20:00",
-   "title": "Gingerbread decorating night",
-   "venue": "Racoon Coffee",
-   "address": "Kongens gate 6, 6002 Ålesund",
-   "cat": "konsert",
-   "price": "90 kr",
-   "priceMin": 90,
-   "soldOut": false,
-   "note": "Rabatt: Student Ticket 45 kr.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/68028-gingerbread-decorating-night",
-   "addedAt": "2026-12-05T19:17:21Z"
-  },
-  {
-   "id": "bigbang-terminalen-byscene",
-   "date": "2026-12-17",
-   "time": "20:00",
-   "title": "Bigbang",
-   "venue": "Terminalen Byscene",
-   "address": "Keiser Wilhelms g. 6, 6003 Ålesund",
-   "cat": "konsert",
-   "price": "520 kr",
-   "priceMin": 520,
-   "soldOut": false,
-   "few": true,
-   "note": "Rabatt: Kulturtilbud 364 kr, DNB-kunde 416 kr.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/64530-bigbang-terminalen-byscene",
-   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "raindogs-celebrating-tom-waits-fabrikken-kulturscene",
@@ -1941,8 +1916,7 @@
    "cat": "konsert",
    "price": "490 kr",
    "priceMin": 490,
-   "soldOut": false,
-   "few": true,
+   "soldOut": true,
    "note": "Dørene åpner 19.00. Rabatt: DNB-kunde 392 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/68111-a1-terminalen",
