@@ -240,6 +240,10 @@
    "parken-44201-parken-kulturhus": [
     "2026-10-19T12:59:56Z",
     "2026-12-16T21:23:08Z"
+   ],
+   "introduksjon-i-vinens-verden-vino-bar": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-17T09:17:29Z"
    ]
   },
   "tikkioChecked": [
@@ -247,9 +251,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-17T07:22:54Z",
+  "updatedAt": "2026-12-17T09:17:29Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 14,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -1076,6 +1080,38 @@
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
+   "id": "livrore-2027-01-07-torsdagers-quiz-med-oystein-ok-liv-rore-m",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "title": "Torsdager Quiz med Øystein Oksnes",
+   "venue": "Liv & Røre Moa",
+   "address": "Langelandsvegen 35, 6010 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Aldersgrense 20 år.",
+   "uncertain": false,
+   "url": "https://livrore.no/event/torsdagers-quiz-med-oystein-oksnes-dfyvc8gr41/",
+   "addedAt": "2026-12-17T09:17:29Z"
+  },
+  {
+   "id": "oconnors-2027-01-07-pubquiz-hos-o-8217-connor-8217-o-connor-",
+   "date": "2027-01-07",
+   "time": "20:00",
+   "title": "Pubquiz",
+   "venue": "O'Connor's",
+   "address": "Brunholmgata 10, 6004 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Oversikten deres sier kl. 20 og gratis, men arrangementssiden sier kl. 20:00 og 50 kr. Sjekk hos O'Connor's.",
+   "uncertain": true,
+   "url": "https://oconnors.no/alesund/event/pubquiz-hos-oconnors-alesund-omngtnugtk/",
+   "addedAt": "2026-12-17T09:17:29Z"
+  },
+  {
    "id": "parken-52362-parken-kulturhus",
    "date": "2027-01-10",
    "time": "10:30",
@@ -1252,22 +1288,6 @@
    "addedAt": "2026-11-19T14:26:48Z"
   },
   {
-   "id": "introduksjon-i-vinens-verden-vino-bar",
-   "date": "2027-01-16",
-   "time": "16:00",
-   "title": "Introduksjon i vinens verden",
-   "venue": "Vino Bar",
-   "address": "Apotekergata 10, 6004 Ålesund",
-   "cat": "happening",
-   "price": "795 kr",
-   "priceMin": 795,
-   "soldOut": true,
-   "note": "",
-   "uncertain": false,
-   "url": "https://vinobar.no/product/introduksjon-i-vinens-verden-16-01-2027-kl-16-00/",
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
    "id": "parken-51726-parken-kulturhus",
    "date": "2027-01-16",
    "time": "21:00",
@@ -1333,6 +1353,38 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/67280-olsmaking-pa-kaab",
    "addedAt": "2026-11-10T16:13:41Z"
+  },
+  {
+   "id": "livrore-2027-01-21-torsdagers-quiz-med-oystein-ok-liv-rore-m",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "title": "Torsdager Quiz med Øystein Oksnes",
+   "venue": "Liv & Røre Moa",
+   "address": "Langelandsvegen 35, 6010 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Aldersgrense 20 år.",
+   "uncertain": false,
+   "url": "https://livrore.no/event/torsdagers-quiz-med-oystein-oksnes-dfafoud0zi/",
+   "addedAt": "2026-12-17T09:17:29Z"
+  },
+  {
+   "id": "oconnors-2027-01-21-pubquiz-hos-o-8217-connor-8217-o-connor-",
+   "date": "2027-01-21",
+   "time": "20:00",
+   "title": "Pubquiz",
+   "venue": "O'Connor's",
+   "address": "Brunholmgata 10, 6004 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Oversikten deres sier kl. 20 og gratis, men arrangementssiden sier kl. 20:00 og 50 kr. Sjekk hos O'Connor's.",
+   "uncertain": true,
+   "url": "https://oconnors.no/alesund/event/pubquiz-hos-oconnors-alesund-hmwcbd2ent/",
+   "addedAt": "2026-12-17T09:17:29Z"
   },
   {
    "id": "slomosa-terminalen-byscene",
@@ -1706,6 +1758,38 @@
    "addedAt": "2026-11-17T11:59:34Z"
   },
   {
+   "id": "livrore-2027-02-04-torsdagers-quiz-med-oystein-ok-liv-rore-m",
+   "date": "2027-02-04",
+   "time": "19:00",
+   "title": "Torsdager Quiz med Øystein Oksnes",
+   "venue": "Liv & Røre Moa",
+   "address": "Langelandsvegen 35, 6010 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Aldersgrense 20 år.",
+   "uncertain": false,
+   "url": "https://livrore.no/event/torsdagers-quiz-med-oystein-oksnes-dlawhhrctr/",
+   "addedAt": "2026-12-17T09:17:29Z"
+  },
+  {
+   "id": "oconnors-2027-02-04-pubquiz-hos-o-8217-connor-8217-o-connor-",
+   "date": "2027-02-04",
+   "time": "20:00",
+   "title": "Pubquiz",
+   "venue": "O'Connor's",
+   "address": "Brunholmgata 10, 6004 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Oversikten deres sier kl. 20 og gratis, men arrangementssiden sier kl. 20:00 og 50 kr. Sjekk hos O'Connor's.",
+   "uncertain": true,
+   "url": "https://oconnors.no/alesund/event/pubquiz-hos-oconnors-alesund-fpmbsgodtn/",
+   "addedAt": "2026-12-17T09:17:29Z"
+  },
+  {
    "id": "parken-51675-parken-kulturhus",
    "date": "2027-02-05",
    "time": "19:00",
@@ -2063,6 +2147,38 @@
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
+   "id": "livrore-2027-02-18-torsdagers-quiz-med-oystein-ok-liv-rore-m",
+   "date": "2027-02-18",
+   "time": "19:00",
+   "title": "Torsdager Quiz med Øystein Oksnes",
+   "venue": "Liv & Røre Moa",
+   "address": "Langelandsvegen 35, 6010 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Aldersgrense 20 år.",
+   "uncertain": false,
+   "url": "https://livrore.no/event/torsdagers-quiz-med-oystein-oksnes-imjmbtz1ug/",
+   "addedAt": "2026-12-17T09:17:29Z"
+  },
+  {
+   "id": "oconnors-2027-02-18-pubquiz-hos-o-8217-connor-8217-o-connor-",
+   "date": "2027-02-18",
+   "time": "20:00",
+   "title": "Pubquiz",
+   "venue": "O'Connor's",
+   "address": "Brunholmgata 10, 6004 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Oversikten deres sier kl. 20 og gratis, men arrangementssiden sier kl. 20:00 og 50 kr. Sjekk hos O'Connor's.",
+   "uncertain": true,
+   "url": "https://oconnors.no/alesund/event/pubquiz-hos-oconnors-alesund-vdujft4mne/",
+   "addedAt": "2026-12-17T09:17:29Z"
+  },
+  {
    "id": "vinkurs-ost-og-vin-finn-de-beste-kombinasjonene-vino-bar",
    "date": "2027-02-25",
    "time": "18:00",
@@ -2141,6 +2257,38 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/68041-weniff-14th-edition-lovenvold-theater",
    "addedAt": "2026-12-08T11:17:27Z"
+  },
+  {
+   "id": "livrore-2027-03-04-torsdagers-quiz-med-oystein-ok-liv-rore-m",
+   "date": "2027-03-04",
+   "time": "19:00",
+   "title": "Torsdager Quiz med Øystein Oksnes",
+   "venue": "Liv & Røre Moa",
+   "address": "Langelandsvegen 35, 6010 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Aldersgrense 20 år.",
+   "uncertain": false,
+   "url": "https://livrore.no/event/torsdagers-quiz-med-oystein-oksnes-kz6w1nf9kx/",
+   "addedAt": "2026-12-17T09:17:29Z"
+  },
+  {
+   "id": "oconnors-2027-03-04-pubquiz-hos-o-8217-connor-8217-o-connor-",
+   "date": "2027-03-04",
+   "time": "20:00",
+   "title": "Pubquiz",
+   "venue": "O'Connor's",
+   "address": "Brunholmgata 10, 6004 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Oversikten deres sier kl. 20 og gratis, men arrangementssiden sier kl. 20:00 og 50 kr. Sjekk hos O'Connor's.",
+   "uncertain": true,
+   "url": "https://oconnors.no/alesund/event/pubquiz-hos-oconnors-alesund-yua7pycmse/",
+   "addedAt": "2026-12-17T09:17:29Z"
   },
   {
    "id": "weniff-2027",
@@ -2377,6 +2525,38 @@
    "addedAt": "2026-11-26T00:59:49Z"
   },
   {
+   "id": "livrore-2027-03-18-torsdagers-quiz-med-oystein-ok-liv-rore-m",
+   "date": "2027-03-18",
+   "time": "19:00",
+   "title": "Torsdager Quiz med Øystein Oksnes",
+   "venue": "Liv & Røre Moa",
+   "address": "Langelandsvegen 35, 6010 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Aldersgrense 20 år.",
+   "uncertain": false,
+   "url": "https://livrore.no/event/torsdagers-quiz-med-oystein-oksnes-vza9alp3ij/",
+   "addedAt": "2026-12-17T09:17:29Z"
+  },
+  {
+   "id": "oconnors-2027-03-18-pubquiz-hos-o-8217-connor-8217-o-connor-",
+   "date": "2027-03-18",
+   "time": "20:00",
+   "title": "Pubquiz",
+   "venue": "O'Connor's",
+   "address": "Brunholmgata 10, 6004 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Oversikten deres sier kl. 20 og gratis, men arrangementssiden sier kl. 20:00 og 50 kr. Sjekk hos O'Connor's.",
+   "uncertain": true,
+   "url": "https://oconnors.no/alesund/event/pubquiz-hos-oconnors-alesund-mnaqqfmhf1/",
+   "addedAt": "2026-12-17T09:17:29Z"
+  },
+  {
    "id": "synne-vo-her-vil-e-vaer-norgesturne-terminalen-byscene",
    "date": "2027-03-19",
    "time": "21:00",
@@ -2506,6 +2686,38 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/52109-psykolog-med-sovepose/",
    "addedAt": "2026-11-27T01:00:32Z"
+  },
+  {
+   "id": "livrore-2027-04-01-torsdagers-quiz-med-oystein-ok-liv-rore-m",
+   "date": "2027-04-01",
+   "time": "19:00",
+   "title": "Torsdager Quiz med Øystein Oksnes",
+   "venue": "Liv & Røre Moa",
+   "address": "Langelandsvegen 35, 6010 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Aldersgrense 20 år.",
+   "uncertain": false,
+   "url": "https://livrore.no/event/torsdagers-quiz-med-oystein-oksnes-jl4cnptfq3/",
+   "addedAt": "2026-12-17T09:17:29Z"
+  },
+  {
+   "id": "oconnors-2027-04-01-pubquiz-hos-o-8217-connor-8217-o-connor-",
+   "date": "2027-04-01",
+   "time": "20:00",
+   "title": "Pubquiz",
+   "venue": "O'Connor's",
+   "address": "Brunholmgata 10, 6004 Ålesund",
+   "cat": "quiz",
+   "price": "50 kr",
+   "priceMin": 50,
+   "soldOut": false,
+   "note": "Oversikten deres sier kl. 20 og gratis, men arrangementssiden sier kl. 20:00 og 50 kr. Sjekk hos O'Connor's.",
+   "uncertain": true,
+   "url": "https://oconnors.no/alesund/event/pubquiz-hos-oconnors-alesund-g9rlbojzaw/",
+   "addedAt": "2026-12-17T09:17:29Z"
   },
   {
    "id": "parken-48778-parken-kulturhus",
