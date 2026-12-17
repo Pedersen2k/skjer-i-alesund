@@ -251,9 +251,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-17T13:23:24Z",
+  "updatedAt": "2026-12-17T15:17:27Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 6,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -1790,22 +1790,6 @@
    "addedAt": "2026-12-17T09:23:11Z"
   },
   {
-   "id": "parken-51675-parken-kulturhus",
-   "date": "2027-02-05",
-   "time": "19:00",
-   "title": "På sporet av folkemusikken",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "konsert",
-   "price": "135–385 kr",
-   "priceMin": 135,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/51675-pa-sporet-av-folkemusikken/",
-   "addedAt": "2026-11-17T11:59:34Z"
-  },
-  {
    "id": "parken-49087-parken-kulturhus",
    "date": "2027-02-05",
    "time": "19:00",
@@ -1820,6 +1804,22 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/49087-finn-tre-feil/",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "parken-51675-parken-kulturhus",
+   "date": "2027-02-05",
+   "time": "19:00",
+   "title": "På sporet av folkemusikken",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "135–385 kr",
+   "priceMin": 135,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/51675-pa-sporet-av-folkemusikken/",
+   "addedAt": "2026-11-17T11:59:34Z"
   },
   {
    "id": "hilde-marie-kjersem-med-venner-lovenvold-theater",
@@ -2129,6 +2129,22 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/64257-lille-caesar",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "parken-52899-parken-kulturhus",
+   "date": "2027-02-17",
+   "time": "19:00",
+   "title": "Highly Melanated",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "185–350 kr",
+   "priceMin": 185,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/52899-highly-melanated/",
+   "addedAt": "2026-12-17T15:17:27Z"
   },
   {
    "id": "andre-ulveseter-uten-sammenheng-for-ovrig-lovenvold-theater",
@@ -2491,6 +2507,38 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51055-halvor-johansson/",
    "addedAt": "2026-10-21T06:13:20Z"
+  },
+  {
+   "id": "parken-52915-parken-kulturhus",
+   "date": "2027-03-14",
+   "time": "12:30",
+   "title": "KompaniTO: Fritt Fram",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "160 kr",
+   "priceMin": 160,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/52915-kompanito-fritt-fram/",
+   "addedAt": "2026-12-17T15:17:27Z"
+  },
+  {
+   "id": "parken-52914-parken-kulturhus",
+   "date": "2027-03-14",
+   "time": "13:00",
+   "title": "Klangbein",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/52914-klangbein/",
+   "addedAt": "2026-12-17T15:17:27Z"
   },
   {
    "id": "parken-51891-parken-kulturhus",
@@ -3285,6 +3333,54 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51665-faures-requiem/",
    "addedAt": "2026-11-24T11:38:16Z"
+  },
+  {
+   "id": "parken-52169-parken-kulturhus",
+   "date": "2027-12-13",
+   "time": "18:00",
+   "title": "Christmas with Nordic Tenors",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "695 kr",
+   "priceMin": 695,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/52169-christmas-with-nordic-tenors/",
+   "addedAt": "2026-12-17T15:17:27Z"
+  },
+  {
+   "id": "parken-52677-parken-kulturhus",
+   "date": "2027-12-15",
+   "time": "19:00",
+   "title": "Christel Alsos",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "595–695 kr",
+   "priceMin": 595,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/52677-christel-alsos/",
+   "addedAt": "2026-12-17T15:17:27Z"
+  },
+  {
+   "id": "parken-52287-parken-kulturhus",
+   "date": "2027-12-16",
+   "time": "19:00",
+   "title": "Adam Douglas: An American Holiday",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "590–690 kr",
+   "priceMin": 590,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/52287-adam-douglas-an-american-holiday/",
+   "addedAt": "2026-12-17T15:17:27Z"
   }
  ]
 }
