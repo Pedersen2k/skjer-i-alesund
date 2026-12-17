@@ -247,9 +247,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-17T18:26:50Z",
+  "updatedAt": "2026-12-17T19:17:31Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 2,
+  "lastAdded": 0,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -298,40 +298,6 @@
    "note": "Rorbua åpner for en koselig førjulskveld kl. 18–23, med juletapastallerken for de som ønsker det. Aldersgrense 18 år. På Sula.",
    "url": "https://tikkio.com/events/67923-juletapas-pa-rorbua",
    "addedAt": "2026-12-02T07:14:55Z"
-  },
-  {
-   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
-   "date": "2026-12-17",
-   "time": "18:30",
-   "title": "Juleshow på Løvenvold Vol. 4",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata 11, 6002 Ålesund",
-   "cat": "standup",
-   "price": "699 kr",
-   "priceMin": 699,
-   "soldOut": false,
-   "shows": [
-    [
-     "2026-12-17T18:30",
-     "few"
-    ],
-    [
-     "2026-12-18T18:30",
-     "sold"
-    ],
-    [
-     "2026-12-18T21:00",
-     ""
-    ]
-   ],
-   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 17.30.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/62693-juleshow-pa-lovenvold-vol-4-1712",
-   "moreShows": [
-    "2026-12-18T18:30",
-    "2026-12-18T21:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "livrore-2026-12-17-musikkquiz-med-oystein-liv-rore-moa",
@@ -416,6 +382,35 @@
     "2026-12-19T18:00"
    ],
    "addedAt": "2026-10-26T20:53:51Z"
+  },
+  {
+   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
+   "date": "2026-12-18",
+   "time": "18:30",
+   "title": "Juleshow på Løvenvold Vol. 4",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata 11, 6002 Ålesund",
+   "cat": "standup",
+   "price": "699 kr",
+   "priceMin": 699,
+   "soldOut": false,
+   "shows": [
+    [
+     "2026-12-18T18:30",
+     "sold"
+    ],
+    [
+     "2026-12-18T21:00",
+     ""
+    ]
+   ],
+   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 17.30.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/62694-juleshow-pa-lovenvold-vol-4-1812",
+   "moreShows": [
+    "2026-12-18T21:00"
+   ],
+   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "parken-46011-parken-kulturhus",
