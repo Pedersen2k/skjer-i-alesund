@@ -251,9 +251,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-17T15:24:43Z",
+  "updatedAt": "2026-12-17T17:17:28Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 6,
+  "lastAdded": 0,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -732,8 +732,6 @@
    "price": "455 kr",
    "priceMin": 455,
    "soldOut": false,
-   "few": true,
-   "statusSrc": "parken",
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/46386-snowing-on-my-piano/",
