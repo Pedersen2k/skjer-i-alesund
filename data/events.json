@@ -263,7 +263,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-17T22:49:09Z",
+  "updatedAt": "2026-12-18T05:17:30Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -281,38 +281,6 @@
   ]
  },
  "events": [
-  {
-   "id": "juletapas-pa-rorbua-2026",
-   "date": "2026-12-17",
-   "time": "18:00",
-   "title": "Juletapas på Rorbua",
-   "venue": "Rorbua under Vegsundbroa",
-   "address": "Kongshaugstranda 9, 6037 Eidsnes",
-   "cat": "happening",
-   "price": "499 kr",
-   "priceMin": 499,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Rorbua åpner for en koselig førjulskveld kl. 18–23, med juletapastallerken for de som ønsker det. Aldersgrense 18 år. På Sula.",
-   "url": "https://tikkio.com/events/67923-juletapas-pa-rorbua",
-   "addedAt": "2026-12-02T07:14:55Z"
-  },
-  {
-   "id": "raindogs-celebrating-tom-waits-fabrikken-kulturscene",
-   "date": "2026-12-17",
-   "time": "20:00",
-   "title": "Raindogs – celebrating Tom Waits",
-   "venue": "Fabrikken Kulturscene",
-   "address": "",
-   "cat": "konsert",
-   "price": "",
-   "priceMin": null,
-   "soldOut": false,
-   "note": "Dørene åpner 19.00.",
-   "uncertain": false,
-   "url": "https://billetto.no/e/raindogs-celebrating-tom-waits-fabrikken-17-desember-billetter-1921343",
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
   {
    "id": "juleinspirert-tapasbuffet-hotel-1904",
    "date": "2026-12-18",

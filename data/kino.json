@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-17T22:53:38Z",
+  "updatedAt": "2026-12-18T05:21:22Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -179,84 +179,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/4a46c55c2b4c495333d79dea37b359541536dd53-1440x2057.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-16",
    "shows": [
-    {
-     "start": "2026-12-17T10:15:00",
-     "screen": "1 isense",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T14:00:00",
-     "screen": "1 isense",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T15:15:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T17:00:00",
-     "screen": "4",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T17:45:00",
-     "screen": "1 isense",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T18:30:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T19:30:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T20:30:00",
-     "screen": "4",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T21:00:00",
-     "screen": "3",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T21:45:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-18T10:15:00",
      "screen": "1 isense",
@@ -1141,63 +1063,6 @@
    "premiere": "2026-12-16",
    "shows": [
     {
-     "start": "2026-12-17T11:00:00",
-     "screen": "3",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T14:15:00",
-     "screen": "3",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T15:30:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T17:30:00",
-     "screen": "3",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T18:45:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T21:15:00",
-     "screen": "1 isense",
-     "tags": [
-      "Dolby Atmos"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T21:55:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-18T11:00:00",
      "screen": "3",
      "tags": [],
@@ -1603,13 +1468,6 @@
    "premiere": "2026-11-13",
    "shows": [
     {
-     "start": "2026-12-17T14:15:00",
-     "screen": "4",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-18T12:45:00",
      "screen": "Sal 6",
      "tags": [
@@ -1799,25 +1657,6 @@
    "premiere": "2024-11-01",
    "shows": [
     {
-     "start": "2026-12-17T10:15:00",
-     "screen": "4",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T14:00:00",
-     "screen": "Sal 5",
-     "tags": [
-      "Norsk tale",
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-19T10:30:00",
      "screen": "Sal 5",
      "tags": [
@@ -1861,36 +1700,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/6709e48a4ac96bb7821de663e44feff52c689458-1190x1684.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-11-06",
    "shows": [
-    {
-     "start": "2026-12-17T10:00:00",
-     "screen": "Sal 5",
-     "tags": [
-      "Norsk tale",
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T15:30:00",
-     "screen": "Sal 5",
-     "tags": [
-      "Norsk tale",
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T17:30:00",
-     "screen": "Sal 5",
-     "tags": [
-      "Norsk tale",
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-18T10:00:00",
      "screen": "Sal 2",
@@ -2246,49 +2055,6 @@
    ]
   },
   {
-   "id": "EDI20250597",
-   "title": "Love Actually",
-   "age": null,
-   "minutes": null,
-   "genres": [],
-   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/c9b368aea40622c6e1aa06dc391e2466a037b80a-1500x2250.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
-   "premiere": "2025-12-21",
-   "shows": [
-    {
-     "start": "2026-12-17T12:00:00",
-     "screen": "Sal 6",
-     "tags": [
-      "Utekstet",
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    }
-   ]
-  },
-  {
-   "id": "EDI20251399",
-   "title": "Markens grøde",
-   "age": 12,
-   "minutes": 155,
-   "genres": [
-    "Drama"
-   ],
-   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/0054744e1f36936a0b20e8ec95cf475d967bb7a6-1080x1514.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
-   "premiere": "2026-10-30",
-   "shows": [
-    {
-     "start": "2026-12-17T12:00:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": true
-    }
-   ]
-  },
-  {
    "id": "EDI20250084",
    "title": "Mysteriepakken",
    "age": 0,
@@ -2300,24 +2066,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/e796551111af9fba503fffcbd45d77f4a13d0521-1080x1527.png?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-10-16",
    "shows": [
-    {
-     "start": "2026-12-17T10:00:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-17T12:00:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-18T10:30:00",
      "screen": "Sal 6",
@@ -2348,27 +2096,6 @@
       "LUXE"
      ],
      "url": "https://www.odeonkino.no/booking/kjop/66209adf-b250-4123-a538-2fe0878bebe5",
-     "club": false
-    }
-   ]
-  },
-  {
-   "id": "NFD20230388",
-   "title": "Reisen til Julestjernen",
-   "age": 0,
-   "minutes": 85,
-   "genres": [
-    "Drama",
-    "Familiefilm"
-   ],
-   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/573aeffcc26fedcaff6f5f7bc9e2a8a653cc8d94-1500x2667.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
-   "premiere": "2026-11-27",
-   "shows": [
-    {
-     "start": "2026-12-17T12:00:00",
-     "screen": "4",
-     "tags": [],
-     "url": "",
      "club": false
     }
    ]
@@ -2453,15 +2180,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/516c1eee0a0e5b8a8de321d87f9752271cd37fe0-954x1350.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-04",
    "shows": [
-    {
-     "start": "2026-12-17T22:35:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-18T22:35:00",
      "screen": "Sal 5",
