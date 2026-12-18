@@ -3428,6 +3428,23 @@
    "last": "2026-12-18"
   },
   {
+   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "title": "Juleshow på Løvenvold Vol. 4",
+   "venue": "Løvenvold Theater",
+   "address": "Løvenvoldgata 11, 6002 Ålesund",
+   "cat": "standup",
+   "price": "699 kr",
+   "priceMin": 699,
+   "soldOut": false,
+   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 20.00.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/62707-ekstrashow-juleshow-pa-lovenvold-vol-4-1812",
+   "addedAt": "2026-10-19T12:59:56Z",
+   "last": "2026-12-18"
+  },
+  {
    "id": "parken-46011-parken-kulturhus",
    "date": "2026-12-18",
    "time": "19:00",

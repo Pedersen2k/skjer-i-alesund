@@ -264,6 +264,10 @@
    "julequiz-med-ante-og-terje-terminalen-byscene": [
     "2026-12-08T15:17:26Z",
     "2026-12-18T21:17:32Z"
+   ],
+   "juleshow-pa-lovenvold-vol-4-lovenvold-theater": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-18T22:48:40Z"
    ]
   },
   "tikkioChecked": [
@@ -271,7 +275,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-18T21:17:32Z",
+  "updatedAt": "2026-12-18T22:48:40Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -316,8 +320,8 @@
    "venue": "Dampsentralen",
    "address": "",
    "cat": "quiz",
-   "price": "400 kr",
-   "priceMin": 400,
+   "price": "",
+   "priceMin": null,
    "soldOut": false,
    "few": true,
    "note": "",
@@ -362,22 +366,6 @@
    "addedAt": "2026-10-19T12:59:56Z"
   },
   {
-   "id": "juleshow-pa-lovenvold-vol-4-lovenvold-theater",
-   "date": "2026-12-18",
-   "time": "21:00",
-   "title": "Juleshow på Løvenvold Vol. 4",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata 11, 6002 Ålesund",
-   "cat": "standup",
-   "price": "699 kr",
-   "priceMin": 699,
-   "soldOut": false,
-   "note": "Med Ørjan Liavåg, Are Kalvø og Marit Voldsæter. Dørene åpner 20.00.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/62707-ekstrashow-juleshow-pa-lovenvold-vol-4-1812",
-   "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
    "id": "scala-brio-julenattine-langevag-kirke-2026",
    "date": "2026-12-18",
    "time": "21:30",
@@ -392,25 +380,6 @@
    "note": "Scala Brios tradisjonelle julekonsert med lokale artister. Langevåg ligger på Sula.",
    "url": "https://tikkio.com/events/67114-scala-brio-julenattine-2026",
    "addedAt": "2026-11-21T12:03:51Z"
-  },
-  {
-   "id": "livrore-dj-liv-rore-moa",
-   "date": "2026-12-18",
-   "time": "23:00",
-   "title": "DJ hver helg",
-   "venue": "Liv & Røre Moa",
-   "address": "Langelandsvegen 35, 6010 Ålesund",
-   "cat": "klubb",
-   "price": "",
-   "priceMin": null,
-   "soldOut": false,
-   "note": "Nattklubb fredag og lørdag kl. 23–03, hver helg til 19. des. DJ-er: Hamy.",
-   "uncertain": false,
-   "url": "https://livrore.no/dj-hver-helg-pa-liv-rore/",
-   "moreShows": [
-    "2026-12-19T23:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "julematmarked-pa-devoldfabrikken-devoldfabrikken",
@@ -592,6 +561,22 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/67780",
    "addedAt": "2026-12-01T11:17:31Z"
+  },
+  {
+   "id": "livrore-dj-liv-rore-moa",
+   "date": "2026-12-19",
+   "time": "23:00",
+   "title": "DJ hver helg",
+   "venue": "Liv & Røre Moa",
+   "address": "Langelandsvegen 35, 6010 Ålesund",
+   "cat": "klubb",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "Nattklubb fredag og lørdag kl. 23–03, hver helg til 19. des. DJ-er: Hamy.",
+   "uncertain": false,
+   "url": "https://livrore.no/dj-hver-helg-pa-liv-rore/",
+   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "songfest-for-advent-borgund-2026",
