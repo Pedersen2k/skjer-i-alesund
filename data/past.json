@@ -3408,6 +3408,41 @@
    "url": "https://billetto.no/e/raindogs-celebrating-tom-waits-fabrikken-17-desember-billetter-1921343",
    "addedAt": "2026-10-19T12:59:56Z",
    "last": "2026-12-17"
+  },
+  {
+   "id": "julequiz-med-ante-og-terje-terminalen-byscene",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "title": "JuleQuiz med Ante og Terje",
+   "venue": "Terminalen Byscene",
+   "address": "Keiser Wilhelms gate 6, Ålesund",
+   "cat": "quiz",
+   "price": "580 kr",
+   "priceMin": 580,
+   "soldOut": false,
+   "few": true,
+   "note": "Dørene åpner 19.00. Rabatt: ÅSS - Bordreservasjon (maks 6 personer) 480 kr.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/68049-julenotter-med-ante-og-terje-terminalen",
+   "addedAt": "2026-12-08T15:17:26Z",
+   "last": "2026-12-18"
+  },
+  {
+   "id": "parken-46011-parken-kulturhus",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "title": "Eva Weel Skram – Falle til ro, ein julekonsert",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "655 kr",
+   "priceMin": 655,
+   "soldOut": true,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/46011-eva-weel-skram/",
+   "addedAt": "2026-10-19T12:59:56Z",
+   "last": "2026-12-18"
   }
  ]
 }
