@@ -268,6 +268,10 @@
    "juleshow-pa-lovenvold-vol-4-lovenvold-theater": [
     "2026-10-19T12:59:56Z",
     "2026-12-18T22:48:40Z"
+   ],
+   "jul-pa-garden-barneridning-med-julehester-borgund-dyreklubb": [
+    "2026-12-02T13:17:27Z",
+    "2026-12-19T13:17:34Z"
    ]
   },
   "tikkioChecked": [
@@ -275,7 +279,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-19T10:47:14Z",
+  "updatedAt": "2026-12-19T13:17:34Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -311,22 +315,6 @@
     "2026-12-20T12:00"
    ],
    "addedAt": "2026-11-10T08:20:11Z"
-  },
-  {
-   "id": "jul-pa-garden-barneridning-med-julehester-borgund-dyreklubb",
-   "date": "2026-12-19",
-   "time": "12:00",
-   "title": "Jul på gården - barneridning med julehester",
-   "venue": "Borgund Dyreklubb",
-   "address": "",
-   "cat": "barn",
-   "price": "Gratis",
-   "priceMin": 0,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/68214-jul-pa-garden-barneridning-med-julehester",
-   "addedAt": "2026-12-02T13:17:27Z"
   },
   {
    "id": "hjem-til-jul-alesund-kirke-2026",
@@ -419,8 +407,7 @@
    "cat": "quiz",
    "price": "850 kr",
    "priceMin": 850,
-   "soldOut": false,
-   "few": true,
+   "soldOut": true,
    "note": "",
    "uncertain": false,
    "url": "https://tikkio.com/events/68016",
@@ -1475,10 +1462,22 @@
    "price": "435 kr",
    "priceMin": 435,
    "soldOut": false,
-   "few": true,
+   "shows": [
+    [
+     "2027-01-30T18:30",
+     "few"
+    ],
+    [
+     "2027-01-30T21:00",
+     ""
+    ]
+   ],
    "note": "Dørene åpner 17.30. Rabatt: Early Bird 395 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/66909-humorgalla-pa-lovenvold-theater",
+   "moreShows": [
+    "2027-01-30T21:00"
+   ],
    "addedAt": "2026-10-21T06:13:20Z"
   },
   {
