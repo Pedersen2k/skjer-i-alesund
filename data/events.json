@@ -93,10 +93,6 @@
     "2026-10-28T14:09:45Z",
     "2026-11-29T19:17:24Z"
    ],
-   "vinkurs-med-tema-nizza-docg-vino-bar": [
-    "2026-10-19T12:59:56Z",
-    "2026-12-03T09:03:18Z"
-   ],
    "viti-lansering-aarbok-for-sunnmoere-2026-102-aargang-sunnmor": [
     "2026-11-10T08:20:11Z",
     "2026-12-03T19:17:22Z"
@@ -279,7 +275,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-19T15:22:32Z",
+  "updatedAt": "2026-12-19T17:17:35Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -779,8 +775,7 @@
    "cat": "konsert",
    "price": "650 kr",
    "priceMin": 650,
-   "soldOut": false,
-   "few": true,
+   "soldOut": true,
    "note": "Dørene åpner 18.30. Rabatt: Student 350 kr, Medlem 550 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/67806-julejazz-26",
@@ -1224,6 +1219,22 @@
    "uncertain": true,
    "url": "https://oconnors.no/alesund/event/pubquiz-hos-oconnors-alesund-hmwcbd2ent/",
    "addedAt": "2026-12-17T09:23:11Z"
+  },
+  {
+   "id": "vinkurs-med-tema-nizza-docg-vino-bar",
+   "date": "2027-01-22",
+   "time": "18:00",
+   "title": "Vinkurs med Tema NIZZA DOCG",
+   "venue": "Vino Bar",
+   "address": "Apotekergata 10, 6004 Ålesund",
+   "cat": "happening",
+   "price": "795 kr",
+   "priceMin": 795,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://vinobar.no/product/vinkurs-med-tema-nizza-docg-22-01-2027-kl-1800/",
+   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "slomosa-terminalen-byscene",
@@ -2189,22 +2200,9 @@
    "price": "895 kr",
    "priceMin": 895,
    "soldOut": false,
-   "shows": [
-    [
-     "2027-03-05T17:00",
-     ""
-    ],
-    [
-     "2027-03-06T14:00",
-     "sold"
-    ]
-   ],
    "note": "",
    "uncertain": false,
    "url": "https://vinobar.no/product/kurs-i-napolitansk-pizza-m-passende-viner-05-03-2027-kl-1700/",
-   "moreShows": [
-    "2027-03-06T14:00"
-   ],
    "addedAt": "2026-11-26T00:59:49Z"
   },
   {
