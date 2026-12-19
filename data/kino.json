@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-19T17:21:43Z",
+  "updatedAt": "2026-12-19T19:22:00Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -249,7 +249,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/f6f874a7-9c91-4395-bd58-52a7b65fbb32",
+     "url": "",
      "club": false
     },
     {
@@ -1024,7 +1024,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/a0ccc2d6-0e94-4602-92f2-b5fe92d0ebb3",
+     "url": "",
      "club": false
     },
     {
@@ -1033,7 +1033,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/799cd81b-60f6-4c6c-995f-e92b7f92a022",
+     "url": "",
      "club": false
     },
     {
