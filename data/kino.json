@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-19T19:22:00Z",
+  "updatedAt": "2026-12-19T21:21:29Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -256,14 +256,14 @@
      "start": "2026-12-19T20:45:00",
      "screen": "4",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/92ae73de-ffc1-41bc-8341-947fc9c46402",
+     "url": "",
      "club": false
     },
     {
      "start": "2026-12-19T21:15:00",
      "screen": "1 isense",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/c44aafd1-b1ee-4114-97c3-be1b79394597",
+     "url": "",
      "club": false
     },
     {
@@ -272,7 +272,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/61954cda-a85c-4441-ba57-485c3623400e",
+     "url": "",
      "club": false
     },
     {
@@ -1040,7 +1040,7 @@
      "start": "2026-12-19T21:00:00",
      "screen": "3",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/7972311e-8760-4c5e-80bd-bb17fb4ed3bb",
+     "url": "",
      "club": false
     },
     {
@@ -1049,7 +1049,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/bc75729e-fa45-4dc5-84d8-a1c103ef6b2d",
+     "url": "",
      "club": false
     },
     {
