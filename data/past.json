@@ -3705,6 +3705,23 @@
    "url": "https://www.parkenkulturhus.no/program/48634-anita-valderhaug-m-gjester/",
    "addedAt": "2026-10-19T12:59:56Z",
    "last": "2026-12-19"
+  },
+  {
+   "id": "parken-46386-parken-kulturhus",
+   "date": "2026-12-20",
+   "time": "18:00",
+   "title": "Bugge Wesseltoft – Snowing on my Piano",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "455 kr",
+   "priceMin": 455,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/46386-snowing-on-my-piano/",
+   "addedAt": "2026-10-19T12:59:56Z",
+   "last": "2026-12-20"
   }
  ]
 }

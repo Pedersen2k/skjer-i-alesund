@@ -272,6 +272,14 @@
    "vinkurs-ost-og-vin-finn-de-beste-kombinasjonene-vino-bar": [
     "2026-11-22T13:22:14Z",
     "2026-12-20T15:22:08Z"
+   ],
+   "parken-46386-parken-kulturhus": [
+    "2026-10-19T12:59:56Z",
+    "2026-12-20T19:17:36Z"
+   ],
+   "pinot-noir-fem-verdensdeler-en-drue-en-kveld-vino-bar": [
+    "2026-12-10T17:19:02Z",
+    "2026-12-20T19:17:36Z"
    ]
   },
   "tikkioChecked": [
@@ -279,9 +287,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-20T17:37:39Z",
+  "updatedAt": "2026-12-20T19:17:36Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 1,
+  "lastAdded": 0,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -328,22 +336,6 @@
    "uncertain": false,
    "url": "https://devoldfabrikken.no/hva-skjer/julematmarked-pa-devoldfabrikken/",
    "addedAt": "2026-11-10T08:20:11Z"
-  },
-  {
-   "id": "parken-46386-parken-kulturhus",
-   "date": "2026-12-20",
-   "time": "18:00",
-   "title": "Bugge Wesseltoft – Snowing on my Piano",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "konsert",
-   "price": "455 kr",
-   "priceMin": 455,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/46386-snowing-on-my-piano/",
-   "addedAt": "2026-10-19T12:59:56Z"
   },
   {
    "id": "egil-olsen-lovenvold-theater",
@@ -537,22 +529,6 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/65476-vassendgutane-terminalen-byscene",
    "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "pinot-noir-fem-verdensdeler-en-drue-en-kveld-vino-bar",
-   "date": "2026-12-29",
-   "time": "18:00",
-   "title": "Pinot Noir – fem verdensdeler, én drue, én kveld!",
-   "venue": "Vino Bar",
-   "address": "Apotekergata 10, 6004 Ålesund",
-   "cat": "happening",
-   "price": "995 kr",
-   "priceMin": 995,
-   "soldOut": true,
-   "note": "",
-   "uncertain": false,
-   "url": "https://vinobar.no/product/pinot-noir-fem-verdensdeler-en-drue-en-kveld-29-12-2026-kl-1800/",
-   "addedAt": "2026-12-10T17:19:02Z"
   },
   {
    "id": "julejazz-fabrikken-kulturscene",
