@@ -268,6 +268,10 @@
    "kurs-i-napolitansk-pizza-m-passende-viner-vino-bar": [
     "2026-11-26T00:59:49Z",
     "2026-12-19T21:17:49Z"
+   ],
+   "vinkurs-ost-og-vin-finn-de-beste-kombinasjonene-vino-bar": [
+    "2026-11-22T13:22:14Z",
+    "2026-12-20T15:17:32Z"
    ]
   },
   "tikkioChecked": [
@@ -275,7 +279,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-20T13:20:43Z",
+  "updatedAt": "2026-12-20T15:17:32Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -1859,22 +1863,6 @@
    "addedAt": "2026-12-17T09:23:11Z"
   },
   {
-   "id": "vinkurs-ost-og-vin-finn-de-beste-kombinasjonene-vino-bar",
-   "date": "2027-02-25",
-   "time": "18:00",
-   "title": "Vinkurs: Ost og vin – finn de beste kombinasjonene",
-   "venue": "Vino Bar",
-   "address": "Apotekergata 10, 6004 Ålesund",
-   "cat": "happening",
-   "price": "995 kr",
-   "priceMin": 995,
-   "soldOut": true,
-   "note": "",
-   "uncertain": false,
-   "url": "https://vinobar.no/product/vinkurs-ost-og-vin-finn-de-beste-kombinasjonene-25-02-2027-kl-1800/",
-   "addedAt": "2026-11-22T13:22:14Z"
-  },
-  {
    "id": "rotlaus-terminalen-byscene",
    "date": "2027-02-26",
    "time": "20:00",
@@ -2920,9 +2908,7 @@
    "cat": "konsert",
    "price": "135–435 kr",
    "priceMin": 135,
-   "soldOut": false,
-   "few": true,
-   "statusSrc": "parken",
+   "soldOut": true,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51633-bettan-med-symfonisk-tonefolge/",
