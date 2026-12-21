@@ -197,10 +197,6 @@
     "2026-10-19T12:59:56Z",
     "2026-12-15T19:17:22Z"
    ],
-   "sparkling-afternoon-vino-bar": [
-    "2026-10-19T12:59:56Z",
-    "2026-12-16T07:21:58Z"
-   ],
    "viti-babyomvisning-i-jugendstilsenteret-jugendstilsenteret-o": [
     "2026-10-19T12:59:56Z",
     "2026-12-16T13:22:04Z"
@@ -261,10 +257,6 @@
     "2026-11-26T00:59:49Z",
     "2026-12-19T21:17:49Z"
    ],
-   "vinkurs-ost-og-vin-finn-de-beste-kombinasjonene-vino-bar": [
-    "2026-11-22T13:22:14Z",
-    "2026-12-20T15:22:08Z"
-   ],
    "parken-46386-parken-kulturhus": [
     "2026-10-19T12:59:56Z",
     "2026-12-20T19:17:36Z"
@@ -279,9 +271,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-21T07:17:29Z",
+  "updatedAt": "2026-12-21T09:17:35Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 3,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -1783,6 +1775,70 @@
    "addedAt": "2026-12-17T09:23:11Z"
   },
   {
+   "id": "sparkling-afternoon-vino-bar",
+   "date": "2027-02-19",
+   "time": "17:00",
+   "title": "Sparkling Afternoon",
+   "venue": "Vino Bar",
+   "address": "Apotekergata 10, 6004 Ålesund",
+   "cat": "happening",
+   "price": "995 kr",
+   "priceMin": 995,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://vinobar.no/product/sparkling-afternoon-19-02-2027-kl-1700/",
+   "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "vinkurs-ost-og-vin-finn-de-beste-kombinasjonene-vino-bar",
+   "date": "2027-02-20",
+   "time": "15:00",
+   "title": "Vinkurs: Ost og vin – finn de beste kombinasjonene",
+   "venue": "Vino Bar",
+   "address": "Apotekergata 10, 6004 Ålesund",
+   "cat": "happening",
+   "price": "995 kr",
+   "priceMin": 995,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://vinobar.no/product/vinkurs-ost-og-vin-finn-de-beste-kombinasjonene-20-02-2027-kl-1500/",
+   "addedAt": "2026-11-22T13:22:14Z"
+  },
+  {
+   "id": "world-barolo-barbaresco-day-2027-vino-bar",
+   "date": "2027-02-25",
+   "time": "18:00",
+   "title": "World Barolo & Barbaresco Day 2027",
+   "venue": "Vino Bar",
+   "address": "Apotekergata 10, 6004 Ålesund",
+   "cat": "happening",
+   "price": "995 kr",
+   "priceMin": 995,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://vinobar.no/product/world-barolo-barbaresco-day-2027-25-02-2027-kl-1800/",
+   "addedAt": "2026-12-21T09:17:35Z"
+  },
+  {
+   "id": "bobler-pet-nat-british-fizz-ancestrale-nye-omrader-gamle-met",
+   "date": "2027-02-26",
+   "time": "17:00",
+   "title": "Bobler. «Pet Nat/British fizz/Ancestrale, nye områder gamle metoder.",
+   "venue": "Vino Bar",
+   "address": "Apotekergata 10, 6004 Ålesund",
+   "cat": "happening",
+   "price": "995 kr",
+   "priceMin": 995,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://vinobar.no/product/bobler-pet-nat-british-fizz-ancestrale-nye-omrader-gamle-metoder-26-02-2027-kl-1700/",
+   "addedAt": "2026-12-21T09:17:35Z"
+  },
+  {
    "id": "rotlaus-terminalen-byscene",
    "date": "2027-02-26",
    "time": "20:00",
@@ -1797,6 +1853,22 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/65937-rotlaus-terminalen-byscene",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "klassiske-europeiske-druer-nye-verden-moter-gamle-verden-vin",
+   "date": "2027-02-27",
+   "time": "15:00",
+   "title": "Klassiske europeiske druer.  Nye verden møter gamle verden",
+   "venue": "Vino Bar",
+   "address": "Apotekergata 10, 6004 Ålesund",
+   "cat": "happening",
+   "price": "995 kr",
+   "priceMin": 995,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://vinobar.no/product/klassiske-europeiske-druer-nye-verden-moter-gamle-verden-27-02-2027-kl-1500/",
+   "addedAt": "2026-12-21T09:17:35Z"
   },
   {
    "id": "raga-rockers-terminalen-byscene",
@@ -2844,7 +2916,7 @@
    "cat": "konsert",
    "price": "135–435 kr",
    "priceMin": 135,
-   "soldOut": true,
+   "soldOut": false,
    "note": "",
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/51633-bettan-med-symfonisk-tonefolge/",
