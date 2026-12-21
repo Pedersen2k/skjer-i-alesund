@@ -271,9 +271,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-21T09:25:41Z",
+  "updatedAt": "2026-12-21T11:17:58Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 3,
+  "lastAdded": 0,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -1529,6 +1529,7 @@
    "price": "330 kr",
    "priceMin": 330,
    "soldOut": false,
+   "few": true,
    "note": "Ordinær 299–330 kr. Dørene åpner 18.00.",
    "uncertain": false,
    "url": "https://tikkio.com/events/64290-men-har-du-provd-yoga-et-standupshow-om-a-skli-pa-isen",
