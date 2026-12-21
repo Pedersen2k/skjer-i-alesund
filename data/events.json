@@ -1,14 +1,6 @@
 {
  "meta": {
   "gone": {
-   "oconnors-2026-11-20-pitch-en-venn-o-connor-s": [
-    "2026-10-30T14:11:01Z",
-    "2026-11-20T22:15:04Z"
-   ],
-   "valkyrien-allstars-terminalen-byscene": [
-    "2026-10-19T12:59:56Z",
-    "2026-11-20T22:15:04Z"
-   ],
    "viti-loerdagsomvisning-i-jugendstilsenteret-jugendstilsenter": [
     "2026-10-19T12:59:56Z",
     "2026-11-21T12:03:51Z"
@@ -287,7 +279,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-20T21:51:09Z",
+  "updatedAt": "2026-12-21T00:24:16Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -305,54 +297,6 @@
   ]
  },
  "events": [
-  {
-   "id": "songfest-for-advent-borgund-2026",
-   "date": "2026-12-20",
-   "time": "11:00",
-   "title": "Songfest for advent – vi syng jula inn",
-   "venue": "Borgund kirke",
-   "address": "Borgundgavlen 30, 6015 Ålesund",
-   "cat": "konsert",
-   "price": "Pris hos arrangør",
-   "priceMin": null,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Borgund kyrkjekor leier et program inspirert av den engelske tradisjonen Lessons and Carols, med Yuri Hachimoto på fløyte og allsang.",
-   "url": "https://www.borgund.menighet.no/",
-   "addedAt": "2026-12-14T09:27:04Z"
-  },
-  {
-   "id": "julematmarked-pa-devoldfabrikken-devoldfabrikken",
-   "date": "2026-12-20",
-   "time": "12:00",
-   "title": "Julematmarked på Devoldfabrikken",
-   "venue": "Devoldfabrikken",
-   "address": "Geilneset 16, 6030 Langevåg",
-   "cat": "happening",
-   "price": "",
-   "priceMin": null,
-   "soldOut": false,
-   "note": "Lokalmat direkte fra produsentene: kaffe, bakst, kjøtt, grønnsaker og mer. Lørdag 11–16, søndag 12–17. I Langevåg (Sula).",
-   "uncertain": false,
-   "url": "https://devoldfabrikken.no/hva-skjer/julematmarked-pa-devoldfabrikken/",
-   "addedAt": "2026-11-10T08:20:11Z"
-  },
-  {
-   "id": "egil-olsen-lovenvold-theater",
-   "date": "2026-12-20",
-   "time": "20:00",
-   "title": "Egil Olsen – julekonsert",
-   "venue": "Løvenvold Theater",
-   "address": "Løvenvoldgata 11, 6002 Ålesund",
-   "cat": "konsert",
-   "price": "399 kr",
-   "priceMin": 399,
-   "soldOut": false,
-   "note": "Dørene åpner 19.00.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/67162-egil-olsen-julekonsert",
-   "addedAt": "2026-10-28T11:55:09Z"
-  },
   {
    "id": "cowork-pa-sunnmore-2026-dampsentralen",
    "date": "2026-12-21",
