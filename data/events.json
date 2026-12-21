@@ -271,7 +271,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-21T09:17:35Z",
+  "updatedAt": "2026-12-21T09:25:41Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 3,
   "sources": [
@@ -338,6 +338,25 @@
    "addedAt": "2026-12-02T07:14:55Z"
   },
   {
+   "id": "juleverksted-bibliotek-22-des-2026",
+   "date": "2026-12-22",
+   "time": "12:00",
+   "title": "Juleverksted på Ålesund bibliotek",
+   "venue": "Ålesund bibliotek",
+   "address": "Keiser Wilhelms gate 16, 6003 Ålesund",
+   "cat": "barn",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Lag din egen julepynt eller en fin julegave, med høytlesning av en koselig julebok. Kl. 12–14 begge dager. Gratis og åpent for alle.",
+   "url": "https://alesundsbiblioteka.no/",
+   "moreShows": [
+    "2026-12-23T12:00"
+   ],
+   "addedAt": "2026-12-21T09:25:41Z"
+  },
+  {
    "id": "jul-pa-garden-aktivitetsdag-med-dyrestell-dyrekos-og-juleakt",
    "date": "2026-12-23",
    "time": "10:00",
@@ -368,6 +387,22 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/68217-jul-pa-garden-kaninkos-og-julequiz",
    "addedAt": "2026-12-17T18:26:50Z"
+  },
+  {
+   "id": "apen-julefeiring-bystyresalen-2026",
+   "date": "2026-12-24",
+   "time": "16:30",
+   "title": "Åpen julefeiring i bystyresalen",
+   "venue": "Ålesund rådhus",
+   "address": "Keiser Wilhelms gate 11, 6003 Ålesund",
+   "cat": "happening",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Julaften for alle som vil feire i fellesskap: middag og dessert, musikk og gang rundt juletreet. Dørene åpner 16.30, kvelden slutter kl. 20. Gratis og åpent for alle, men påmelding trengs. Maten lages av Norske Kokkers Landsforening Møre & Romsdal.",
+   "url": "https://alesund.kommune.no/aktuelt/siste-nytt/inviterer-til-apen-julefeiring-i-bystyresalen.76567.aspx",
+   "addedAt": "2026-12-21T09:25:41Z"
   },
   {
    "id": "flyt-bar-romjulsfest-alesund-ms-bruvik",
@@ -465,6 +500,22 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/65476-vassendgutane-terminalen-byscene",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "julekonsert-for-suppebilen-2026",
+   "date": "2026-12-28",
+   "time": "19:00",
+   "title": "Julekonsert for Suppebilen",
+   "venue": "Terminalen Byscene",
+   "address": "Keiser Wilhelms gate 6, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "Valgfritt beløp",
+   "priceMin": null,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Rusfri veldedighetskonsert med Robert Post, Egil Olsen, Rikke Lie og flere, André Ulveseter leder kvelden. Alle stiller uten honorar, og hver krone går til Suppebilen. Du velger selv beløp på Spleis.",
+   "url": "https://www.spleis.no/project/534146",
+   "addedAt": "2026-12-21T09:25:41Z"
   },
   {
    "id": "julejazz-fabrikken-kulturscene",
@@ -775,7 +826,7 @@
    "time": "19:00",
    "title": "Finale Musikkprisen 2026",
    "venue": "Terminalen Byscene",
-   "address": "Keiser Wilhelms g. 6, 6003 Ålesund",
+   "address": "Keiser Wilhelms gate 6, 6003 Ålesund",
    "cat": "konsert",
    "price": "150 kr",
    "priceMin": 150,
