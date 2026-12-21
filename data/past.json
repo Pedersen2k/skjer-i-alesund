@@ -3707,6 +3707,23 @@
    "url": "https://www.borgund.menighet.no/",
    "addedAt": "2026-12-14T09:27:04Z",
    "last": "2026-12-20"
+  },
+  {
+   "id": "cowork-pa-sunnmore-2026-dampsentralen",
+   "date": "2026-12-21",
+   "time": "08:00",
+   "title": "COWORK PÅ SUNNMØRE 2026",
+   "venue": "Dampsentralen",
+   "address": "",
+   "cat": "konsert",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.dampsentralen.no/kalender/ja685kh779w6cww-5f5sk-ebkfh-bhmy7-bp7tw-r3emt-78w9k-k7ttk",
+   "addedAt": "2026-11-10T11:58:45Z",
+   "last": "2026-12-21"
   }
  ]
 }
