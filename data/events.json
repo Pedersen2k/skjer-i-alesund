@@ -251,7 +251,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-21T21:22:50Z",
+  "updatedAt": "2026-12-22T05:17:39Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -269,38 +269,6 @@
   ]
  },
  "events": [
-  {
-   "id": "minigolf-i-biblioteket-2026",
-   "date": "2026-12-21",
-   "time": "14:00",
-   "title": "Minigolf i biblioteket",
-   "venue": "Ålesund bibliotek",
-   "address": "Keiser Wilhelms gate 16, 6003 Ålesund",
-   "cat": "barn",
-   "price": "Gratis",
-   "priceMin": 0,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Juleaktivitet for hele familien kl. 14–17: innendørs minigolf mellom bokhyllene, i samarbeid med Skattkammeret Ålesund. Premier og julestemning. Gratis og åpent for alle.",
-   "url": "https://alesundsbiblioteka.no/",
-   "addedAt": "2026-11-30T12:01:14Z"
-  },
-  {
-   "id": "heim-til-jul-kaab-2026",
-   "date": "2026-12-21",
-   "time": "19:00",
-   "title": "Heim til jul",
-   "venue": "KaaB Bryggeri",
-   "address": "Geilneset 16, 6030 Langevåg",
-   "cat": "happening",
-   "price": "50 kr",
-   "priceMin": 50,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Kveld på KaaB Bryggeri i Langevåg (Sula), kl. 19–01. Aldersgrense 20 år.",
-   "url": "https://tikkio.com/events/67749-heim-til-jul",
-   "addedAt": "2026-12-02T07:14:55Z"
-  },
   {
    "id": "juleverksted-bibliotek-22-des-2026",
    "date": "2026-12-22",
