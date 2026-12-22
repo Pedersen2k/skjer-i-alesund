@@ -255,9 +255,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-22T12:43:16Z",
+  "updatedAt": "2026-12-22T15:17:44Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -783,6 +783,22 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/49424-the-show-must-go-on/",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "oconnors-2027-01-15-pitch-en-venn-8211-runde-2-o-connor-s",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "title": "Pitch en venn – runde 2",
+   "venue": "O'Connor's",
+   "address": "Brunholmgata 10, 6004 Ålesund",
+   "cat": "konsert",
+   "price": "",
+   "priceMin": null,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://oconnors.no/alesund/event/pitch-en-venn-runde-2-ollgfpodd6/",
+   "addedAt": "2026-12-22T15:17:44Z"
   },
   {
    "id": "brothers-in-arms-a-tribute-to-dire-straits-fabrikken-kulturs",
