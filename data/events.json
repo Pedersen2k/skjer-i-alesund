@@ -1,10 +1,6 @@
 {
  "meta": {
   "gone": {
-   "aafk-2026-11-22-aalesund-rosenborg": [
-    "2026-10-19T12:59:56Z",
-    "2026-11-22T19:19:50Z"
-   ],
    "vinkurs-engelske-bobler-vino-bar": [
     "2026-10-19T12:59:56Z",
     "2026-11-23T09:30:49Z"
@@ -255,7 +251,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-22T19:17:34Z",
+  "updatedAt": "2026-12-22T21:17:52Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -1569,7 +1565,7 @@
    "cat": "happening",
    "price": "1995 kr",
    "priceMin": 1995,
-   "soldOut": false,
+   "soldOut": true,
    "note": "",
    "uncertain": false,
    "url": "https://vinobar.no/product/bbb-biff-bearnaise-bordeaux-12-02-2027-kl-1800/",
