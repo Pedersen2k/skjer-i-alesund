@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-22T15:26:39Z",
+  "updatedAt": "2026-12-22T17:21:33Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -293,14 +293,14 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/42cf7a50-fb5e-41f7-85a2-7cfd39d093fe",
+     "url": "",
      "club": false
     },
     {
      "start": "2026-12-22T17:45:00",
      "screen": "1 isense",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/2f6e1a5b-8f54-47e6-a449-c137577f70f9",
+     "url": "",
      "club": false
     },
     {
@@ -309,7 +309,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/e1bd6c48-e9c5-4366-826d-0e7e38174ca3",
+     "url": "",
      "club": false
     },
     {
@@ -1277,14 +1277,14 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/69f4ff2f-cc09-475d-800c-3f861776477d",
+     "url": "",
      "club": false
     },
     {
      "start": "2026-12-22T17:30:00",
      "screen": "3",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/4f9a20f0-136c-4358-88e6-d820e056d087",
+     "url": "",
      "club": false
     },
     {
@@ -1782,15 +1782,6 @@
       "LUXE"
      ],
      "url": "https://www.odeonkino.no/booking/kjop/67a747d7-75a5-4518-a36f-2dca428a0ee1",
-     "club": true
-    },
-    {
-     "start": "2027-01-02T21:30:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "https://www.odeonkino.no/booking/kjop/fd16b860-1d1b-4844-aded-6ef2635989df",
      "club": true
     },
     {
@@ -2852,6 +2843,46 @@
       "Norsk tale"
      ],
      "url": "https://www.odeonkino.no/booking/kjop/db718e66-7025-4913-9594-0cb4ead5746b",
+     "club": false
+    }
+   ]
+  },
+  {
+   "id": "EDI20250146",
+   "title": "Werwulf",
+   "age": 15,
+   "minutes": 120,
+   "genres": [
+    "Horror"
+   ],
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/df44b898b77cd4fa87c2a2e63040d7e3be10ba97-956x1353.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "premiere": "2027-01-08",
+   "shows": [
+    {
+     "start": "2027-01-02T21:30:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/85160049-b112-4dcd-98c3-af2a9ce10363",
+     "club": false
+    },
+    {
+     "start": "2027-01-08T18:45:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/9cc0cd85-72e0-474d-9e25-296ccfa4367c",
+     "club": false
+    },
+    {
+     "start": "2027-01-08T21:30:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/56cba312-ce6c-4ba0-a8cb-f7ac7ae0a207",
      "club": false
     }
    ]
