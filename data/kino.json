@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-23T07:26:47Z",
+  "updatedAt": "2026-12-23T09:21:47Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -2662,7 +2662,7 @@
     "Komedie",
     "Romantikk"
    ],
-   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/09b2d3558d4fed23d72fa0778f49595bdca53b9c-1500x2143.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/d0d8dc48b884e01a2dc9b69ab067ff6d010c2326-1500x2143.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-25",
    "shows": [
     {
