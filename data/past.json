@@ -1,89 +1,6 @@
 {
  "events": [
   {
-   "id": "nordtriptychon-alesund-kirke-2026",
-   "date": "2026-11-08",
-   "time": "19:00",
-   "title": "«Nordtriptychon» med Suzanne Z’Graggen, orgel",
-   "venue": "Ålesund kirke",
-   "address": "Kirkegata 2, 6004 Ålesund",
-   "cat": "konsert",
-   "price": "200 kr",
-   "priceMin": 200,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Orgelkonsert med verk av Buxtehude, Bach og Sverre Eftestøl. Student/barn gratis. Dørene åpner 18:30. Kilde: Bypatrioten.",
-   "url": "https://kyrkja.alesund.no/",
-   "addedAt": "2026-11-01T21:47:04Z",
-   "last": "2026-11-08"
-  },
-  {
-   "id": "parken-49587-parken-kulturhus",
-   "date": "2026-11-08",
-   "time": "15:00",
-   "title": "Sans – Piero Issa og Ole Petter Knarvik",
-   "venue": "Parken kulturhus",
-   "address": "Parkgata 3B, 6003 Ålesund",
-   "cat": "barn",
-   "price": "Gratis",
-   "priceMin": 0,
-   "soldOut": false,
-   "shows": [
-    [
-     "2026-11-08T15:00",
-     "few"
-    ],
-    [
-     "2026-11-08T16:00",
-     ""
-    ]
-   ],
-   "statusSrc": "parken",
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/49587-sans/",
-   "moreShows": [
-    "2026-11-08T16:00"
-   ],
-   "addedAt": "2026-10-19T12:59:56Z",
-   "last": "2026-11-08"
-  },
-  {
-   "id": "susanne-sundfor-terminalen-byscene",
-   "date": "2026-11-08",
-   "time": "19:00",
-   "title": "Susanne Sundfør",
-   "venue": "Terminalen Byscene",
-   "address": "Keiser Wilhelms g. 6, 6003 Ålesund",
-   "cat": "konsert",
-   "price": "700 kr",
-   "priceMin": 700,
-   "soldOut": false,
-   "few": true,
-   "note": "Rabatt: DNB-kunde 560 kr.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/64656-susanne-sundfor-terminalen-byscene",
-   "addedAt": "2026-10-19T12:59:56Z",
-   "last": "2026-11-08"
-  },
-  {
-   "id": "viti-torader-i-nordvest-2026-sunnmore-museum",
-   "date": "2026-11-08",
-   "time": "12:00",
-   "title": "Torader i Nordvest",
-   "venue": "Sunnmøre museum",
-   "address": "Museumsvegen 12, 6015 Ålesund",
-   "cat": "happening",
-   "price": "Gratis",
-   "priceMin": 0,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.vitimusea.no/arrangement/torader-i-nordvest-2026",
-   "addedAt": "2026-10-29T11:55:20Z",
-   "last": "2026-11-08"
-  },
-  {
    "id": "parken-45760-parken-kulturhus",
    "date": "2026-11-10",
    "time": "19:00",
@@ -3539,6 +3456,23 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/68217-jul-pa-garden-kaninkos-og-julequiz",
    "addedAt": "2026-12-17T18:26:50Z",
+   "last": "2026-12-23"
+  },
+  {
+   "id": "juleverksted-bibliotek-22-des-2026",
+   "date": "2026-12-23",
+   "time": "12:00",
+   "title": "Juleverksted på Ålesund bibliotek",
+   "venue": "Ålesund bibliotek",
+   "address": "Keiser Wilhelms gate 16, 6003 Ålesund",
+   "cat": "barn",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Lag din egen julepynt eller en fin julegave, med høytlesning av en koselig julebok. Kl. 12–14 begge dager. Gratis og åpent for alle.",
+   "url": "https://alesundsbiblioteka.no/",
+   "addedAt": "2026-12-21T09:25:41Z",
    "last": "2026-12-23"
   }
  ]
