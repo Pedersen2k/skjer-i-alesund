@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-23T11:26:58Z",
+  "updatedAt": "2026-12-23T12:24:25Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -302,7 +302,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/a9db87d5-9885-4830-b245-bbb6e1544413",
+     "url": "",
      "club": false
     },
     {
@@ -646,13 +646,6 @@
      "screen": "1 isense",
      "tags": [],
      "url": "https://www.odeonkino.no/booking/kjop/254829ea-db57-4709-9717-436a7f3b3817",
-     "club": false
-    },
-    {
-     "start": "2027-01-02T20:00:00",
-     "screen": "4",
-     "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/65277dde-82e3-4bf4-bdc5-403543e77677",
      "club": false
     },
     {
@@ -2392,7 +2385,7 @@
     "Eventyr",
     "Komedie"
    ],
-   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/1b955467db590d7fe7ad7b3292e899ecd2810c14-1240x1754.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/243976379e338ba788023a01f0d27f4b85789743-1240x1754.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-25",
    "shows": [
     {
@@ -2859,6 +2852,28 @@
      "screen": "4",
      "tags": [],
      "url": "https://www.odeonkino.no/booking/kjop/bb3854d7-facc-4d52-9ef6-2e2ef0613a32",
+     "club": false
+    }
+   ]
+  },
+  {
+   "id": "EDI20261854",
+   "title": "King",
+   "age": 15,
+   "minutes": 198,
+   "genres": [
+    "Action",
+    "Bollywood",
+    "Thriller"
+   ],
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/51b3988dff29120dc69bd2b4d2004ec779f26220-1500x2122.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "premiere": "2026-12-24",
+   "shows": [
+    {
+     "start": "2027-01-02T20:00:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/d59f0df3-a3d3-4486-b2df-6e88e3dd107f",
      "club": false
     }
    ]
