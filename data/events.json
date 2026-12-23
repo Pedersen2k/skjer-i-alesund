@@ -259,7 +259,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-23T15:22:59Z",
+  "updatedAt": "2026-12-23T17:17:34Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -399,8 +399,7 @@
    "cat": "konsert",
    "price": "624 kr",
    "priceMin": 624,
-   "soldOut": false,
-   "few": true,
+   "soldOut": true,
    "note": "Dørene åpner 20.00. Rabatt: DNB-kunde 499 kr.",
    "uncertain": false,
    "url": "https://tikkio.com/events/65476-vassendgutane-terminalen-byscene",
