@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-22T21:26:23Z",
+  "updatedAt": "2026-12-23T01:28:54Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -202,16 +202,6 @@
    "premiere": "2026-12-04",
    "shows": [
     {
-     "start": "2026-12-22T10:45:00",
-     "screen": "3",
-     "tags": [
-      "Norsk tale",
-      "Utekstet"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-23T12:15:00",
      "screen": "Sal 6",
      "tags": [
@@ -248,93 +238,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/4a46c55c2b4c495333d79dea37b359541536dd53-1440x2057.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-16",
    "shows": [
-    {
-     "start": "2026-12-22T10:15:00",
-     "screen": "1 isense",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T13:15:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T14:00:00",
-     "screen": "1 isense",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T15:00:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T15:30:00",
-     "screen": "4",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T16:30:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T17:45:00",
-     "screen": "1 isense",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T18:15:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T19:00:00",
-     "screen": "4",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T19:45:00",
-     "screen": "Sal 2",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T21:00:00",
-     "screen": "1 isense",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-23T11:30:00",
      "screen": "1 isense",
@@ -1263,47 +1166,6 @@
    "premiere": "2026-12-16",
    "shows": [
     {
-     "start": "2026-12-22T13:45:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T17:00:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T17:30:00",
-     "screen": "3",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T20:15:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T20:45:00",
-     "screen": "3",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-23T11:45:00",
      "screen": "Sal 5",
      "tags": [
@@ -1648,16 +1510,6 @@
    "premiere": "2026-11-27",
    "shows": [
     {
-     "start": "2026-12-22T10:40:00",
-     "screen": "Sal 2",
-     "tags": [
-      "Norsk tale",
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-23T11:15:00",
      "screen": "3",
      "tags": [
@@ -1796,29 +1648,6 @@
    ]
   },
   {
-   "id": "SEM20240208",
-   "title": "Jul med Astrid Lindgren",
-   "age": 0,
-   "minutes": 52,
-   "genres": [
-    "Animasjon",
-    "Barnefilm"
-   ],
-   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/3c0a30103482e6e732ebcab32ff5bdcbd07a3cdd-1240x1754.png?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
-   "premiere": "2024-11-01",
-   "shows": [
-    {
-     "start": "2026-12-22T10:00:00",
-     "screen": "4",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    }
-   ]
-  },
-  {
    "id": "NOR20240691",
    "title": "Julenissens verksted",
    "age": 0,
@@ -1831,33 +1660,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/6709e48a4ac96bb7821de663e44feff52c689458-1190x1684.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-11-06",
    "shows": [
-    {
-     "start": "2026-12-22T11:30:00",
-     "screen": "4",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T13:30:00",
-     "screen": "4",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T15:15:00",
-     "screen": "3",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-23T11:00:00",
      "screen": "Sal 2",
@@ -2313,24 +2115,6 @@
    "premiere": "2026-11-18",
    "shows": [
     {
-     "start": "2026-12-22T10:15:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-22T11:30:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-23T19:15:00",
      "screen": "Sal 6",
      "tags": [
@@ -2506,15 +2290,6 @@
    "premiere": "2026-12-04",
    "shows": [
     {
-     "start": "2026-12-22T21:30:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2026-12-23T20:30:00",
      "screen": "3",
      "tags": [],
@@ -2557,15 +2332,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/65622ce194232cf8a9c56925a49376d556318e2c-1500x2121.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-25",
    "shows": [
-    {
-     "start": "2026-12-22T13:00:00",
-     "screen": "3",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2026-12-25T10:30:00",
      "screen": "3",
