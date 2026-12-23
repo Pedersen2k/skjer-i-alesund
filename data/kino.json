@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-23T19:21:41Z",
+  "updatedAt": "2026-12-23T21:22:08Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -3252,7 +3252,7 @@
      "start": "2026-12-23T20:30:00",
      "screen": "3",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/11f6bccc-a4c1-4d1c-904a-8b890707cb2b",
+     "url": "",
      "club": false
     }
    ]
