@@ -251,7 +251,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-24T21:22:23Z",
+  "updatedAt": "2026-12-24T23:47:33Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -269,22 +269,6 @@
   ]
  },
  "events": [
-  {
-   "id": "apen-julefeiring-bystyresalen-2026",
-   "date": "2026-12-24",
-   "time": "16:30",
-   "title": "Åpen julefeiring i bystyresalen",
-   "venue": "Ålesund rådhus",
-   "address": "Keiser Wilhelms gate 11, 6003 Ålesund",
-   "cat": "happening",
-   "price": "Gratis",
-   "priceMin": 0,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Julaften for alle som vil feire i fellesskap: middag og dessert, musikk og gang rundt juletreet. Dørene åpner 16.30, kvelden slutter kl. 20. Gratis og åpent for alle, men påmelding trengs. Maten lages av Norske Kokkers Landsforening Møre & Romsdal.",
-   "url": "https://alesund.kommune.no/aktuelt/siste-nytt/inviterer-til-apen-julefeiring-i-bystyresalen.76567.aspx",
-   "addedAt": "2026-12-21T09:25:41Z"
-  },
   {
    "id": "flyt-bar-romjulsfest-alesund-ms-bruvik",
    "date": "2026-12-26",
