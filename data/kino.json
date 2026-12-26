@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-26T11:25:42Z",
+  "updatedAt": "2026-12-26T13:22:00Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -273,7 +273,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/5232d810-dbbf-4a9f-9c8c-bb0af284af0e",
+     "url": "",
      "club": false
     },
     {
@@ -722,7 +722,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/e669ac90-448c-49c0-b6f7-557f425216a1",
+     "url": "",
      "club": false
     },
     {
@@ -731,7 +731,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/ce80bd71-96f4-434b-91ff-8271bc80c43c",
+     "url": "",
      "club": false
     },
     {
@@ -2810,7 +2810,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/ff510010-b2f0-444e-bbf3-d8f205112896",
+     "url": "",
      "club": false
     },
     {
