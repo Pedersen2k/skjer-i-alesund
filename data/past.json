@@ -3525,6 +3525,23 @@
    "url": "https://tikkio.com/events/66898-romjulsdans-med-steinar-engelbrektson-og-sissel-lunde-sundby",
    "addedAt": "2026-10-19T12:59:56Z",
    "last": "2026-12-26"
+  },
+  {
+   "id": "vassendgutane-terminalen-byscene",
+   "date": "2026-12-27",
+   "time": "21:00",
+   "title": "Vassendgutane",
+   "venue": "Terminalen Byscene",
+   "address": "Keiser Wilhelms g. 6, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "624 kr",
+   "priceMin": 624,
+   "soldOut": true,
+   "note": "Dørene åpner 20.00. Rabatt: DNB-kunde 499 kr.",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/65476-vassendgutane-terminalen-byscene",
+   "addedAt": "2026-10-19T12:59:56Z",
+   "last": "2026-12-27"
   }
  ]
 }
