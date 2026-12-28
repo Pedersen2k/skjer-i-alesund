@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-28T05:26:13Z",
+  "updatedAt": "2026-12-28T07:21:32Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -581,7 +581,10 @@
    "title": "Bukkene Bruse drar til Syden",
    "age": 0,
    "minutes": 78,
-   "genres": [],
+   "genres": [
+    "Animasjon",
+    "Barnefilm"
+   ],
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/520d57ed9130d59b310f0df72c8889ed43293466-1240x1754.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-25",
    "shows": [
