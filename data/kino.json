@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-28T14:22:59Z",
+  "updatedAt": "2026-12-28T17:21:45Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -240,7 +240,7 @@
      "start": "2026-12-28T18:00:00",
      "screen": "1 isense",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/cf7600c9-29b4-4f51-892f-c69fd369ae86",
+     "url": "",
      "club": false
     },
     {
@@ -578,7 +578,7 @@
     "Animasjon",
     "Barnefilm"
    ],
-   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/520d57ed9130d59b310f0df72c8889ed43293466-1240x1754.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
+   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/7162d2e6c3b33f805db231be4e2e28a2c8e47d1b-1240x1754.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-25",
    "shows": [
     {
@@ -641,7 +641,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/ef06cbec-3d5a-4d3a-89d9-fd0878a511de",
+     "url": "",
      "club": false
     },
     {
@@ -1117,7 +1117,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/415b4e82-876b-418e-a76d-7efee3a1fbd3",
+     "url": "",
      "club": false
     },
     {
@@ -1126,7 +1126,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/9c80eeb0-a405-45f1-8b3e-52a1c56d1422",
+     "url": "",
      "club": false
     },
     {
@@ -1680,14 +1680,14 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/05c0fe66-09e8-4f6c-9ac2-38dff92b1b6c",
+     "url": "",
      "club": false
     },
     {
      "start": "2026-12-28T17:00:00",
      "screen": "4",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/085e4551-51b8-4e5e-815a-db2d02a24815",
+     "url": "",
      "club": false
     },
     {
@@ -2170,7 +2170,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/89ec5dd2-8542-4e01-880b-ec8b08e31942",
+     "url": "",
      "club": false
     },
     {
@@ -2414,7 +2414,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/80b7c64b-e27b-49c8-b160-25634df90029",
+     "url": "",
      "club": false
     },
     {
