@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-28T11:26:47Z",
+  "updatedAt": "2026-12-28T13:21:13Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -34,7 +34,7 @@
       "Norsk tale",
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/1298c370-6952-454d-8321-2cb9b2f7196d",
+     "url": "",
      "club": false
     },
     {
@@ -233,7 +233,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/1c0d45f0-b6c4-41d3-bd2a-a54131306a82",
+     "url": "",
      "club": false
     },
     {
@@ -447,13 +447,6 @@
      "club": false
     },
     {
-     "start": "2027-01-03T19:00:00",
-     "screen": "4",
-     "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/01978e55-6d0c-4ffc-879f-8bbc1f8c8265",
-     "club": false
-    },
-    {
      "start": "2027-01-03T20:15:00",
      "screen": "Sal 2",
      "tags": [
@@ -621,7 +614,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/f50e3485-53e0-4039-bdb7-fae15109c8f1",
+     "url": "",
      "club": false
     },
     {
@@ -630,7 +623,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/0ba285da-74d6-4832-a409-56e4fd75d066",
+     "url": "",
      "club": false
     },
     {
@@ -1281,6 +1274,13 @@
      "club": false
     },
     {
+     "start": "2027-01-03T19:00:00",
+     "screen": "4",
+     "tags": [],
+     "url": "https://www.odeonkino.no/booking/kjop/82082e1a-e78a-40ab-9fa7-d11085a6b388",
+     "club": false
+    },
+    {
      "start": "2027-01-03T20:30:00",
      "screen": "1 isense",
      "tags": [
@@ -1411,6 +1411,24 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/1dda3fb860177d20dad2a0371b185465d93fe17f-1500x2143.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-25",
    "shows": [
+    {
+     "start": "2027-01-02T19:15:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/361b419b-5574-49fc-bcc6-476abf5e177a",
+     "club": false
+    },
+    {
+     "start": "2027-01-03T18:00:00",
+     "screen": "Sal 6",
+     "tags": [
+      "LUXE"
+     ],
+     "url": "https://www.odeonkino.no/booking/kjop/a30c79d3-49a1-4118-a7fe-61ab3aecde5e",
+     "club": false
+    },
     {
      "start": "2027-01-05T12:00:00",
      "screen": "Sal 5",
@@ -1588,12 +1606,12 @@
      "club": true
     },
     {
-     "start": "2027-01-03T18:00:00",
+     "start": "2027-01-03T20:15:00",
      "screen": "Sal 6",
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/5ea0739d-803f-4420-ba2d-902478a968f2",
+     "url": "https://www.odeonkino.no/booking/kjop/9d862c50-79e4-4b8d-a1e9-86f0f52bd20a",
      "club": true
     },
     {
@@ -1653,7 +1671,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/c3624b82-369a-414a-8480-c33fc74ef12a",
+     "url": "",
      "club": false
     },
     {
@@ -2378,7 +2396,7 @@
      "tags": [
       "Norsk tale"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/85323620-1e35-4b93-a08e-44289354fa8e",
+     "url": "",
      "club": false
     },
     {
@@ -2706,15 +2724,6 @@
      "club": false
     },
     {
-     "start": "2027-01-02T19:00:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "https://www.odeonkino.no/booking/kjop/9e3fb18c-95af-4e21-a589-89604b261480",
-     "club": false
-    },
-    {
      "start": "2027-01-07T12:00:00",
      "screen": "Sal 6",
      "tags": [
@@ -2753,15 +2762,6 @@
       "LUXE"
      ],
      "url": "https://www.odeonkino.no/booking/kjop/e328b878-86d9-49e1-b73c-1312926903c0",
-     "club": true
-    },
-    {
-     "start": "2027-01-03T20:50:00",
-     "screen": "Sal 6",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "https://www.odeonkino.no/booking/kjop/f3012689-ef15-456d-b07f-488bcfaf0e64",
      "club": true
     },
     {
@@ -2850,7 +2850,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/b43c5289-f234-4b87-b931-5150f94b8089",
+     "url": "https://www.odeonkino.no/booking/kjop/343fbdf6-86ee-40a7-b06e-8de89093a545",
      "club": false
     },
     {
