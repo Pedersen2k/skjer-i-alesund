@@ -1,10 +1,6 @@
 {
  "meta": {
   "gone": {
-   "pepperkakeverksted-med-racoon-sunnmorsposten": [
-    "2026-11-19T14:26:48Z",
-    "2026-11-29T15:17:23Z"
-   ],
    "viti-foredrag-spor-etter-dei-foerste-sunnmoeringane-sunnmore": [
     "2026-11-10T14:26:19Z",
     "2026-11-29T17:17:22Z"
@@ -259,9 +255,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-29T13:32:59Z",
+  "updatedAt": "2026-12-29T15:17:50Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 1,
+  "lastAdded": 0,
   "sources": [
    "aafk",
    "dampsentralen",
