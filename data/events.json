@@ -259,9 +259,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-29T13:17:57Z",
+  "updatedAt": "2026-12-29T13:32:59Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -1456,6 +1456,22 @@
     "2027-02-06T21:00"
    ],
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "kanskje-det-blir-oss-singelhelg-2027",
+   "date": "2027-02-06",
+   "time": "15:00",
+   "title": "Kanskje det blir oss – helg for single",
+   "venue": "Quality Hotel Waterfront",
+   "address": "Nedre Strandgate 25–27, 6004 Ålesund",
+   "cat": "happening",
+   "price": "5 250 kr",
+   "priceMin": 5250,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Fra lørdag kl. 15 til søndag kl. 12. Felles aktiviteter, én overnatting og alle måltider er inkludert. 15 plasser for kvinner og 15 for menn. Påmeldingen stenger fredag 22. januar kl. 04.00.",
+   "url": "https://event.checkin.no/234328",
+   "addedAt": "2026-12-29T13:32:59Z"
   },
   {
    "id": "parken-51678-parken-kulturhus",
