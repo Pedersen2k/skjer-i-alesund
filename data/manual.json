@@ -1798,5 +1798,20 @@
     "uncertain": false,
     "note": "45 minutter. Barnas litteraturfestival. Del av Ålesund litteraturfestival.",
     "url": "https://www.alesundlitteraturfestival.no/program2027"
+  },
+  {
+    "id": "kanskje-det-blir-oss-singelhelg-2027",
+    "date": "2027-02-06",
+    "time": "15:00",
+    "title": "Kanskje det blir oss – helg for single",
+    "venue": "Quality Hotel Waterfront",
+    "address": "Nedre Strandgate 25–27, 6004 Ålesund",
+    "cat": "happening",
+    "price": "5 250 kr",
+    "priceMin": 5250,
+    "soldOut": false,
+    "uncertain": false,
+    "note": "Fra lørdag kl. 15 til søndag kl. 12. Felles aktiviteter, én overnatting og alle måltider er inkludert. 15 plasser for kvinner og 15 for menn. Påmeldingen stenger fredag 22. januar kl. 04.00.",
+    "url": "https://event.checkin.no/234328"
   }
 ]
