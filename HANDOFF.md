@@ -47,6 +47,8 @@ Kort oversikt. All detaljert historikk (beslutninger, forslag som ikke ble valgt
 10. Sjekk GoatCounter om noen uker: `nytt/fane`, `lagre/*`, `delt/*`, `sok/*`, `side/*`.
 11. **Flimmer** (stearinlys-maskot, eierens beslutning 27. nov.): en ny reel hver adventssøndag (6., 13., 20. des.), laget med `docs/advent-forslag/reel.py` (+ `lag.py` for karusell). 29. nov. = første lys; 6. des. tenner Flimmer lys nummer to osv. Første sett (karusell, reel, historie) ligger i `docs/advent-forslag/`. Bildene postes manuelt av eieren.
 
+12. **Bypatrioten-gjennomgang i januar 2027** (eierens beslutning 30. nov.): Bypatrioten sjekkes daglig (julesjekken) ut året. I januar: gå gjennom hvor ofte og hvordan vi leser Bypatrioten, og bestem om det skal reduseres (f.eks. én gang i uka). Notatene nevner ikke Bypatrioten (se CLAUDE.md).
+
 ## Gotchas
 - Miljøet blokkerer trolig den live siden; test lokalt: `python3 scripts/sync.py`, `python3 scripts/pages.py`, `python3 -m http.server -d _site`. En full `sync.py` kan henge i 10+ minutter: for å teste manuelle arrangementer, legg dem i en midlertidig `events.json`, bygg med `pages.py`, og `git checkout data/events.json` (aldri commit den).
 - Boten committer ofte: `git pull` før `git push`. Etter squash-merge: merge `origin/main` inn i branchen (force-push nektes). HANDOFF-endringer når `main` bare via PR.
