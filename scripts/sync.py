@@ -17,6 +17,7 @@ import sys
 import time
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -67,6 +68,7 @@ VENUE_NAMES = {"Terminalen": "Terminalen Byscene", "Spjelkavik kyrkje": "Spjelka
 # Samme sted skrevet ulikt i ulike kilder. Slås sammen helt til slutt (uansett store/små bokstaver), etter at id-ene
 # er laget, så arrangementssidene beholder adressen. Venstre side: skrivemåte i små bokstaver; høyre: navnet som vises.
 SAME_VENUE = {
+    "fabrikken kulturscene": "Fabrikken Kulturscene",
     "spjelkavik kyrkje": "Spjelkavik kirke", "spjelkavik kirke": "Spjelkavik kirke",
     "langevåg kirke": "Langevåg kyrkje", "langevåg kyrkje": "Langevåg kyrkje",
     "borgund kirke": "Borgund kirke", "borgund kyrkje": "Borgund kirke",
@@ -1176,7 +1178,78 @@ def merge_tikkio(events, others):
     return kept
 
 
-def update_renamed(old_events, new_events, today):
+def title_words(e):
+    """Ordene i tittelen som skiller arrangementet fra andre: uten årstall («Julejazz 26»), «utsolgt», «få plasser igjen», «Part 1: 13.00-16.00» o.l."""
+    t = re.sub(r"\(?\b(part|del)\s*\d.*?(\)|$)", " ", e["title"], flags=re.I)
+    t = re.sub(r"\b(utsolgt|få (plasser|billetter) igjen|ekstra(konsert|show|forestilling))\b", " ", t, flags=re.I)
+    year = e["date"][:4]
+    return {w for w in slug(t).split("-") if w not in (year, year[2:], "")}
+
+
+def occurrences(e):
+    """Alle forestillinger som (dato, klokkeslett); tomt klokkeslett når det ikke er oppgitt."""
+    return [(e["date"], e.get("time") or "")] + [(m[:10], m[11:16]) for m in e.get("moreShows", [])]
+
+
+def near(a, b):
+    """Samme dag og høyst en time fra hverandre (dørtid mot konsertstart), eller uten klokkeslett hos en av dem."""
+    if a[0] != b[0]:
+        return False
+    if not (a[1] and b[1]):
+        return True
+    mins = [int(t[:2]) * 60 + int(t[3:]) for t in (a[1], b[1])]
+    return abs(mins[0] - mins[1]) <= 60
+
+
+def merge_twins(events, manual_ids):
+    """Samme arrangement fra to kilder med litt ulik tittel («JULEJAZZ» hos Fabrikken, «Julejazz 26» på Tikkio) skal stå én gang.
+    Slås sammen når sted og tid stemmer og titlene har de samme ordene, eller den ene tittelen er en del av den andre.
+    Håndskrevet vinner, så den med pris, så den første i lista (Tikkio). Like titler på samme nettsted er egne forestillinger
+    og røres ikke. Gir (arrangementer, {borte id: id som ble beholdt}, [par som ligner, men ikke er sikre])."""
+    by_id = {}
+    for e in events:  # en kilde som ikke svarer, gir forrige versjon, som også kan ligge i manual.json: samme id bare én gang
+        if e["id"] not in by_id or e["id"] in manual_ids:
+            by_id[e["id"]] = e
+    ranked = sorted(by_id.values(), key=lambda e: (e["id"] not in manual_ids, e.get("priceMin") is None, -len(occurrences(e))))
+    host = lambda e: urllib.parse.urlparse(e.get("url") or "").netloc.removeprefix("www.")
+    kept, twins, maybe = [], {}, []
+    for e in ranked:
+        words, occ = title_words(e), occurrences(e)
+        for k in kept:
+            if host(e) == host(k) and e.get("url") != k.get("url"):
+                continue
+            kw, kocc = title_words(k), occurrences(k)
+            common = words & kw
+            if not common or not any(near(a, b) for a in occ for b in kocc):
+                continue
+            same_place = e["venue"].casefold() == k["venue"].casefold()
+            timed = e.get("time") and k.get("time")
+            alike = words == kw or (timed and host(e) != host(k) and common in (words, kw) and any(len(w) > 3 for w in common))
+            covered = all(any(near(a, b) for b in kocc) for a in occ)
+            if same_place and alike and covered:
+                twins[e["id"]] = k["id"]
+                if not k.get("price") and e.get("price"):
+                    k["price"], k["priceMin"] = e["price"], e.get("priceMin")
+                if e.get("soldOut") and len(kocc) == len(occ) == 1:
+                    k["soldOut"] = True
+                k["address"] = k.get("address") or e.get("address", "")
+                times = {t for d, t in kocc if d == e["date"]}
+                doors = re.search(r"Dørene åpner (?:kl\. )?(\d\d)[.:](\d\d)", k.get("note", ""))
+                if not k.get("time") and e.get("time") and e["date"] == k["date"]:
+                    k["time"] = e["time"]
+                elif e.get("time") and e["time"] not in times and not (doors and ":".join(doors.groups()) == e["time"]):
+                    k["uncertain"] = True
+                    k["note"] = (k.get("note", "") + f" Kildene er uenige om klokkeslettet: {k['time']} og {e['time']}. Sjekk hos arrangøren.").strip()
+                break
+            if host(e) != host(k) and (alike and (same_place or words == kw and any(len(w) > 4 for w in words)) or same_place and timed and any(len(w) > 4 for w in common)):
+                maybe.append((e, k))
+        else:
+            kept.append(e)
+    keep = {id(e) for e in kept}
+    return [e for e in by_id.values() if id(e) in keep], twins, maybe
+
+
+def update_renamed(old_events, new_events, today, twins=None):
     """Når en arrangør endrer tittelen, får arrangementet ny id og ny adresse (arrangement/<id>/). Gamle id-er huskes i
     data/renamed.json (gammel id -> ny id), så pages.py kan sende folk og Google videre fra den gamle adressen. Arrangementet
     kjennes igjen på samme lenke og dato (som «addedAt» i main()). Glemmes PAST_DAYS dager etter siste dato, som past.json."""
@@ -1191,6 +1264,12 @@ def update_renamed(old_events, new_events, today):
         hits = by_key.get((url_key(e.get("url")), e["date"]), []) if e.get("url") else []
         if e["id"] not in ids and len(hits) == 1 and hits[0]["id"] != e["id"]:
             renamed[e["id"]] = {"to": hits[0]["id"], "last": last_date(hits[0])}
+    # Dobbeltgjengere som er slått sammen (merge_twins): den gamle siden sender videre til den som ble beholdt
+    new = {e["id"]: e for e in new_events}
+    for e in old_events:
+        to = (twins or {}).get(e["id"])
+        if to in new:
+            renamed[e["id"]] = {"to": to, "last": last_date(new[to])}
     # Bytter den nye tittelen igjen, skal også de eldste adressene peke på den nyeste
     for _ in range(5):
         for old_id, r in renamed.items():
@@ -1312,6 +1391,13 @@ def main():
 
     for e in events:
         e["venue"] = SAME_VENUE.get(e["venue"].casefold(), e["venue"])
+    events, twins, maybe = merge_twins(events, {e["id"] for e in manual})
+    for gone_id, kept_id in twins.items():
+        print(f"Slått sammen: {gone_id} -> {kept_id}", file=sys.stderr)
+    pairs = [f"{a['title']} og {b['title']} ({a['venue']}, {a['date']})" for a, b in maybe
+             if first_seen and not (a["id"] in first_seen and b["id"] in first_seen)]
+    if pairs:
+        warn("Mulige doble arrangementer (rett tittelen på det ene i data/overrides.json hvis de er det samme): " + "; ".join(pairs))
 
     # Ikke alle Tikkio-arrangementer har adresse; bruk den fra et annet arrangement på samme scene
     known = {e["venue"]: e["address"] for e in events if e.get("address")}
@@ -1393,8 +1479,8 @@ def main():
     if before >= 20 and len(events) < before * 0.6:
         warn(f"Antall arrangementer falt fra {before} til {len(events)}. Sjekk om Tikkio eller Parken har endret sidene sine.")
     old_path.write_text(json.dumps({"meta": meta, "events": events}, ensure_ascii=False, indent=1) + "\n")
-    update_past(old["events"], events, datetime.datetime.now(TZ).date())
-    update_renamed(old["events"], events, datetime.datetime.now(TZ).date())
+    update_past([e for e in old["events"] if e["id"] not in twins], events, datetime.datetime.now(TZ).date())
+    update_renamed(old["events"], events, datetime.datetime.now(TZ).date(), twins)
     print(f"{len(events)} arrangementer, {meta['lastAdded']} nye")
 
 
