@@ -72,11 +72,19 @@ SAME_VENUE = {
     "borgund kirke": "Borgund kirke", "borgund kyrkje": "Borgund kirke",
 }
 # Kurs, medlemskap og ungdomsforestillinger som ikke hører hjemme i kalenderen
-SKIP = re.compile(r"medlemsskap|gruppe, høst|day pass|cowork|festivalpass|SPIRE|foredrag|påmelding|^FUND$|^test ?arrangement$|^årskort\b", re.I)
+SKIP = re.compile(r"medlemsskap|gruppe, høst|day pass|cowork|festivalpass|SPIRE(?!fest)|foredrag|påmelding|^FUND$|^test ?arrangement$|^årskort\b", re.I)
 # Steder rundt Ålesund: Tikkio-arrangementer som siles bort, men nevner et av dem eller mangler sted, gir varsel
 NEAR_ALESUND = re.compile(r"Ålesund|Aalesund|Spjelkavik|Moa\b|Borgund|Vigra|Giske|Hessa|Valderøy|Ellingsøy|Nørvasundet|Volsdalen", re.I)
+# Nabosteder eieren vil ha med fast: Tikkio-arrangementer her tas med automatisk, med stedet i notatet
+NEAR_TOWNS = re.compile(r"\b(Langevåg|Eidsnes|Fiskarstrand|Mauseidvåg|Solavågen|Skodje|Tennfjord|Vatne|Ørskog|Sjøholt|"
+                        r"Giske|Valderøya?|Vigra|Roald|Godøya?|Alnes|Ellingsøya?|Spjelkavik)\b", re.I)
+SULA = ("langevåg", "eidsnes", "fiskarstrand", "mauseidvåg", "solavågen")
+GISKE = ("giske", "valderøy", "valderøya", "vigra", "roald", "godøy", "godøya", "alnes")
 UNSURE = []  # (url, tekst) fra siste fetch_tikkio()
 PARKEN_FAILED = set()  # Parken-sider som ikke svarte i siste fetch_parken()
+# Konserter Parken selger billetter til, men som holdes et annet sted («Hvor:» på siden). Kirker kjennes igjen på navnet
+PARKEN_OTHER = {"sobra scene": (SOBRA_VENUE, SOBRA_ADDRESS), "forum galleri": (FORUM_VENUE, FORUM_ADDRESS),
+                "gomerhuset": ("Gomerhuset", "Skodje"), "ålesund kirke": ("Ålesund kirke", "Kirkegata 2, 6004 Ålesund")}
 # Billettyper som ikke er reelle priser
 NOISE = re.compile(r"ledsager|rullestol|gjest|faktura|flyttet|uttak|copy|gratisbillett", re.I)
 REGULAR = re.compile(r"ordin|^billett$|^standard|^voksen|^kinobillett|^parkett", re.I)
@@ -147,7 +155,10 @@ def fetch_tikkio():
             offer = it.get("offers") or {}
             offer = offer[0] if isinstance(offer, list) else offer
             url = offer.get("url") or ""
+            near = None
             if not (in_alesund or any(v in venue for v in ALESUND_VENUES)):
+                near = NEAR_TOWNS.search(" ".join([city, addr.get("streetAddress") or "", venue]))
+            if not (in_alesund or near or any(v in venue for v in ALESUND_VENUES)):
                 where = " ".join([venue, city, addr.get("streetAddress") or ""]).strip()
                 if start.date() >= today and not SKIP.search(name) and (
                         NEAR_ALESUND.search(where) or not (city or addr.get("streetAddress"))):
@@ -164,6 +175,10 @@ def fetch_tikkio():
             if prog and prog[0] == start.replace(tzinfo=None) and prog[1] > prog[0]:
                 info["note"] = f"Dørene åpner {start:%H.%M}."
                 start = prog[1].replace(tzinfo=TZ)
+            if near:
+                town = near.group(1).capitalize()
+                area = " (Sula)" if town.lower() in SULA else " (Giske)" if town.lower() in GISKE and town != "Giske" else ""
+                info["note"] = " ".join(x for x in (info.get("note"), f"{'På' if town.lower() in ('vigra', 'godøy', 'godøya', 'valderøy', 'valderøya', 'giske') else 'I'} {town}{area}.") if x)
             raw.append({"name": name, "venue": venue, "start": start,
                         "address": clean_address(addr.get("streetAddress"), venue),
                         "url": url, **info})
@@ -285,6 +300,15 @@ def parse_parken(page, today):
     return title, shows, price
 
 
+def parken_place(page):
+    """(sted, adresse) når «Hvor:» på Parken-siden er et sted utenfor huset (kirke, Sobra, Gomerhuset …), ellers None."""
+    m = re.search(r"\bHvor:\s*([^\n]+)", page_text(page))
+    where = m.group(1).strip() if m else ""
+    if where.lower() in PARKEN_OTHER:
+        return PARKEN_OTHER[where.lower()]
+    return (where, "") if re.search(r"\b\w*(?:kirke|kyrkje|kapell)\b", where, re.I) else None
+
+
 def fetch_parken():
     try:
         listing = get(PARKEN + "/program/")
@@ -324,6 +348,7 @@ def fetch_parken():
             continue
         title, shows, price = parse_parken(page, today)
         genre = parken_genre(page)
+        place = parken_place(page)
         if not title or not shows or SKIP.search(title):
             continue
         for start, st in shows:
@@ -331,6 +356,7 @@ def fetch_parken():
                 continue
             raw.append({"name": title, "venue": PARKEN_VENUE, "address": PARKEN_ADDRESS, "start": start, "url": url,
                         "tickets": [], "price": price, "soldOut": st == "sold", "few": st == "few", "src": "parken", "genre": genre, "group": "parken-" + pid,
+                        **({"at": place} if place else {}),
                         "noTime": start.hour == 0 and start.minute == 0})  # dato uten klokkeslett
     print(f"Parken: {len(urls)} lenker, {len(raw)} forestillinger", file=sys.stderr)
     return raw
@@ -979,12 +1005,12 @@ def build_events(raw, overrides):
         if o.get("discountNote", True):
             notes.append(disc)
         explicit = o.get("cat") or first.get("cat")
-        rule = None if explicit else cat_rule(first["title"])
+        rule = None if explicit else cat_rule(first["title"]) or parken_show(first.get("genre", ""))
         cat = explicit or rule or "konsert"
         chk = None
         if not explicit:
             want = genre_cats(first.get("genre", ""))
-            if want and cat not in want:
+            if want and cat not in want and not parken_show(first.get("genre", "")):
                 chk = f"Parken oppgir «{first['genre']}», men kategorien er {cat}"
             elif rule is None and not want:
                 chk = f"ingen regel traff tittelen, gjettet {cat}"
@@ -1007,8 +1033,8 @@ def build_events(raw, overrides):
             "time": ov_time,
             "title": o.get("title") or first["title"],
             # «venue»/«address» i en overstyring retter stedet når kilden oppgir feil sted (id-en beholder kildens sted)
-            "venue": o.get("venue") or venue,
-            "address": o.get("address", first.get("address", "")),
+            "venue": o.get("venue") or (first["at"][0] if first.get("at") else venue),
+            "address": o.get("address", first["at"][1] if first.get("at") else first.get("address", "")),
             "cat": cat,
             **({"_chk": chk} if chk else {}),
             "price": price, "priceMin": price_min,
@@ -1060,6 +1086,12 @@ GENRE_CAT = {"humor": "standup", "komedie": "standup", "foredrag": "happening", 
 
 def genre_cats(genre):
     return {GENRE_CAT[g.strip().lower()] for g in genre.split(",") if g.strip().lower() in GENRE_CAT}
+
+
+def parken_show(genre):
+    """Dans, teater og foredrag hos Parken er «show» (eierens ønske), ikke konsert. Bare når det ikke står andre sjangre."""
+    names = {g.strip().lower() for g in genre.split(",") if g.strip()}
+    return "show" if names and names <= {"dans", "teater", "foredrag"} else None
 
 
 def parken_genre(page):
@@ -1119,6 +1151,29 @@ def url_key(url):
     """Lenken uten det som endres med tittelen: Tikkio har tittelen i adressen («/events/66161-karpe-...»), men nummeret står fast."""
     m = re.match(r"https://tikkio\.com/events/(\d+)", url or "")
     return "tikkio:" + m.group(1) if m else (url or "")
+
+
+def merge_tikkio(events, others):
+    """Samme Tikkio-arrangement (lenke og dato) kan også stå i manual.json eller hos Devoldfabrikken. Den håndskrevne versjonen
+    vinner, men får pris og utsolgt-status fra Tikkio når den mangler. Gir Tikkio-listen uten dobbeltgjengerne."""
+    by_key = {}
+    for e in others:
+        if url_key(e.get("url")).startswith("tikkio:"):
+            by_key.setdefault((url_key(e["url"]), e["date"]), e)
+    kept = []
+    for e in events:
+        o = by_key.get((url_key(e["url"]), e["date"]))
+        if not o:
+            kept.append(e)
+            continue
+        if not o.get("price") and e["price"]:
+            o["price"], o["priceMin"] = e["price"], e["priceMin"]
+        # Et flerdagerspass er ikke én dag: statusen gjelder bare når det håndskrevne er hele arrangementet
+        if sum(url_key(x.get("url")) == url_key(e["url"]) for x in others) == 1:
+            o["soldOut"] = o.get("soldOut") or e["soldOut"]
+            if e.get("few") and not o["soldOut"]:
+                o["few"] = True
+    return kept
 
 
 def update_renamed(old_events, new_events, today):
@@ -1237,6 +1292,8 @@ def main():
         devold = [e for e in old["events"] if e["venue"] == DEVOLD_VENUE and e["date"] >= today]
     else:
         devold = build_events(devold_raw, overrides)
+    manual = [roll_forward(e) for e in manual]
+    events = merge_tikkio(events, manual + devold)
     # Samme arrangement kan ligge både på Tikkio og hos Parken; Tikkio har billettprisene
     seen = {(e["date"], norm_key(e["title"])) for e in events}
     events += [e for e in parken if (e["date"], norm_key(e["title"])) not in seen]
@@ -1251,7 +1308,7 @@ def main():
     events += [e for e in devold if (e["date"], norm_key(e["title"])) not in seen]
     # Manuelle Parken-arrangementer er reserve når Parken-siden (eller én av undersidene) ikke svarer
     parken_ids = {e["id"] for e in parken}
-    events += [e for e in map(roll_forward, manual) if e["date"] >= today and e["id"] not in parken_ids]
+    events += [e for e in manual if e["date"] >= today and e["id"] not in parken_ids]
 
     for e in events:
         e["venue"] = SAME_VENUE.get(e["venue"].casefold(), e["venue"])

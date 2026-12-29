@@ -490,5 +490,15 @@
   "jul-pa-garden-med-nissebesok-sondag-29-11-26-borgund-dyreklu": {
     "cat": "barn",
     "title": "Jul på gården med nissebesøk"
+  },
+  "parken-51630": {
+    "uncertain": true,
+    "note": "Parken oppgir 18. april, men symfoniorkesteret oppgir 18. mars på sin side. Sjekk hos Parken før du kjøper billett."
+  },
+  "parken-52914": {
+    "cat": "barn"
+  },
+  "parken-51292": {
+    "cat": "standup"
   }
 }
