@@ -243,7 +243,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-28T21:22:47Z",
+  "updatedAt": "2026-12-29T00:12:38Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -261,22 +261,6 @@
   ]
  },
  "events": [
-  {
-   "id": "julekonsert-for-suppebilen-2026",
-   "date": "2026-12-28",
-   "time": "19:00",
-   "title": "Julekonsert for Suppebilen",
-   "venue": "Terminalen Byscene",
-   "address": "Keiser Wilhelms gate 6, 6003 Ålesund",
-   "cat": "konsert",
-   "price": "Valgfritt beløp",
-   "priceMin": null,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Rusfri veldedighetskonsert med Robert Post, Egil Olsen, Rikke Lie og flere, André Ulveseter leder kvelden. Alle stiller uten honorar, og hver krone går til Suppebilen. Du velger selv beløp på Spleis.",
-   "url": "https://www.spleis.no/project/534146",
-   "addedAt": "2026-12-21T09:25:41Z"
-  },
   {
    "id": "julejazz-fabrikken-kulturscene",
    "date": "2026-12-29",
@@ -580,7 +564,7 @@
    "time": "19:00",
    "title": "Finale Musikkprisen 2026",
    "venue": "Terminalen Byscene",
-   "address": "Keiser Wilhelms gate 6, 6003 Ålesund",
+   "address": "Keiser Wilhelms g. 6, 6003 Ålesund",
    "cat": "konsert",
    "price": "150 kr",
    "priceMin": 150,
