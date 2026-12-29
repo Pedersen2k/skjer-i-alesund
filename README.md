@@ -20,6 +20,8 @@ Konserter, standup, show og happenings i Ålesund, samlet på ett sted, med bill
 
 `jul-i-alesund/` (bygget av `jul_page()` i `scripts/pages.py`) er en sesongside med adventskalender og liste. Julearrangementer finnes automatisk: ord i tittel eller notat som begynner på jul, advent, nøtteknekk, lucia, romjul, nisse eller tomte. Rett opp med `data/jul.json` (`include` og `exclude` med arrangement-id). Julekortet på forsiden vises av JavaScript bare fra 1. november til 26. desember (legg til `?jul=1` i adressen for å se det utenom sesongen), og «Jul i Ålesund» kommer i snarveiene fra 1. november.
 
+Fra januar til september er jula borte fra forsiden og menyene. Julesidene blir stående på samme adresse med en kort tekst om at programmet kommer til høsten, det som alt er lagt ut, og det som skjer nå.
+
 ## Julebord
 
 Kategorien `julebord` er for julebord som alle kan bestille (ikke selskapslokaler for store grupper). Den vises på forsiden bare når programmet har julebord, og har egen side `julebord/`. Tittel med «julebord», «julebuffet» eller «julegilde» blir julebord automatisk. Julebord på hoteller og båter uten billettside ligger i `data/manual.json` med lenke til kilden. Julemenyer på restaurant uten faste datoer står i `data/julebord.json` og vises i en egen boks på `julebord/`. Sjekk begge hver høst.
@@ -79,6 +81,8 @@ Hver arrangementsside får sitt eget forhåndsbilde (1200 × 630, `arrangement/<
 - **Arrangementer som ikke ligger på Tikkio eller hos Parken**: legg dem til i `data/manual.json`.
 - **Parken-arrangementer i `manual.json`** (id `parken-<nr>-parken-kulturhus`, der nummeret står i Parken-lenken) brukes bare som reserve når Parken-siden ikke svarer. Når henteren får tak i arrangementet, vinner den.
 - **Rette kategori, tittel, klokkeslett eller notat**: legg inn en overstyring i `data/overrides.json`. Nøkkelen er den normaliserte tittelen (små bokstaver, bindestrek i stedet for mellomrom). For Parken kan du også bruke `parken-<nr>` når to arrangementer har samme tittel, for eksempel Ålesund symfoniorkester.
+
+- **Egen omtale av en konsert eller festival**: legg inn arrangement-id og en kort tekst i `data/omtaler.json`. Den vises på arrangementssiden og under «Store konserter og festivaler» på `konserter-<år>/`. Bruk egne ord og bare det arrangøren selv oppgir.
 
 Kategorier: `konsert`, `standup`, `show`, `barn`, `klubb`, `happening`, `quiz`, `julebord`, `sport`.
 

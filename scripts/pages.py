@@ -45,8 +45,10 @@ CAT_TEXT = {
     "sport": "Hjemmekamper for Aalesunds FK på Color Line Stadion, for både herrer og damer, med avspark og lenke til billetter.",
 }
 MONTH_PAGES = {}
+OMTALER = {}  # arrangement-id -> egen omtale, fra data/omtaler.json (settes i main())
 YEAR_PAGES = {}  # «Konserter 2027» → konserter-2027/ (settes i main(), år etter i år med minst KONSERT_YEAR_MIN konserter)
 KONSERT_YEAR_MIN = 5
+JUL_SEASON = False  # settes i main(): oktober–desember. Ellers er julen borte fra forsiden og menyene, og julesidene er hvilesider
 JUL_NAV = False  # settes i main(): Jul i Ålesund vises i snarveiene fra 1. november
 
 WD = ["mandag", "tirsdag", "onsdag", "torsdag", "fredag", "lørdag", "søndag"]
@@ -655,6 +657,8 @@ JULEMENY_TYPES = ["Ribbe og pinnekjøtt", "Lutefisk", "Flere retter", "À la car
 
 
 def julemeny_items():
+    if not JUL_SEASON:  # menyene i data/julebord.json gjelder forrige jul helt til høsten
+        return []
     f = ROOT / "data" / "julebord.json"
     return json.loads(f.read_text()).get("julemeny", []) if f.exists() else []
 
@@ -819,17 +823,57 @@ def jul_theme_events(events, today, cfg):
         if pick is None:
             evs = occurrences([e for e in events if e["cat"] not in SEPARATE], datetime.date(today.year, 12, 26), datetime.date(today.year + 1, 1, 1))
         else:
-            evs = [e for e in events if pick(e, is_jul(e, cfg))]
-        if len(evs) >= JUL_THEME_MIN:
+            evs = [e for e in events if e["date"][:4] == str(today.year) and pick(e, is_jul(e, cfg))]
+        if len(evs) >= (1 if today.month == 12 else JUL_THEME_MIN):  # i desember blir siden stående til det siste er over
             out[path] = (h1, about, evs)
     return out
 
 
 def jul_links(up, current, themes):
     """«Mer jul i Ålesund»: lenker mellom julesiden, julebordsiden og temasidene."""
-    items = [("jul-i-alesund/", "Jul i Ålesund"), ("julebord/", "Julebord")] + ([(JULEMENY_PATH, "Julemeny")] if julemeny_items() else []) + [(p, h1.replace(" i Ålesund", "")) for p, (h1, _, _) in themes.items()]
+    items = [("jul-i-alesund/", "Jul i Ålesund"), ("julebord/", "Julebord")] + ([(JULEMENY_PATH, "Julemeny")] if julemeny_items() else []) + [(p, h1.replace(" i Ålesund", "")) for p, h1, _, _ in JUL_THEMES]
     return '<nav class="more julx"><h2>Mer jul i Ålesund</h2><div class="row">' + "".join(
         f'<a class="chip" href="{up}{p}"{" aria-current=\"page\"" if p == current else ""}>{escape(l)}</a>' for p, l in items) + "</div></nav>"
+
+
+JUL_REST_ABOUT = "Julekonserter, juleshow, julemarked og familiearrangementer i Ålesund, samlet på ett sted med datoer og billettpriser."
+
+
+def jul_rest_page(path, h1, about, announced, events, today, cats_present):
+    """Hvileside: samme adresse hele året, så siden ikke starter på nytt i Google hver høst. Kort tekst, det som eventuelt
+    alt er lagt ut for neste jul, og det som skjer nå. Ikke i menyene (se JUL_SEASON). Returnerer (tittel, beskrivelse, innhold)."""
+    year = today.year + (1 if today.month == 12 else 0)
+    now = [e for e in events if e not in announced]
+    pick = {"julekonserter-i-alesund/": "konsert", "jul-for-barn-i-alesund/": "barn"}.get(path)
+    same = [e for e in now if e["cat"] == pick][:6] if pick else []
+    now = same if len(same) >= 3 else now[:6]
+    lede = (f"Programmet for jula {year} kommer til høsten. " + ("Dette er allerede lagt ut:" if announced else "Vi legger det ut her etter hvert som arrangørene slipper det."))
+    soon = f'<section class="also"><h2>{"Neste konserter" if now is same and pick == "konsert" else "Skjer snart"} i Ålesund</h2><div class="events">{"".join(card(e, "../") for e in now)}</div></section>' if now else ""
+    body = listing(path, f"{h1} {year}", lede, announced, "", cats_present, about).replace('<p class="empty"></p>', "")
+    body = body.replace("</main>", soon + "</main>\n  " + jul_links("../", path, {}), 1)
+    return f"{h1} {year} | {SITE}", f"{h1} {year}: programmet kommer til høsten. Se datoer og billettpriser her når de er klare, og hva som skjer i Ålesund nå.", body
+
+
+def load_omtaler():
+    """Egne omtaler (data/omtaler.json): arrangement-id -> tekst. Har arrangementet fått ny id, følger omtalen med (renamed.json)."""
+    f, g = ROOT / "data" / "omtaler.json", ROOT / "data" / "renamed.json"
+    out = {k: v for k, v in json.loads(f.read_text()).items() if not k.startswith("_")} if f.exists() else {}
+    for old, x in (json.loads(g.read_text()) if g.exists() else {}).items():
+        if old in out:
+            out.setdefault(x["to"], out[old])
+    return out
+
+
+def omtale_html(all_events, year, up):
+    """«Store konserter og festivaler» øverst på konserter-<år>/: arrangementene med egen omtale, i datorekkefølge."""
+    evs = [e for e in all_events if e["id"] in OMTALER and e["date"][:4] == str(year)]
+    if len(evs) < 3:
+        return ""
+    def when(e):
+        d = datetime.date.fromisoformat(e["date"])
+        return f"{d.day}. {MO[d.month - 1]}"
+    items = "".join(f'<li><h3><a href="{up}arrangement/{e["id"]}/">{escape(e["title"])}</a></h3><div class="omw">{when(e)} · {escape(e["venue"])} · {escape(price_text(e))}</div><p>{escape(OMTALER[e["id"]])}</p></li>' for e in evs)
+    return f'<section class="omt"><h2>Store konserter og festivaler i Ålesund {year}</h2><ul>{items}</ul></section>'
 
 
 def julebord_facts(evs, year):
@@ -1122,15 +1166,20 @@ def main():
     (OUT / "status").mkdir()
     shutil.copy(ROOT / "status.html", OUT / "status" / "index.html")
     shutil.copy(ROOT / "data" / "status.json", OUT / "data" / "status.json")
+    global JUL_SEASON
+    JUL_SEASON = today.month >= 10
+    OMTALER.clear()
+    OMTALER.update(load_omtaler())
     cfg = jul_config()
     themes = jul_theme_events(all_events, today, cfg)
     has_jul = any(is_jul(e, cfg) for e in all_events)
-    extra = ([("jul-i-alesund/", "Jul i Ålesund")] if has_jul else []) + ([("julebord/", "Julebord")] if any(e["cat"] == "julebord" for e in all_events) else []) \
+    extra = [] if not JUL_SEASON else ([("jul-i-alesund/", "Jul i Ålesund")] if has_jul else []) + ([("julebord/", "Julebord")] if any(e["cat"] == "julebord" for e in all_events) else []) \
         + ([(JULEMENY_PATH, "Julemeny")] if julemeny_items() else []) \
         + [(p, h1.replace(" i Ålesund", "")) for p, (h1, _, _) in themes.items()]
     YEAR_PAGES.clear()
     for y in sorted({e["date"][:4] for e in events if e["cat"] == "konsert"}):
-        if int(y) > today.year and sum(e["cat"] == "konsert" and e["date"][:4] == y for e in events) >= KONSERT_YEAR_MIN:
+        # Årssiden blir stående når året begynner (fra og med 2027), til året er over
+        if (int(y) == today.year >= 2027) or int(y) > today.year and sum(e["cat"] == "konsert" and e["date"][:4] == y for e in events) >= KONSERT_YEAR_MIN:
             YEAR_PAGES[f"Konserter {y}"] = f"konserter-{y}/"
     extra = [(p, l) for l, p in YEAR_PAGES.items()] + extra
     index = (ROOT / "index.html").read_text()
@@ -1194,7 +1243,8 @@ def main():
     for y, m, evs_m in months:
         mo = MO[m - 1]
         listing_page(f"maned/{mo}-{y}/", f"Hva skjer i Ålesund i {mo} {y}? Konserter, standup og show | {SITE}", f"Hva skjer i Ålesund i {mo} {y}",
-                     f"Konserter, standup, show, barn og klubb i Ålesund i {mo} {y}, med datoer og billettpriser.", evs_m, "", f"Hva skjer i Ålesund i {mo} {y}")
+                     f"Konserter, standup, show, barn og klubb i Ålesund i {mo} {y}, med datoer og billettpriser.", evs_m, "", f"Hva skjer i Ålesund i {mo} {y}",
+                     lead=jul_links("../../", "", themes) if m == 12 else "")
 
     start, sun = weekend_range(today)
     weekend = occurrences(events, start, sun)
@@ -1246,7 +1296,7 @@ def main():
             years = sorted({e["date"][:4] for e in evs})
             ytext = f"{years[0]} og {years[-1]}" if len(years) > 1 else (years[0] if years else str(today.year))
             ktitle, kdesc = konsert_meta("Konserter i Ålesund", evs, ytext)
-            jl = ("julekonserter-i-alesund/", "Julekonserter") if "julekonserter-i-alesund/" in themes else None
+            jl = ("julekonserter-i-alesund/", "Julekonserter") if JUL_SEASON and "julekonserter-i-alesund/" in themes else None
             listing_page(p + "/", ktitle, h1, f"{what}: {len(evs)} kommende konserter, med datoer og billettpriser.",
                          evs, "Ingen kommende konserter akkurat nå. Se hele programmet.", what, about=CAT_TEXT[k],
                          lead=konsert_facts(evs, "../", YEAR_PAGES, jl), desc=kdesc)
@@ -1257,7 +1307,7 @@ def main():
                 listing_page(yp, ytitle, f"Konserter i Ålesund {y}",
                              f"Konsertene i Ålesund i {y} som allerede er lagt ut: {len(evs_y)} konserter, med datoer og billettpriser. Nye kommer til etter hvert som scenene slipper programmet.",
                              evs_y, "", f"Konserter i Ålesund {y}", about=CAT_TEXT[k],
-                             lead=konsert_facts(evs_y, "../", {"Alle konserter": "konserter/"}), desc=ydesc)
+                             lead=konsert_facts(evs_y, "../", {"Alle konserter": "konserter/"}) + omtale_html(events, y, "../"), desc=ydesc)
             continue
         listing_page(p + "/", f"{h1} – program og billettpriser | {SITE}", h1,
                      f"{what}: {len(evs)} kommende {'arrangement' if len(evs) == 1 else 'arrangementer'}, " + ("med avspark og billettlenker." if k == "sport" else "med datoer og billettpriser."),
@@ -1272,7 +1322,7 @@ def main():
     mhtml = listing(JULEMENY_PATH, f"Julemeny i Ålesund {today.year}", mlede, [], "", cats_present,
                     about="Julemat på restaurant gjennom hele førjulen: ribbe, pinnekjøtt, lutefisk, tapas og julefrokost. Prisene står som hos stedet og kan endres.",
                     lead=julemeny_body(mitems) + jul_links("../", JULEMENY_PATH, themes)).replace('<p class="empty"></p>', "")
-    write(JULEMENY_PATH, page(JULEMENY_PATH, mtitle, f"Julemeny i Ålesund {today.year}: {len(mitems)} restauranter og hoteller, med pris og lenke til menyen.", mhtml,
+    write(JULEMENY_PATH, page(JULEMENY_PATH, mtitle, f"Julemeny i Ålesund {today.year}: " + (f"{len(mitems)} restauranter og hoteller, med pris og lenke til menyen." if mitems else "menyene for neste jul kommer i oktober."), mhtml,
                               {"@context": "https://schema.org", "@graph": [breadcrumb_ld([(SITE, BASE), (f"Julemeny i Ålesund {today.year}", BASE + JULEMENY_PATH)])]}, jul=True))
     pages.append((JULEMENY_PATH, updated))
 
@@ -1342,11 +1392,21 @@ def main():
         listing_page(p, f"{h1} {year}: datoer og billetter | {SITE}", f"{h1} {year}",
                      f"{len(evs)} {'arrangement' if len(evs) == 1 else 'arrangementer'} med datoer og billettpriser, oppdatert flere ganger om dagen.",
                      evs, "", f"{h1} {year}", about=about, lead=jul_links("../", p, themes), desc=list_desc(f"{h1} {year}", evs), jul=True)
-    jp = jul_page(all_events, today, themes)
+    jp = jul_page(all_events, today, themes) if JUL_SEASON else None
     if jp:
         write("jul-i-alesund/", jp[0])
         pages.append(("jul-i-alesund/", updated))
         print(f"Jul i Ålesund: {jp[1]} arrangementer", file=sys.stderr)
+    # Julesidene som ikke har noe program nå, blir stående som hvilesider på samme adresse
+    rest = [(p, h1, about, pick) for p, h1, about, pick in JUL_THEMES if p not in themes] + ([] if jp else [("jul-i-alesund/", "Jul i Ålesund", JUL_REST_ABOUT, lambda e, jul: jul)])
+    for p, h1, about, pick in rest:
+        announced = [e for e in events if pick(e, is_jul(e, cfg))] if pick else []
+        rtitle, rdesc, rbody = jul_rest_page(p, h1, about, announced, events, today, cats_present)
+        write(p, page(p, rtitle, rdesc, rbody, {"@context": "https://schema.org", "@graph": [breadcrumb_ld([(SITE, BASE), (h1, BASE + p)])] + [event_ld(e) for e in announced]}))
+        pages.append((p, updated))
+    # Årssidene for konserter når året er over: til konsertoversikten
+    for y in range(2027, today.year):
+        write(f"konserter-{y}/", moved_page(f"{BASE}konserter/"))
 
     # Kino ligger på egen side og er ikke med i lister, kategorier eller helgeposten på bildet
     kino_meta, kino_films = load_kino(today)
@@ -1542,6 +1602,7 @@ def event_page(e, events, path, image=None):
       {f'<dt>Tider</dt><dd>{shows_html(e)}</dd>' if shows_html(e) else ""}
     </dl>
     {f'<p class="note{" warn" if e.get("uncertain") else ""}">{escape(e["note"])}</p>' if e.get("note") else ""}
+    {f'<p class="omtale">{escape(OMTALER[e["id"]])}</p>' if e["id"] in OMTALER else ""}
     <div class="cta">{f'<a class="btn" href="{escape(u)}" target="_blank" rel="noopener">Billetter og info hos arrangør →</a>' if u else ""}{f'<a class="link" href="{up}julebord/">Alle julebord</a>' if e["cat"] in SEPARATE else f'<a class="link" href="{up}#ev-{e["id"]}">Se i hele programmet</a>'}</div>
     <div class="acts"><a class="act" href="kalender.ics" download="{escape(e['id'])}.ics" data-ev="kalender/{escape(e['id'])}">{CAL_ICON}Legg i kalender</a><button class="act" type="button" id="del" data-title="{escape(e['title'])}" data-text="{escape(e['title'] + ' – ' + e['venue'] + ', ' + when)}">{SHARE_ICON}Del</button></div>
     <p class="small">Datoer og priser kan endres. Sjekk alltid hos arrangøren før du kjøper billett.</p>
@@ -1581,7 +1642,7 @@ def moved_page(url):
 <meta http-equiv="refresh" content="0; url={u}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>location.replace({json.dumps(url)});</script>
-</head><body><p>Arrangementet har fått ny adresse: <a href="{u}">{u}</a></p></body></html>
+</head><body><p>Siden har fått ny adresse: <a href="{u}">{u}</a></p></body></html>
 """
 
 
@@ -1868,6 +1929,12 @@ html[data-tema="kveld"] .ikveld .it .bt { color: var(--gold); }
 .sub a.title { text-decoration: none; }
 .sub a.title:hover { text-decoration: underline; }
 .sub .facts { margin: 0 0 6px; font-size: 14px; color: var(--muted); }
+.omtale { margin: 14px 0 0; font-size: 16px; line-height: 1.55; }
+.omt { margin: 26px 0 8px; } .omt h2 { font: 700 20px/1.2 var(--font-display); margin: 0 0 12px; }
+.omt ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.omt li { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: 14px 16px; }
+.omt h3 { font: 700 17px/1.25 var(--font-display); margin: 0; } .omt h3 a { color: inherit; }
+.omw { margin-top: 3px; font-size: 13px; opacity: .8; } .omt p { margin: 8px 0 0; font-size: 14.5px; line-height: 1.5; }
 .jbfacts a { color: inherit; text-decoration-color: var(--sea); text-underline-offset: 2px; }
 .sub h1 { font-size: clamp(32px, 7vw, 52px); }
 .sub .ev { grid-template-columns: 1fr auto; }
