@@ -243,9 +243,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-30T21:17:34Z",
+  "updatedAt": "2026-12-31T01:43:37Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -261,43 +261,6 @@
   ]
  },
  "events": [
-  {
-   "id": "brosundet-etter-seks-2026",
-   "date": "2026-12-30",
-   "time": "18:00",
-   "title": "Brosundet ETTER SEKS",
-   "venue": "Hotel Brosundet",
-   "address": "Apotekergata 1-5, 6004 Ålesund",
-   "cat": "konsert",
-   "price": "Gratis",
-   "priceMin": 0,
-   "soldOut": false,
-   "uncertain": false,
-   "note": "Akustisk konsert foran peisen onsdager kl. 18–20, mat fra egen meny 16–22. 30.12 Elise Nærø, 13.1 Linda Sundblad, 20.1 Stine Hole Ulla, 27.1 Ioana Maria Precup. Fortsetter til påske.",
-   "url": "https://www.brosundet.no/aktiviteter/brosundet-etter-seks",
-   "moreShows": [
-    "2027-01-13T18:00",
-    "2027-01-20T18:00",
-    "2027-01-27T18:00"
-   ],
-   "addedAt": "2026-11-10T08:41:18Z"
-  },
-  {
-   "id": "romjulsbingo-med-signe-stunden-fabrikken-kulturscene",
-   "date": "2026-12-30",
-   "time": "20:00",
-   "title": "Romjulsbingo med SIGNE STUNDEN",
-   "venue": "Fabrikken Kulturscene",
-   "address": "",
-   "cat": "quiz",
-   "price": "",
-   "priceMin": null,
-   "soldOut": false,
-   "note": "Dørene åpner 19.00.",
-   "uncertain": false,
-   "url": "https://billetto.no/e/romjulsbingo-med-signe-stunden-onsdag-30-desember-billetter-2048028",
-   "addedAt": "2026-12-09T13:17:25Z"
-  },
   {
    "id": "flyt-bar-nyttarsfest-alesund-ms-bruvik",
    "date": "2026-12-31",
@@ -435,6 +398,26 @@
    "addedAt": "2026-12-09T15:17:25Z"
   },
   {
+   "id": "brosundet-etter-seks-2026",
+   "date": "2027-01-13",
+   "time": "18:00",
+   "title": "Brosundet ETTER SEKS",
+   "venue": "Hotel Brosundet",
+   "address": "Apotekergata 1-5, 6004 Ålesund",
+   "cat": "konsert",
+   "price": "Gratis",
+   "priceMin": 0,
+   "soldOut": false,
+   "uncertain": false,
+   "note": "Akustisk konsert foran peisen onsdager kl. 18–20, mat fra egen meny 16–22. 30.12 Elise Nærø, 13.1 Linda Sundblad, 20.1 Stine Hole Ulla, 27.1 Ioana Maria Precup. Fortsetter til påske.",
+   "url": "https://www.brosundet.no/aktiviteter/brosundet-etter-seks",
+   "moreShows": [
+    "2027-01-20T18:00",
+    "2027-01-27T18:00"
+   ],
+   "addedAt": "2026-11-10T08:41:18Z"
+  },
+  {
    "id": "parken-47759-parken-kulturhus",
    "date": "2027-01-13",
    "time": "19:00",
@@ -549,6 +532,22 @@
    "uncertain": false,
    "url": "https://oconnors.no/alesund/event/pitch-en-venn-runde-2-ollgfpodd6/",
    "addedAt": "2026-12-22T15:22:35Z"
+  },
+  {
+   "id": "quiz-med-kristoffer-kaab-bryggeri",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "title": "Quiz med Kristoffer",
+   "venue": "KaaB Bryggeri",
+   "address": "Geilneset 16, 6030 Langevåg",
+   "cat": "quiz",
+   "price": "600 kr",
+   "priceMin": 600,
+   "soldOut": false,
+   "note": "Dørene åpner 19.00. I Langevåg (Sula).",
+   "uncertain": false,
+   "url": "https://tikkio.com/events/68299-quiz-med-kristoffer",
+   "addedAt": "2026-12-31T01:43:37Z"
   },
   {
    "id": "brothers-in-arms-a-tribute-to-dire-straits-fabrikken-kulturs",
