@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2027-01-01T17:25:51Z",
+  "updatedAt": "2027-01-01T19:22:02Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -166,7 +166,7 @@
      "start": "2027-01-01T20:15:00",
      "screen": "4",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/b8dd1e98-b19b-4e5a-956a-cd7482570ccf",
+     "url": "",
      "club": false
     },
     {
@@ -706,7 +706,7 @@
      "tags": [
       "Dolby Atmos"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/b0de1533-7a8b-4b9b-b3b9-ca96b440adec",
+     "url": "",
      "club": false
     },
     {
@@ -1020,7 +1020,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/24e6d41e-bfa7-4b01-bb29-39a36e360b0c",
+     "url": "",
      "club": true
     },
     {
@@ -1123,7 +1123,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/ce1261c1-3516-431a-9ccc-3587a3ad2166",
+     "url": "",
      "club": false
     },
     {
