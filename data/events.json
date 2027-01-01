@@ -243,7 +243,7 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2026-12-31T21:23:34Z",
+  "updatedAt": "2027-01-01T01:54:48Z",
   "seededAt": "2026-10-19T12:59:56Z",
   "lastAdded": 0,
   "sources": [
@@ -261,38 +261,6 @@
   ]
  },
  "events": [
-  {
-   "id": "flyt-bar-nyttarsfest-alesund-ms-bruvik",
-   "date": "2026-12-31",
-   "time": "21:30",
-   "title": "Flyt-Bar Nyttårsfest Ålesund",
-   "venue": "MS Bruvik",
-   "address": "",
-   "cat": "klubb",
-   "price": "300 kr",
-   "priceMin": 300,
-   "soldOut": false,
-   "note": "Dørene åpner 21.00.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/67807-flyt-bar-nyttarsfest-alesund",
-   "addedAt": "2026-11-25T11:17:26Z"
-  },
-  {
-   "id": "e39-vol-5-nyttars-molo-molo",
-   "date": "2026-12-31",
-   "time": "22:00",
-   "title": "E39 - Vol.5 Nyttårs MOLO",
-   "venue": "MOLO",
-   "address": "Keiser Wilhelms g. 2B, 6003 Ålesund",
-   "cat": "konsert",
-   "price": "250 kr",
-   "priceMin": 250,
-   "soldOut": true,
-   "note": "Rabatt: PRESALE BILLETTER 180 kr.",
-   "uncertain": false,
-   "url": "https://tikkio.com/events/67324-e39-vol5-nyttars-molo",
-   "addedAt": "2026-11-02T16:13:47Z"
-  },
   {
    "id": "nyttarsjazz-kaab-2027",
    "date": "2027-01-02",
@@ -2804,8 +2772,8 @@
    "venue": "Langevåg",
    "address": "Langevåg",
    "cat": "konsert",
-   "price": "768 kr",
-   "priceMin": 768,
+   "price": "730 kr",
+   "priceMin": 730,
    "soldOut": false,
    "uncertain": false,
    "note": "Dørene åpner kl. 19. Arrangør er Langevåg Røde Kors. I Langevåg (Sula).",

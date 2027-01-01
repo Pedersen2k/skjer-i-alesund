@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2026-12-31T21:27:05Z",
+  "updatedAt": "2027-01-01T01:58:47Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -17,16 +17,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/13a51af98dd2cb889adf17daa9228dfcd59e6919-954x1350.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-25",
    "shows": [
-    {
-     "start": "2026-12-31T12:45:00",
-     "screen": "Sal 6",
-     "tags": [
-      "Norsk tale",
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2027-01-01T10:40:00",
      "screen": "Sal 5",
@@ -147,13 +137,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/4a46c55c2b4c495333d79dea37b359541536dd53-1440x2057.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-16",
    "shows": [
-    {
-     "start": "2026-12-31T12:00:00",
-     "screen": "4",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2027-01-01T12:45:00",
      "screen": "Sal 2",
@@ -387,35 +370,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/7162d2e6c3b33f805db231be4e2e28a2c8e47d1b-1240x1754.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-25",
    "shows": [
-    {
-     "start": "2026-12-31T10:00:00",
-     "screen": "4",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-31T11:00:00",
-     "screen": "Sal 2",
-     "tags": [
-      "Norsk tale",
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
-     "start": "2026-12-31T13:00:00",
-     "screen": "Sal 2",
-     "tags": [
-      "Norsk tale",
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2027-01-01T10:30:00",
      "screen": "1 isense",
@@ -729,15 +683,6 @@
    "premiere": "2026-12-16",
    "shows": [
     {
-     "start": "2026-12-31T11:30:00",
-     "screen": "1 isense",
-     "tags": [
-      "Dolby Atmos"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2027-01-01T16:00:00",
      "screen": "Sal 2",
      "tags": [
@@ -1049,31 +994,6 @@
    ]
   },
   {
-   "id": "EDI20251212",
-   "title": "Hexe: det magiske riket",
-   "age": 6,
-   "minutes": 109,
-   "genres": [
-    "Animasjon",
-    "Eventyr",
-    "Familiefilm"
-   ],
-   "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/d6b42d3b81d0c248e28b50f1d622679220f7270f-1440x2057.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
-   "premiere": "2026-11-27",
-   "shows": [
-    {
-     "start": "2026-12-31T10:10:00",
-     "screen": "Sal 6",
-     "tags": [
-      "Norsk tale",
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    }
-   ]
-  },
-  {
    "id": "EDI20261256",
    "title": "I Play Rocky",
    "age": 9,
@@ -1154,13 +1074,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/243976379e338ba788023a01f0d27f4b85789743-1240x1754.jpg?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-25",
    "shows": [
-    {
-     "start": "2026-12-31T12:30:00",
-     "screen": "3",
-     "tags": [],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2027-01-01T10:45:00",
      "screen": "Sal 6",
@@ -1537,15 +1450,6 @@
    "premiere": "2026-11-18",
    "shows": [
     {
-     "start": "2026-12-31T11:45:00",
-     "screen": "Sal 5",
-     "tags": [
-      "LUXE"
-     ],
-     "url": "",
-     "club": false
-    },
-    {
      "start": "2027-01-01T18:10:00",
      "screen": "Sal 5",
      "tags": [
@@ -1699,15 +1603,6 @@
    "poster": "https://cdn.sanity.io/images/j0wdmpyb/production/65622ce194232cf8a9c56925a49376d556318e2c-1500x2121.webp?auto=format&fit=crop&crop=focalpoint&w=360&h=540",
    "premiere": "2026-12-25",
    "shows": [
-    {
-     "start": "2026-12-31T10:00:00",
-     "screen": "3",
-     "tags": [
-      "Norsk tale"
-     ],
-     "url": "",
-     "club": false
-    },
     {
      "start": "2027-01-01T11:00:00",
      "screen": "3",
