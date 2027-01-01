@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updatedAt": "2027-01-01T19:22:02Z",
+  "updatedAt": "2027-01-01T21:21:15Z",
   "cinema": "ODEON Ålesund",
   "source": "https://www.filmweb.no/program/sted/%C3%A5lesund/odeon%20%C3%A5lesund"
  },
@@ -173,7 +173,7 @@
      "start": "2027-01-01T21:45:00",
      "screen": "1 isense",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/d684dbd1-3b51-4359-be6c-eb8e6b94423f",
+     "url": "",
      "club": false
     },
     {
@@ -715,7 +715,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/dba7f0f4-7553-4aa1-b6c1-963cf63b60e1",
+     "url": "",
      "club": false
     },
     {
@@ -1130,7 +1130,7 @@
      "start": "2027-01-01T21:15:00",
      "screen": "3",
      "tags": [],
-     "url": "https://www.odeonkino.no/booking/kjop/6f33b0cc-dff3-4ba8-97ce-c684cf91ae8e",
+     "url": "",
      "club": false
     },
     {
@@ -1480,7 +1480,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/c123c500-2be4-4a49-b816-0c376d63d9e5",
+     "url": "",
      "club": false
     },
     {
@@ -1848,7 +1848,7 @@
      "tags": [
       "LUXE"
      ],
-     "url": "https://www.odeonkino.no/booking/kjop/e328b878-86d9-49e1-b73c-1312926903c0",
+     "url": "",
      "club": true
     },
     {
