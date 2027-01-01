@@ -243,9 +243,9 @@
    "https://tikkio.com/events/67547-gv33-presenterer-giske-ten-visits-ten-songs",
    "https://tikkio.com/events/68023-nestunquizen-romjula-2026"
   ],
-  "updatedAt": "2027-01-01T09:17:19Z",
+  "updatedAt": "2027-01-01T11:17:34Z",
   "seededAt": "2026-10-19T12:59:56Z",
-  "lastAdded": 0,
+  "lastAdded": 1,
   "sources": [
    "aafk",
    "dampsentralen",
@@ -1260,6 +1260,22 @@
    "addedAt": "2026-12-29T07:36:28Z"
   },
   {
+   "id": "parken-51675-parken-kulturhus",
+   "date": "2027-02-05",
+   "time": "19:00",
+   "title": "På sporet av folkemusikken",
+   "venue": "Ålesund kirke",
+   "address": "Kirkegata 2, 6004 Ålesund",
+   "cat": "konsert",
+   "price": "135–385 kr",
+   "priceMin": 135,
+   "soldOut": false,
+   "note": "",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/51675-pa-sporet-av-folkemusikken/",
+   "addedAt": "2026-11-17T11:59:34Z"
+  },
+  {
    "id": "parken-49087-parken-kulturhus",
    "date": "2027-02-05",
    "time": "19:00",
@@ -1276,22 +1292,6 @@
    "uncertain": false,
    "url": "https://www.parkenkulturhus.no/program/49087-finn-tre-feil/",
    "addedAt": "2026-10-19T12:59:56Z"
-  },
-  {
-   "id": "parken-51675-parken-kulturhus",
-   "date": "2027-02-05",
-   "time": "19:00",
-   "title": "På sporet av folkemusikken",
-   "venue": "Ålesund kirke",
-   "address": "Kirkegata 2, 6004 Ålesund",
-   "cat": "konsert",
-   "price": "135–385 kr",
-   "priceMin": 135,
-   "soldOut": false,
-   "note": "",
-   "uncertain": false,
-   "url": "https://www.parkenkulturhus.no/program/51675-pa-sporet-av-folkemusikken/",
-   "addedAt": "2026-11-17T11:59:34Z"
   },
   {
    "id": "hilde-marie-kjersem-med-venner-lovenvold-theater",
@@ -2153,6 +2153,25 @@
    "uncertain": false,
    "url": "https://tikkio.com/events/66142-synne-vo-her-vil-e-vaer-norgesturne-terminalen-byscene",
    "addedAt": "2026-10-19T12:59:56Z"
+  },
+  {
+   "id": "parken-52878-parken-kulturhus",
+   "date": "2027-03-20",
+   "time": "12:00",
+   "title": "Unagicon",
+   "venue": "Parken kulturhus",
+   "address": "Parkgata 3B, 6003 Ålesund",
+   "cat": "konsert",
+   "price": "200–300 kr",
+   "priceMin": 200,
+   "soldOut": false,
+   "note": "Flere forestillinger: 21. mar.",
+   "uncertain": false,
+   "url": "https://www.parkenkulturhus.no/program/52878-unagicon/",
+   "moreShows": [
+    "2027-03-21T13:00"
+   ],
+   "addedAt": "2027-01-01T11:17:34Z"
   },
   {
    "id": "maggie-reilly-my-oldfield-years-revisited-terminalen-byscene",
